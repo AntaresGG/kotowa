@@ -4,20 +4,20 @@ import { ui, uiAttr } from './site-i18n.ts';
 const options = (items: Record<string, string>) => Object.entries(items)
   .map(([value, label]) => `<option value="${value}" data-i18n="${label}">${label}</option>`).join('');
 
-export const PREPARATION_PATH = 'n2/preparation/index.html';
+export const PREPARATION_PATH = 'n2/preparation/practice/index.html';
 export const PREPARATION_TITLE = 'N2 Vocabulary Prep';
 
 export function preparationPage() {
   return {
     path: PREPARATION_PATH,
     active: 'n2/index.html',
-    title: 'N2 Vocabulary Prep | Kotowa · 词和',
+    title: 'N2 Vocabulary Exam Practice | Kotowa · 词和',
     description: 'Study N2 vocabulary in context, practice six JLPT vocabulary question types, and revisit missed items.',
     scripts: ['assets/n2-preparation-core.js', 'assets/n2-preparation.js'],
     styles: ['assets/learning.css', 'assets/n2-preparation.css'],
     body: `<section class="learn n2-prep" id="n2-prep">
-<nav class="crumbs" ${uiAttr('aria-label', 'Breadcrumb')}><a href="../../">${ui('Home')}</a> › <a href="../">JLPT N2</a> › ${ui(PREPARATION_TITLE)}</nav>
-<h1>${ui(PREPARATION_TITLE)}</h1>
+<nav class="crumbs" ${uiAttr('aria-label', 'Breadcrumb')}><a href="../../../">${ui('Home')}</a> › <a href="../../">JLPT N2</a> › <a href="../">${ui(PREPARATION_TITLE)}</a> › ${ui('Exam practice')}</nav>
+<h1>${ui('N2 Vocabulary Exam Practice')}</h1>
 <p class="lead">${ui('Study word contrasts and collocations, then practice in new contexts.')}</p>
 <p id="n2-message" role="status">${ui('Loading…')}</p>
 <div id="n2-ready" hidden>
@@ -67,7 +67,7 @@ export function preparationPage() {
     </div>
   </section>
   <p class="muted small">${ui('Practice records stay in this browser and are separate from daily flashcards.')}</p>
-  <p><a href="../vocab.html">${ui('Browse the full N2 vocabulary list')}</a></p>
+  <p><a href="../">${ui('Browse every word in the source guide')}</a></p>
 </div>
 <noscript><p>${ui('Enable JavaScript to use N2 vocabulary practice.')}</p></noscript>
 </section>`,

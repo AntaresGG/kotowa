@@ -1,0 +1,936 @@
+{
+  "version": 1,
+  "entries": {
+    "2834138": {
+      "meanings": [
+        "尽情地；痛快地",
+        "用尽全力"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "41690872f038d5266f07f695b772dfbdcda73cd50181af0c1653fc5fed7639db",
+      "review_hash": "49d85485c421908eda647709cc98f62bcfd6b5f6fe1e0179b716fff0a0fc15f5"
+    },
+    "1606930": {
+      "meanings": [
+        "相对而言",
+        "就某个条件来说"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "4a495853107f84da3eac52379a3ec3679b671552459ef7413936d51270e26eeb",
+      "review_hash": "dec1345e67fe9da3b344eaa2495e47d637940897cee569f2d9fdd9295de5a1cb"
+    },
+    "2231160": {
+      "meanings": [
+        "相互",
+        "彼此"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "9a25be99a3c953b6a9d0562430f6545ef13401db0b205e8e6194b5fe323a07f9",
+      "review_hash": "0072c3ffdcc2cd9f29e86291d3a641937a32644f8ab471587f119f3e04839d41"
+    },
+    "1205770": {
+      "meanings": [
+        "确实",
+        "的确如此"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "b243ea45be056d9e255ab32355fcdc8de7d6f336c8d3849f15cfc91351602293",
+      "review_hash": "f4ec4d444fc6499604cc0a9f4e0bbf7ca33543106242007f54a8d53c093832ae"
+    },
+    "1316690": {
+      "meanings": [
+        "逐渐",
+        "一步步地"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "19c16a6f5fb0fd9092104f25877dbc3e513ccf50801c1f49877bba7390928064",
+      "review_hash": "2ca6110777e279d18dfaa2a8e1f8980a0b8d9b3ac97226a6a169eeab1dde439f"
+    },
+    "1590790": {
+      "meanings": [
+        "代替",
+        "作为交换"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "83fd523fbda59216dde9926ed30b38a2ffae12dc6daa953ea89d1dc6d1d21e07",
+      "review_hash": "7f8a295b43c661b620eed0de19ddb3837fc9a878867cd2607a2ec70d7a4b8063"
+    },
+    "1164050": {
+      "meanings": [
+        "一齐",
+        "同时行动"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "a15f5a1a976ea3d4006d1cdbc50a303a476ef525a93d8acf9cdf93fe92c932e0",
+      "review_hash": "92f6de0aa1c72b75bc157dc7d4abcbfa315bb6fddbd3f4c7b34c93c26b8adb30"
+    },
+    "1444910": {
+      "meanings": [
+        "刚一……就",
+        "紧接着突然"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "d993e21c10e9099adf6d2d5969d05c29e33d22df632c0668f87934f76197303b",
+      "review_hash": "d3725829adfcb2dd9e500c29c5c1f62730c71e2a7b854fd9b6dd17d41904c7c2"
+    },
+    "2827575": {
+      "meanings": [
+        "首先",
+        "最先"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "8d1f2e6711b5101cc3682e7f137a0143a11bb1ff1ceb1cbb3f7c2309dd566944",
+      "review_hash": "db6833428810545a36daccc86c35d19954148d5d4030bde56e608cb917fcb6ac"
+    },
+    "1597860": {
+      "meanings": [
+        "接二连三地",
+        "依次相继"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "4ab8852e561bc92be15ee9b0c93f220bf0cbe0343314638b3e6d9b0fa0ee9177",
+      "review_hash": "422e1b84b9e871ba66b30c0e81f05c270f68ca6e6512814f47512181682a23c8"
+    },
+    "1165800": {
+      "meanings": [
+        "一般来说",
+        "通常"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "7d0d01cc65e3db51394851b6f250d273d81d06b6e1927a0531a117b32698f0e0",
+      "review_hash": "bf94f85fddc018a8a97479ad2c3db791c97bdc5ce2785c841a1b8da37c3d8363"
+    },
+    "1632010": {
+      "meanings": [
+        "静悄悄地",
+        "鸦雀无声"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "7af52abd71a4379f3da94356806e50c1b776d43d0b3fd513bb6b652604c82dd7",
+      "review_hash": "a61c271d23d6109f91de41e5bbf63cea495d52abdd04a5b4637f67c69bcded7c"
+    },
+    "2026250": {
+      "meanings": [
+        "水轻轻拍打的样子",
+        "步步逼近",
+        "液体刚好浸没"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "69d7f43c8527a7e147f0882927b041827592d910fa2ddefa3631921086d2be42",
+      "review_hash": "1016bdd1c21e62cba21ad0e3529e7095d76864716e7b2238fa83e9acfea660c4"
+    },
+    "1007150": {
+      "meanings": [
+        "打寒颤",
+        "吓得后背发凉"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "42ceb859558f2b1ce136d695310d1629757140280ec4e60dbf09e9bd77a438a4",
+      "review_hash": "f392bac0c32cfb404cb76939d22d0acbd2f629d29c7759a6957abb7ab6bfd938"
+    },
+    "2009280": {
+      "meanings": [
+        "阴沉沉",
+        "沉闷、无神"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "b13eaac045d2383b4ba9f8f20a8096f061b360a0cd4b640a58266b4edcd1bff2",
+      "review_hash": "930942bd8513dc699e11b6d35a81c8c98e3f1f5af7f9108223d7a41f06b4e15b"
+    },
+    "1611660": {
+      "meanings": [
+        "并非全然，常接否定",
+        "不见得差"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "450f10919b36a3f5601164900ef68798abfa3775760059f2c61c92530b5c2895",
+      "review_hash": "08e4d6ea2a2dc4599bc33e4531c5b5b2c1c02c67a32e82463c62b2b612981d04"
+    },
+    "1077550": {
+      "meanings": [
+        "核对、检查",
+        "勾号",
+        "格纹"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "ae7249e83904336e5c5b00f616722c53c7e8740e2f3da166042833fdd6cbb733",
+      "review_hash": "3c40fe9041b69bb379fd067061aef4e144c31814803955d98d7b835841d7008f"
+    },
+    "1021750": {
+      "meanings": [
+        "脑海中的形象",
+        "印象",
+        "图像"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "a34fc1a7cd0ee895307793fe07413aeea2ccc94cbd0da707d225dc521f1a482c",
+      "review_hash": "20a659c9627960170d45ca263fa582f9d252dbade31a8496d75c0f744716fb6a"
+    },
+    "2855837": {
+      "meanings": [
+        "电源线",
+        "软电缆"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "8f480a37e1e354427d72fcf34f918bc993d277105d845e01291afe93c46aaf96",
+      "review_hash": "caf886ae073d22b9855beaa10e2580cd34e8973b1263c9037af107e7c0d615aa"
+    },
+    "1790980": {
+      "meanings": [
+        "接在词后表示略有某种倾向",
+        "有些、有点"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "8f3a90da528967aac001d2b7599e30eda9a26140b1e4ea5e215aa1108cffc0a7",
+      "review_hash": "2e6d32a438daf2491c1e5e29f68e16b27ea9773c43e55571178bf8c758af7a5e"
+    },
+    "1169900": {
+      "meanings": [
+        "饮酒",
+        "喝酒"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "478080b798a801fd8337a95cad4b2c80be304d177d8982426cd67bc24e60d807",
+      "review_hash": "15427c0ddff52c1d2afec2c43a8d38298f2c62f091ddb8dd18cd527a9fe14edf"
+    },
+    "1554760": {
+      "meanings": [
+        "收款凭证",
+        "收据"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "3706e8718f7b88a433736f7dd0bdc5f435bb9923d952573db97d9c659047b635",
+      "review_hash": "563ac2b0387b83059456b33369b4251f4bae113bbe6d412fc9afeb26e9bf8df9"
+    },
+    "1202920": {
+      "meanings": [
+        "拆封",
+        "打开封好的信件或包装"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "194178b2b9667122ba271f40cd182e0ca4efce6ab805100ecaa4d6cf84da8a93",
+      "review_hash": "321af6f1e74185fca826c1b175fb7322663c2cca8563d265958eef447822c715"
+    },
+    "1011900": {
+      "meanings": [
+        "破破烂烂",
+        "碎屑、泪滴等接连落下"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "12ebe0647968d1ac6c9d55e2034e9729aa4ea3124153528901c1d44c1738ee92",
+      "review_hash": "0b3f30ba40ef4c89e44174be2542835b648f9a8a42c65f7d3325e91654ded3a7"
+    },
+    "1282180": {
+      "meanings": [
+        "去向",
+        "下落",
+        "事情将来的发展"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "e7aeecdc66972b76a112037aebd2d88c8c6d88fb0a3d2df9230fb66c543b0c3c",
+      "review_hash": "cb8389c01a6cbc20a84c3c5d57774abf3126954761e9079767727aab568c4145"
+    },
+    "1087340": {
+      "meanings": [
+        "潮流",
+        "当前趋势"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "e89b5b098889755952638a2cda8c74f82a1acfc90f905824b67fa4ab94365b9e",
+      "review_hash": "0ac2f26dd22400a42fa5b804f0ebbe2368b5d51c8217395c8813684a4749ea0b"
+    },
+    "1045270": {
+      "meanings": [
+        "客户投诉",
+        "索赔要求"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "9d57337231f54da842b2707d27057f986824ff66c247b47293a9b78f9cac76a5",
+      "review_hash": "36bbceedb2f7a3ee97a6ec296ae54737acebbc71b61ec9bd51aa6e9ae46134b3"
+    },
+    "1141440": {
+      "meanings": [
+        "风险",
+        "潜在损失或危害"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "d356272851e9ef4a78d96ba5f0826bccc00a8e1db1742c0f1be7f90dbedbe636",
+      "review_hash": "e9d364953c11881e55fa1c353373cee6d26e617c91c1a0f5bc1af719f7b1e6f8"
+    },
+    "1128870": {
+      "meanings": [
+        "操作手册",
+        "流程指南"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "ba1b593fe18303519f4958ab4dcce5fab76af7e37630f8cb8a2acbcf1d606647",
+      "review_hash": "cdfdd74dc0196db851d2b78b3728bbe3497979a341ff090a254134482c07421a"
+    },
+    "1124300": {
+      "meanings": [
+        "志愿者",
+        "志愿服务"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "a7db1da5edaa4a595eef6cc087b677e49accd3469f3677d0087d54d251354d39",
+      "review_hash": "27f2f4b56bbd2cf850c3e6f13c237bc827174ed8cd12ac97f221db59ff234996"
+    },
+    "1310650": {
+      "meanings": [
+        "迫不得已",
+        "别无选择地"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "20ead4007e31d22d095f6b00537744d7b5aed146c6ddaf2d058ee8faf313e192",
+      "review_hash": "04c28e9122d7fcb868ee1863bfc8e39a7f8f49fa24dd3b6aa6514907ab458036"
+    },
+    "1354230": {
+      "meanings": [
+        "文雅、有品位",
+        "上等品"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "f02388cda438f177f0c123b0173858e3bff2dfd0ce4560e63328b0320d631b57",
+      "review_hash": "d41a284962c281e8f56d04b4261a522c53b8ef97de9dd621566b440ed959f32b"
+    },
+    "1327550": {
+      "meanings": [
+        "稳妥可靠",
+        "做法扎实而谨慎"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "6569f33155bbf5ca56af86689df6ea5f17ea3156dce2bde933d0a99f013fc809",
+      "review_hash": "146810db1fde2f8574ec458170380c701348b93839c53a6d419f2b9b6e32c900"
+    },
+    "1604580": {
+      "meanings": [
+        "凝视",
+        "注视"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "22836f03e6fb5d94b1ded3c76678094058f09a249fad37672ed84875009f2528",
+      "review_hash": "dd48fd108dc2b1d4589a713779a6b51eb6712073379084c6993ee17cc56e39f0"
+    },
+    "1423170": {
+      "meanings": [
+        "换衣服",
+        "更换穿着"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "7ac0a99c044630bdfa1b252f2ce4d33ec7bd102abc5bf3954c73308d9f7688ff",
+      "review_hash": "4da968d8f93e1ef664eb7261433f450ca7a21901701ad14cdde0913dee24b517"
+    },
+    "1361190": {
+      "meanings": [
+        "回头看",
+        "转过身"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "24a72be5b79696b98b14000c3b73f778d266cdf977b9fdce740e8736093a7e3c",
+      "review_hash": "56f7068d699a2d85c81c31cc2b9398ca19847c99cf2de2cd07343cfdaf4a8465"
+    },
+    "1532710": {
+      "meanings": [
+        "迷路",
+        "拿不定主意",
+        "为某物着迷"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "07999f9650f23e2605c1a4177ff24ea2234f108e1064a9feb126c5a3bf80cfe4",
+      "review_hash": "c17fa3b2b5d5611e6118424c546085c8677d9ae2a22092aa06d5da005b487223"
+    },
+    "2083420": {
+      "meanings": [
+        "感到厌倦",
+        "感到满足、够了"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "03705d6a377fcab45694f4df56b89f0f85d074161131f23b8b2eb04801f6c00d",
+      "review_hash": "49e2d5c1067dfb73ff35cc7e40853f8c15e69f1810b614a4543a0cba28489e23"
+    },
+    "1574310": {
+      "meanings": [
+        "点头",
+        "点头表示赞同"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "618da62e209b43bd910e2c73ab785060ed53610277d0964b14c0531e80fcf974",
+      "review_hash": "e349868f155c0cd0c955bcdf48ce922a3eaedd3939688fd7d6170791e1620c6f"
+    },
+    "1179810": {
+      "meanings": [
+        "回应",
+        "不辜负期待",
+        "对身心产生明显影响"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "663865e14c9cc347f15d1bd5b30afdf527c4d938b29cb7af832fffec650ac318",
+      "review_hash": "eb6e73d4ff3801d433728f75a1807bf677ae3399a815ed90b2b271e99b521a7b"
+    },
+    "2836285": {
+      "meanings": [
+        "抑制",
+        "控制在一定范围内"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "cde20afec8828e484d14f057bb4c47abcbf9114182b673dbde26f2ca10798351",
+      "review_hash": "9193dc31a3621f82ddb9292db8724610d1911b16e9776a90d175f143a0cb4c17"
+    },
+    "1419010": {
+      "meanings": [
+        "沉浸",
+        "沉湎于"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "dd694623b759c57d329f4fcfc42335dd021ba264d7569b63b71359e482abc169",
+      "review_hash": "feb45eab80442749d7eb5505722bed50b5dbe83d52b1e7c248747a3286ac810a"
+    },
+    "1545700": {
+      "meanings": [
+        "晃动",
+        "摇摆",
+        "不稳定"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "249089552e6df0f3d817ebbbbdf8eb83818615021cbd9df276c7ba988fe1e5df",
+      "review_hash": "63dcadcd5716abd7e327f11cb64cb1dd4e7fedfe17ffff29afd51cbcbc174117"
+    },
+    "1052280": {
+      "meanings": [
+        "核心概念",
+        "总体构想"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "6009f5592459f24733ca37c4474921a9fd5a4f1f2fb2680d2edce0455a4c9a6d",
+      "review_hash": "21dd0dcf59662f46f0d19ad96a2f60c139a1c343feb4d75702677adb54c70494"
+    },
+    "1317340": {
+      "meanings": [
+        "亲自",
+        "自己"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "3cbebe3c07aec0670a68694b9aa0cf2b80ce56f91ca4b2edbae488ba247e339d",
+      "review_hash": "6a969c210f2722dee25fb0f5aa66a5fde80f4907703295b908722fb19fc1be1b"
+    },
+    "1168870": {
+      "meanings": [
+        "拉近",
+        "吸引过来"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "6b1a43c201ee4898f303c7955417fe285ec841624b43822c2d30c658dffd9e77",
+      "review_hash": "422f58ca49b61f76728d55d1aae2f10ff6727b1645a93b01378d75aca69eebf5"
+    },
+    "1259790": {
+      "meanings": [
+        "估算",
+        "估价"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "6adb58a7734e1d304aa817dc1cd5ed23454f1bfb7ef8bc6aeb3a0df47c631ed8",
+      "review_hash": "f40b383484d35431c70aaf8bdfe0fb2e7cbccad4e52e40098fa194debb476071"
+    },
+    "1473850": {
+      "meanings": [
+        "推销产品",
+        "宣传自己"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "b5202ebe716e6e2aa58cb357dfdb1312ce0c220bfdf77c65ab32ec3f39dcbb02",
+      "review_hash": "db1d456bfebeed343aaaf386bc17af13a6bf6d24e15083899d8ba76c48fad42c"
+    },
+    "1361290": {
+      "meanings": [
+        "回头看",
+        "回顾往事"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "7a2354cd8bb766ad3f3295643edd7b729ae786c13edf88d163457e1ddb6f8876",
+      "review_hash": "534b8728663c8fa9317e195f53fc948c6adfcda465fa33e4f1ea799005d23614"
+    },
+    "1354770": {
+      "meanings": [
+        "越过障碍",
+        "克服困难"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "74bc2b0ab2d7310239bf89e5beac774da20573eea1446de744373ede1da563a0",
+      "review_hash": "1a6f5753a5f4ba0af384851d6cd0866400582a674e5ce1cf59f7857f4e7b9ff0"
+    },
+    "2101420": {
+      "meanings": [
+        "露面",
+        "顺道去一下"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "48198e3f8273aeab5e01608df6b9b50541871413a3132a7c06070c67bb36bec7",
+      "review_hash": "16c5bda5458eb40bd1a736d17b254b348e9f3997bad8e8e4d35fb8f9414d46b5"
+    },
+    "1327310": {
+      "meanings": [
+        "敷衍了事",
+        "偷工减料"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "39861eb1a4c419a5f2746e50c1f446beff4e60cdb5cc78dc3a4e34be8d4cb5fb",
+      "review_hash": "de5bbab7ddffd4b6774ff4195f278f459787fc0675eff111c442cac91e10d7ea"
+    },
+    "1591050": {
+      "meanings": [
+        "察觉",
+        "意识到"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "bffa39b6ebdd503f059d73ab3e60c14782cb91d5e1acc2f64a75b092d7e4db6d",
+      "review_hash": "f4f55f8aa32132d0c830a3a14a8a384acab4386ac1d33c98a1c38cd4b84bb33a"
+    },
+    "1221680": {
+      "meanings": [
+        "介意",
+        "过分在意"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "71e9d6085d258105fbcb9e83a4fcdfe27d96ba35b13d41aba0ade582ef9c23ec",
+      "review_hash": "124b6726eacd7d48b5572be8e73738ef24ed89de0a2f97a455b1010e4d47f9bb"
+    },
+    "1221690": {
+      "meanings": [
+        "挂在心上",
+        "让人忍不住在意"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "f0b7c84c6bc8e557b0b32b970813fd1072de6934a9512044b84a97c24793fa60",
+      "review_hash": "f8b68a651e9e0c1a1a8c79aa081a028a34ffa351930c0bdd1a0570d2c0815f07"
+    },
+    "1605000": {
+      "meanings": [
+        "映入眼帘",
+        "显眼"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "421f636ca7c347a2caa3710597fd0c385e22763973334f020cb0ddab2da4d168",
+      "review_hash": "bd88764b22ba25106936274eb30c5a1752776d40baebc7fb36c8dc6c8d0d4535"
+    },
+    "2059550": {
+      "meanings": [
+        "听见",
+        "偶然听说"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "4959b75ed6992ab9d43dcd6039f33f3e374df328ce6598e079440b718600935b",
+      "review_hash": "c8263587e2fcc698f0e39c98385756848a90003fea8a1cee9dfc512a72f5eea1"
+    },
+    "1275750": {
+      "meanings": [
+        "说出口",
+        "吃或喝"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "cbef136c4a668ab545dba2c67049bf1c38720b70499e11e45556c2c05a218a62",
+      "review_hash": "486e44f5558ec63e3c7ca97e65b93967b041a88e9b3de89c0213bade13ab06ae"
+    },
+    "1327230": {
+      "meanings": [
+        "取得",
+        "弄到手"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "60aa38560ddde031412effbb23ddf3a70ca0507d2f5f686e64411b3f60b5bfdd",
+      "review_hash": "657719ef733a340e8d587977072682078efb9411b6e65e826424e35da5aa708a"
+    },
+    "2237310": {
+      "meanings": [
+        "由衷敬佩",
+        "感到钦佩"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "5b87970ebbac5655adce5bd021876f6b7e793abe619fbeb39ae19eb771c6f27b",
+      "review_hash": "30f0d9e49f11eda7daf6ad7191c23baf4a67bd5e2212c90c9c189501867b1013"
+    },
+    "1258980": {
+      "meanings": [
+        "站在某人一边",
+        "偏袒"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "fee3f867e77315690a5797074aee2826c89a60ce84c9b95af3ba070a13c4c6ff",
+      "review_hash": "15b11953ca60007a9a9beb255a3856d34e073fb8ec250d2df1f28d31ffbcfca2"
+    },
+    "2805140": {
+      "meanings": [
+        "打断谈话",
+        "打断正在讲的故事"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "a9f6c258cd46a88e4f069bf657d35bf17e765a873f6ecb538c00631f55adba85",
+      "review_hash": "278f87855cde830afdfdf54da5b7780768fde427920a055bd5f44b13ceee828e"
+    },
+    "2102020": {
+      "meanings": [
+        "亲自前往",
+        "特意跑一趟"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "d546511581ce9029696b97eb494d2f1f065c8dae253e02693741216828b923d4",
+      "review_hash": "d03bd956b4b70f0515f675d4831e4a516a6a64c145b0169dcc4e6767b3d3dec6"
+    },
+    "2274510": {
+      "meanings": [
+        "惊叹",
+        "叹服"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "44ebfde61516feaaeb6f6b4e475dd3bd09cb1334b57645d9c86a09e465c35fbf",
+      "review_hash": "28a57f071e44b27f39834f25c7329e9b1cb86b2a44883b28819239cc1d09f19a"
+    },
+    "2786110": {
+      "meanings": [
+        "内心难过",
+        "字面义为胸痛"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "370fe1079aaceb32c760fce9880f1a09897957a6b451d2bbab2a0e003bba7964",
+      "review_hash": "635f8c0e71db15ffa9042a4c3b11dc7b21bdadaa71e0a6259120fd48572f27fe"
+    },
+    "2139970": {
+      "meanings": [
+        "交际广",
+        "认识的人多"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "2950f844f728c9ef4227697367293c3676f75e0136570886f397fc1e81560729",
+      "review_hash": "4b387edd3b230c56917d39d30c1045a02eb42d3410829893cafe4bc0796bcfcf"
+    },
+    "2839755": {
+      "meanings": [
+        "债务缠身",
+        "资金周转不开"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "aaa54113167c08178d0c4b528672a0edfd0a4f23214248d1e967414be8a56cb7",
+      "review_hash": "8193daa030ef21c74e27a0ee01a9f5d16560b3f4409e5266f8b1f857315663fc"
+    },
+    "1895430": {
+      "meanings": [
+        "人手不够",
+        "需要增援"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "ab4ab62b1ffb6e72b7c334675631c0abce3c138a1670228fe69dcdb01ce560a8",
+      "review_hash": "04d5579781356d9606b2e4bfdb3b7fd55f94decd6085ebc669ed1c726ed3910b"
+    },
+    "2405970": {
+      "meanings": [
+        "配合默契",
+        "动作或节奏合拍"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "52eaf57a45953dda9bcbd97f41d05c5ebffedc05c196b46284b959f4a704a1bb",
+      "review_hash": "85ca9d52445c519a53d7974959cbe7334747b7eb46941339149efb7e4e6696b3"
+    },
+    "1221570": {
+      "meanings": [
+        "合得来",
+        "性情或兴趣相投"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "6bbfc7109256f1ae8ebab3facf45d7c9ddc37b519a62b14d39d0aab7a013fcb5",
+      "review_hash": "2340cc27a7c5480b9c14ac69112376383b199123d027d928ac88c55d391a58f6"
+    },
+    "2056660": {
+      "meanings": [
+        "分心",
+        "注意力涣散"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "8a8fd9f0244a3872c3dc507e90699c5e4113eb3dc4046b2db75badb94029dd13",
+      "review_hash": "43c8ad756e4114c7899ae30f83e9d449f9354af0f020ee2dfffa1694ec335e2b"
+    },
+    "1221600": {
+      "meanings": [
+        "胆小",
+        "遇事容易畏缩"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "0c70a5eeb28332edcbce677b1c97e96814c6433c70c6e81cfc9e3d14a49a18f2",
+      "review_hash": "8af04ae77a31e7a40991810a1977f2848e03f01eac2260885539998b3d2db807"
+    },
+    "2056570": {
+      "meanings": [
+        "有耐心",
+        "能沉住气"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "3b17a57e0d54d329610914ccd74eb7c100e2f480f6d9961229337189caa93c99",
+      "review_hash": "c35e4889c7bf9426342675c722bad39d0c98ee7009c33324fed38c0c4df95de8"
+    },
+    "1221620": {
+      "meanings": [
+        "性急",
+        "容易动怒"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "74c5d0adf855dd86454650976951221b8d65b07ff07711e1558812cf07be8e0b",
+      "review_hash": "b4ee313298aa5a2f776433f81c18ab12b841b81081727219d6e0283349b0aa0f"
+    },
+    "1221640": {
+      "meanings": [
+        "周到",
+        "懂得体察别人的需要"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "353f4f7cb1daa25cc35c9d24aab302d0edae3458e08b1c19a2f38404b1ac652e",
+      "review_hash": "ca8827b78c11ff5841a8e70a13acc4453e6cda5e824735de4bc28ef313648491"
+    },
+    "1591980": {
+      "meanings": [
+        "顾及别人",
+        "格外费心留意"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "07088c2835aeafa0528dd5a871d70859348e03cb555370cd840b99936fbaad53",
+      "review_hash": "b4ddc097c178c21afd6b28add5fbbc82e3a22bb5d519edd325c713a073c35eab"
+    },
+    "1929960": {
+      "meanings": [
+        "胆怯",
+        "性子软、不敢坚持己见"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "cc9e4cf8ebcd57d877648c429e12d23f9d84ac11a0493821262719116cc93d87",
+      "review_hash": "2626c4bb38d7badb6a4f2b3a3e37f807cdf6a5569e37ba4ceff5fbfc990d6ca0"
+    }
+  }
+}

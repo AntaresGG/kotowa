@@ -12,6 +12,8 @@ def test_n2_learning_quiz_and_retry(browser, site_url):
     page.on("pageerror", lambda error: errors.append(str(error)))
     page.goto(f"{site_url}n2/")
     page.get_by_role("link", name="N2 备考词汇").click()
+    page.get_by_role("link", name="题型练习").click()
+    page.locator('#n2-mode [data-mode="learn"]').click()
     expect(page.locator("#n2-count")).to_have_text("120 个项目")
     page.locator("#n2-topic").select_option("verbs")
     expect(page.locator("#n2-count")).to_have_text("24 个项目")
@@ -74,7 +76,8 @@ def test_n2_filters_and_storage_failure(browser, site_url):
 
     page = browser.new_page(locale="en-US", viewport={"width": 320, "height": 800})
     page.add_init_script("Object.defineProperty(window, 'localStorage', {get() {throw new Error('Storage blocked')}})")
-    page.goto(f"{site_url}n2/preparation/")
+    page.goto(f"{site_url}n2/preparation/practice/")
+    page.locator('#n2-mode [data-mode="learn"]').click()
     expect(page.locator("#n2-count")).to_have_text("120 items")
     page.locator("#n2-search").fill("きがあう")
     expect(page.locator("#n2-detail h2")).to_have_text("気が合う")

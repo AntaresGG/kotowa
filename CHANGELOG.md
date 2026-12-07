@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Cover all 842 distinct source forms in the 22-page N2 vocabulary guide. Add source-page filtering and resumable self-tests for the full guide. Link the six-format exam practice bank from the same N2 hub.
+
 - Add the N2 vocabulary preparation course with five study topics, six vocabulary question types and a separate mistake queue. Retry missed items in an alternate context and save linked words to the existing focused-review collection.
 
 - Integrate kana, verb conjugation and word-class lessons into Foundations with shared themes, bilingual controls, dictionary/grammar links and focused review. Reconcile legacy content against canonical Kotowa data; keep lesson progress and quiz totals separate from flashcard scheduling. Add repeatable cross-origin kana progress transfer, JSON backups and guarded Nginx redirects for the original three pages.

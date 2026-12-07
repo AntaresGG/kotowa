@@ -2020,7 +2020,9 @@
       "id": "koodo",
       "topic": "loanwords",
       "reference": {
-        "vocab_id": "9c3ddb98b7"
+        "jmdict_id": 2855837,
+        "word": "コード",
+        "reading": "コード"
       },
       "gloss": "electrical cord or cable",
       "note": "Choose the cable sense when power and a plug are involved. コード can also mean a code in other contexts.",

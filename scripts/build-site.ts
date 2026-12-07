@@ -22,6 +22,8 @@ import { buildLearningData } from './lib/learning.ts';
 import { learningPages, legacyMigrationPage, MODULE_TITLES } from './lib/learning-pages.ts';
 import { buildPreparationData, TOPICS, QUESTION_TYPES } from './lib/n2-preparation.ts';
 import { preparationPage, PREPARATION_PATH, PREPARATION_TITLE } from './lib/n2-preparation-page.ts';
+import { buildGuideData } from './lib/n2-guide.ts';
+import { guidePage, GUIDE_PATH } from './lib/n2-guide-page.ts';
 
 // ---------------------------------------------------------------------------
 // Data
@@ -101,6 +103,7 @@ const grammarPath = (g: Grammar) => `grammar/${g.id}.html`;
 const vocabularyPaths = new Map(allVocab.map(v => [v.id, vocabPath(v)]));
 const learningData = buildLearningData(allVocab, allGrammar, vocabularyPaths);
 const preparationData = buildPreparationData(allVocab, vocabularyPaths);
+const guideData = buildGuideData(allVocab, vocabularyPaths, preparationData);
 const lessonsByEntry = new Map<string, { module: keyof typeof MODULE_TITLES; id: string }[]>();
 for (const [module, rows] of Object.entries(learningData)) for (const row of rows) {
   const keys = [...(row.vocab ? [`vocab:${row.vocab.id}`] : []), ...row.grammar.map(g => `grammar:${g.id}`)];
@@ -208,7 +211,7 @@ const scriptVersions = new Map<string, string>();
 /** Shared receiver faceplate; readings come from the dataset or the active flashcard deck. */
 function silverReceiver(root: string, path: string): string {
   const flashcards = path === 'flashcards.html';
-  const lesson = /^learn\/(kana|verbs|word-classes)\//.test(path) || path === PREPARATION_PATH;
+  const lesson = /^learn\/(kana|verbs|word-classes)\//.test(path) || path === PREPARATION_PATH || path === GUIDE_PATH;
   const dynamic = flashcards || lesson;
   const meter = (id: string, label: string, subtitle: string, value: number, maximum: number) => {
     const point = (angle: number, radius: number) => {
@@ -918,6 +921,7 @@ const legacyOrigins = (process.env.LEARNING_LEGACY_ORIGINS ?? '').split(',').fil
   return url.origin;
 });
 for (const page of learningPages([...new Set(legacyOrigins)])) writePage(page);
+writePage(guidePage());
 writePage(preparationPage());
 mkdirSync(join(OUT, 'legacy-migration'), { recursive: true });
 writeFileSync(join(OUT, 'legacy-migration/index.html'), legacyMigrationPage(SITE_URL));
@@ -927,5 +931,6 @@ for (const [module, entries] of Object.entries(learningData)) {
 }
 writeFileSync(join(OUT, 'data', 'n2-preparation.json'),
   JSON.stringify({ topics: TOPICS, types: QUESTION_TYPES, units: preparationData }));
+writeFileSync(join(OUT, 'data', 'n2-guide.json'), JSON.stringify(guideData));
 writeSeo();
 console.log(`Site: ${pages.length} pages -> ${OUT}`);

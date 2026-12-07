@@ -6,7 +6,6 @@
   const esc = value => String(value).replace(/[&<>"']/g, char => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;',
   })[char]);
-  const focusKey = 'kotowa:fc:focus:v1';
   const storageMessage = 'Browser storage is unavailable. Changes will last only while this page stays open.';
   const instructions = {
     reading: 'Choose how to read the highlighted word.',
@@ -32,30 +31,15 @@
     catch (error) { notify(storageMessage); }
   }
 
-  function collection() {
-    const value = JSON.parse(localStorage.getItem(focusKey) || '{}');
-    if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('Invalid focused collection');
-    return value;
-  }
-
   function saved(vocab) {
-    try {
-      const ids = collection()['vocab:' + vocab.level];
-      return Array.isArray(ids) && ids.includes(vocab.id);
-    }
+    try { return Core.focused(localStorage, vocab); }
     catch (error) { return false; }
   }
 
   function toggleFocus(vocab) {
     try {
-      const focus = collection();
-      const deck = 'vocab:' + vocab.level;
-      const ids = Array.isArray(focus[deck]) ? focus[deck] : [];
-      const removing = ids.includes(vocab.id);
-      focus[deck] = removing ? ids.filter(id => id !== vocab.id) : [...ids, vocab.id];
-      localStorage.setItem(focusKey, JSON.stringify(focus));
-      localStorage.removeItem('openjlpt:fc:' + deck + ':focus-session');
-      notify(removing ? 'Removed from focused review.' : 'Saved for focused review.');
+      const focused = Core.toggleFocused(localStorage, vocab);
+      notify(focused ? 'Saved for focused review.' : 'Removed from focused review.');
     } catch (error) {
       notify('Browser storage is unavailable. The card could not be saved.');
     }
@@ -218,11 +202,12 @@
     const payload = await response.json();
     data = Core.catalog(payload.units);
     labels = payload.types;
+    current = data.byUnit.get(new URLSearchParams(location.search).get('item'));
     try { loadRecord(localStorage.getItem(Core.KEY)); notify(); }
     catch (error) { record = Core.normalize(null, data); notify(storageMessage); }
     if (!data.units.length) throw new Error('N2 preparation data is empty');
     $('n2-ready').hidden = false;
-    selectMode(record.round?.mode || 'learn');
+    selectMode(current ? 'learn' : record.round?.mode || 'quiz');
 
     $('n2-mode').addEventListener('click', event => {
       const button = event.target.closest('button[data-mode]');
@@ -277,7 +262,7 @@
     });
     document.addEventListener('kotowa:language', render);
     window.addEventListener('storage', event => {
-      if (event.key === focusKey && mode === 'learn') renderDetail();
+      if (event.key === Core.FOCUS_KEY && mode === 'learn') renderDetail();
       if (event.key !== Core.KEY) return;
       try { loadRecord(event.newValue); } catch (error) { return; }
       selectMode(mode);

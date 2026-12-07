@@ -2,6 +2,7 @@
 (function (root) {
   'use strict';
   const KEY = 'kotowa:n2-preparation:v1';
+  const FOCUS_KEY = 'kotowa:fc:focus:v1';
   const LIMIT = 10;
   const count = value => Number.isSafeInteger(value) && value >= 0 ? value : 0;
 
@@ -90,5 +91,27 @@
     return true;
   }
 
-  root.KotowaN2Prep = { KEY, LIMIT, catalog, normalize, eligible, start, answer };
+  function focusedCollection(storage) {
+    const value = JSON.parse(storage.getItem(FOCUS_KEY) || '{}');
+    if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error('Invalid focused collection');
+    return value;
+  }
+
+  function focused(storage, vocab) {
+    const values = focusedCollection(storage)['vocab:' + vocab.level];
+    return Array.isArray(values) && values.includes(vocab.id);
+  }
+
+  function toggleFocused(storage, vocab) {
+    const collection = focusedCollection(storage);
+    const deck = 'vocab:' + vocab.level;
+    const ids = Array.isArray(collection[deck]) ? collection[deck] : [];
+    const removing = ids.includes(vocab.id);
+    collection[deck] = removing ? ids.filter(id => id !== vocab.id) : [...ids, vocab.id];
+    storage.setItem(FOCUS_KEY, JSON.stringify(collection));
+    storage.removeItem('openjlpt:fc:' + deck + ':focus-session');
+    return !removing;
+  }
+
+  root.KotowaN2Prep = { KEY, LIMIT, FOCUS_KEY, catalog, normalize, eligible, start, answer, focused, toggleFocused };
 })(typeof window !== 'undefined' ? window : globalThis);

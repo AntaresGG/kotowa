@@ -38,6 +38,11 @@
 .n2-feedback { border-inline-start: 3px solid var(--border); padding-inline-start: 12px; }
 .n2-feedback p { margin-block: 6px; }
 
+.guide-sense + .guide-sense { border-top: 1px solid var(--border); padding-top: 8px; }
+.guide-sense .guide-reading { margin-bottom: 4px; }
+.guide-reading + p { margin-top: 4px; }
+#guide-pagination { margin-block: 12px 0; }
+
 @media (max-width: 420px) {
   .n2-history-list { grid-template-columns: minmax(0, 1fr); }
 }

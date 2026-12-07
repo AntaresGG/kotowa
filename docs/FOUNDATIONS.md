@@ -72,10 +72,24 @@ Silver Era checks when changing shared layout or progress presentation.
 
 ## N2 vocabulary preparation
 
-`/n2/preparation/` is linked from the N2 hub and vocabulary list. The first
-edition has 120 units across five topics and 240 original questions across the six
-JLPT N2 vocabulary formats. Each unit has two contexts. Mixed rounds sample
-available formats, and mistake rounds use the alternate context for each item.
+`/n2/preparation/` is linked from the N2 hub and vocabulary list. It covers
+all 851 records across the 22 pages of the provided N2 vocabulary guide,
+as 842 distinct source forms. Learners can filter by source page and word
+class or search the displayed term, original form, reading and meaning.
+Self-test queues include every word in the selection.
+
+The source inventory in `sources/learning/n2-guide.json` records the guide's
+SHA-256 and each term's page and row. Repeated terms retain every source
+position. The builder validates every position and resolves stable vocabulary
+IDs or JMdict supplement entries. Choose the reading and sense supported by
+the guide context. Corrected forms also keep their original search spelling.
+Reviewed Chinese meanings for supplements live in `sources/zh-CN/n2-guide.json`.
+Guide self-test state lives in `kotowa:n2-guide:v1`.
+
+`/n2/preparation/practice/` provides the existing 240 original questions across
+the six JLPT N2 vocabulary formats. Each authored unit has two contexts.
+Mixed rounds sample available formats, and mistake rounds use the alternate
+context for each item.
 
 The Japanese and English teaching material lives in
 `sources/learning/n2-preparation.json`. Its Chinese material and per-unit review
@@ -94,5 +108,6 @@ questions or marking a course item studied leaves daily flashcard scoring
 independent.
 
 Run `npm test` for source and round validation. Build the static site and use
-`tests/test_n2_preparation.py` to check navigation, language switching, focus
-collection integration, browser reload and alternate-context retry.
+`tests/test_n2_guide.py` and `tests/test_n2_preparation.py` to check inventory
+coverage, navigation, language switching, focus collection integration,
+browser reload and retry.
