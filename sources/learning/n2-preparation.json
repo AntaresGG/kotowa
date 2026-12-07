@@ -1,0 +1,2857 @@
+{
+  "version": 1,
+  "units": [
+    {
+      "id": "sukkiri",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "3d04400545"
+      },
+      "gloss": "feel refreshed; be clear and neat",
+      "note": "This describes a clear or refreshed state; すっかり means “completely”.",
+      "collocations": [
+        "気分がすっきりする",
+        "部屋がすっきりする"
+      ],
+      "examples": [
+        "部屋を片付けたら、気分が[すっきり]した。",
+        "長く悩んでいたことを話したら、頭が[すっきり]した。"
+      ],
+      "type": "context",
+      "distractors": [
+        "すっかり",
+        "いよいよ",
+        "どうせ"
+      ]
+    },
+    {
+      "id": "sukkari",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "44f773f94f"
+      },
+      "gloss": "completely; entirely",
+      "note": "It marks a complete change or result; すっきり describes the resulting clear feeling.",
+      "collocations": [
+        "すっかり忘れる",
+        "すっかり変わる"
+      ],
+      "examples": [
+        "約束を[すっかり]忘れて、家で映画を見ていた。",
+        "再開発で町の景色が[すっかり]変わった。"
+      ],
+      "type": "context",
+      "distractors": [
+        "すっきり",
+        "せめて",
+        "こっそり"
+      ]
+    },
+    {
+      "id": "sappari",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "e4e0df7a25"
+      },
+      "gloss": "not at all, with a negative",
+      "note": "With a negative predicate, さっぱり means 全く. In a positive context it can mean refreshing.",
+      "collocations": [
+        "さっぱり分からない",
+        "さっぱり覚えていない"
+      ],
+      "examples": [
+        "説明を聞いたが、操作の仕方が[さっぱり]分からない。",
+        "酔っていたせいか、帰り道のことは[さっぱり]覚えていない。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "少しだけ",
+        "とっくに",
+        "順番に"
+      ],
+      "answer": "全く"
+    },
+    {
+      "id": "kossori",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "9bc707785c"
+      },
+      "gloss": "secretly, without being noticed",
+      "note": "The point is keeping an action from being noticed, not just doing it quietly.",
+      "collocations": [
+        "こっそり準備する",
+        "こっそり見る"
+      ],
+      "examples": [
+        "友達を驚かせようと、本人には[こっそり]ケーキを用意した。",
+        "発表前の原稿を、誰にも言わずに[こっそり]直した。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "順番を守って",
+        "声をそろえて",
+        "思い切って"
+      ],
+      "answer": "人に気づかれないように"
+    },
+    {
+      "id": "battari",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "1038a70c3e"
+      },
+      "gloss": "by chance, of running into someone",
+      "note": "With 会う it stresses an unplanned encounter. It can also describe a sudden fall or stop.",
+      "collocations": [
+        "駅でばったり会う",
+        "道でばったり出くわす"
+      ],
+      "examples": [
+        "約束もしていなかったのに、駅で恩師に[ばったり]会った。",
+        "旅行先の小さな店で、昔の同僚に[ばったり]出くわした。"
+      ],
+      "type": "context",
+      "distractors": [
+        "一斉に",
+        "めっきり",
+        "せめて"
+      ]
+    },
+    {
+      "id": "bonyari",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "20410e72ff"
+      },
+      "gloss": "vaguely; in a daze",
+      "note": "With perception, ぼんやり contrasts with はっきり. It also describes an unfocused mind.",
+      "collocations": [
+        "ぼんやり見える",
+        "ぼんやりする"
+      ],
+      "examples": [
+        "霧の向こうに橋の輪郭が[ぼんやり]見えた。",
+        "遠くの看板は暗くて、文字が[ぼんやり]としか見えない。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "驚くほど速く",
+        "音を立てずに",
+        "細かいところまで"
+      ],
+      "answer": "はっきりしない状態で"
+    },
+    {
+      "id": "sotto",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "5cf06f835b"
+      },
+      "gloss": "gently; without disturbing",
+      "note": "The physical action is gentle or quiet. こっそり highlights keeping an action secret.",
+      "collocations": [
+        "そっと置く",
+        "そっと閉める"
+      ],
+      "examples": [
+        "赤ちゃんを起こさないように、ドアを[そっと]閉めた。",
+        "壊れやすい模型なので、両手で持って台の上に[そっと]置いてください。"
+      ],
+      "type": "context",
+      "distractors": [
+        "とっくに",
+        "めっきり",
+        "すっかり"
+      ]
+    },
+    {
+      "id": "iyoiyo",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "17c46940e9"
+      },
+      "gloss": "at last, as the expected moment arrives",
+      "note": "Use it as a long-awaited event approaches or starts. とっくに puts a result well in the past.",
+      "collocations": [
+        "いよいよ本番だ",
+        "いよいよ始まる"
+      ],
+      "examples": [
+        "一年かけて準備した大会が、明日[いよいよ]開幕する。",
+        "試験会場に着くと、[いよいよ]本番だという実感がわいた。"
+      ],
+      "type": "context",
+      "distractors": [
+        "とっくに",
+        "うっかり",
+        "ぼんやり"
+      ]
+    },
+    {
+      "id": "tokkuni",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "9b8ecc5c1f"
+      },
+      "gloss": "long since; already a long time ago",
+      "note": "The speaker considers the relevant time long past, often correcting a mistaken assumption.",
+      "collocations": [
+        "とっくに終わる",
+        "とっくに気づく"
+      ],
+      "examples": [
+        "まだ会議中だと思ったの？　会議なら[とっくに]終わったよ。",
+        "返事を待っていたそうだが、私は先週[とっくに]送っていた。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "今すぐに",
+        "少しずつ",
+        "残らず"
+      ],
+      "answer": "ずっと前に"
+    },
+    {
+      "id": "akumade",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "a542a76c28"
+      },
+      "gloss": "strictly; to the end within a stated position",
+      "note": "It defines a limit or a position the speaker will maintain. 一応 indicates a provisional step or result.",
+      "collocations": [
+        "あくまで目安だ",
+        "あくまで参考にする"
+      ],
+      "examples": [
+        "この数字は[あくまで]目安で、実際の料金は当日決まります。",
+        "ここに書いたのは[あくまで]私個人の意見で、会社の方針ではない。"
+      ],
+      "type": "context",
+      "distractors": [
+        "うっかり",
+        "思わず",
+        "そっと"
+      ]
+    },
+    {
+      "id": "wazato",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "b778777901"
+      },
+      "gloss": "deliberately, on purpose",
+      "note": "わざと signals intent, while うっかり points to carelessness and 思わず to an unplanned reaction.",
+      "collocations": [
+        "わざと負ける",
+        "わざと間違える"
+      ],
+      "examples": [
+        "答えを知っていたが、相手を試すために[わざと]間違えた。",
+        "兄は弟を喜ばせようと、最後の対戦で[わざと]負けた。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "不注意で",
+        "反射的に",
+        "運よく"
+      ],
+      "answer": "意図的に"
+    },
+    {
+      "id": "masaka",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "524a699a99"
+      },
+      "gloss": "surely not; an expression of disbelief",
+      "note": "Often frames surprise with とは or なんて. どうせ predicts an outcome with resignation.",
+      "collocations": [
+        "まさか〜とは思わない",
+        "まさかそんなことが"
+      ],
+      "examples": [
+        "こんなに小さな町で[まさか]高校の同級生に会うとは思わなかった。",
+        "晴天だったのに、[まさか]午後から雪になるなんて。"
+      ],
+      "type": "context",
+      "distractors": [
+        "こっそり",
+        "めっきり",
+        "一応"
+      ]
+    },
+    {
+      "id": "yokei",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "a941e4dd4a"
+      },
+      "gloss": "even more, often as an unwelcome result",
+      "note": "余計に can intensify an outcome; 余計な means unnecessary or unwanted.",
+      "collocations": [
+        "余計に不安になる",
+        "余計なお世話"
+      ],
+      "examples": [
+        "安心させるつもりの説明だったが、聞いた人は[余計]に不安になった。",
+        "眠ろうと焦れば焦るほど、[余計]に目がさえてきた。"
+      ],
+      "type": "context",
+      "distractors": [
+        "うっかり",
+        "こっそり",
+        "とっく"
+      ]
+    },
+    {
+      "id": "ichiou",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "99ff21adbb"
+      },
+      "gloss": "for now; as a preliminary check",
+      "note": "Use it for a preliminary or precautionary step that leaves some uncertainty.",
+      "collocations": [
+        "一応確認する",
+        "一応持っていく"
+      ],
+      "examples": [
+        "雨は降らない予報だが、念のため[一応]傘を持っていく。",
+        "提出する前に、計算が合っているか[一応]確認しておこう。"
+      ],
+      "type": "context",
+      "distractors": [
+        "思わず",
+        "めっきり",
+        "まさか"
+      ]
+    },
+    {
+      "id": "semete",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "5b1670aea6"
+      },
+      "gloss": "at least, as a minimum wish",
+      "note": "せめて sets the minimum the speaker hopes for when more is difficult.",
+      "collocations": [
+        "せめて一度",
+        "せめて連絡だけでも"
+      ],
+      "examples": [
+        "泊めるのが難しければ、[せめて]雨がやむまでここで待たせてください。",
+        "全員で集まれないなら、[せめて]代表者だけでも話し合おう。"
+      ],
+      "type": "context",
+      "distractors": [
+        "とっくに",
+        "めっきり",
+        "一斉に"
+      ]
+    },
+    {
+      "id": "ikinari",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "ad6b4ebbf6"
+      },
+      "gloss": "suddenly; without warning",
+      "note": "いきなり focuses on an abrupt start. たちまち focuses on how fast a result follows.",
+      "collocations": [
+        "いきなり話し出す",
+        "いきなり止まる"
+      ],
+      "examples": [
+        "静かな教室で、彼は[いきなり]大声で歌い始めた。",
+        "何の前触れもなく、機械が[いきなり]止まった。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "順番に",
+        "次第に",
+        "前もって"
+      ],
+      "answer": "突然"
+    },
+    {
+      "id": "tachimachi",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "5e124cf29c"
+      },
+      "gloss": "in no time; almost immediately",
+      "note": "It is the short time needed for a visible outcome, not simply the abrupt beginning.",
+      "collocations": [
+        "たちまち広がる",
+        "たちまち売り切れる"
+      ],
+      "examples": [
+        "発売と同時に注文が集中し、新商品は[たちまち]売り切れた。",
+        "知らせを聞いた人が次々と連絡し、うわさは町中に[たちまち]広がった。"
+      ],
+      "type": "context",
+      "distractors": [
+        "せめて",
+        "そっと",
+        "どうせ"
+      ]
+    },
+    {
+      "id": "ukkari",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "079b23ed2d"
+      },
+      "gloss": "carelessly; inadvertently",
+      "note": "The context points to lack of attention. A deliberate action takes わざと.",
+      "collocations": [
+        "うっかり忘れる",
+        "うっかり押す"
+      ],
+      "examples": [
+        "急いでいて、[うっかり]財布を家に置いてきてしまった。",
+        "よく確認せずに、[うっかり]削除ボタンを押してしまった。"
+      ],
+      "type": "context",
+      "distractors": [
+        "わざと",
+        "せめて",
+        "いよいよ"
+      ]
+    },
+    {
+      "id": "mekkiri",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "8093d21731"
+      },
+      "gloss": "noticeably, of a change",
+      "note": "Common with a noticeable change over time, especially a season or frequency.",
+      "collocations": [
+        "めっきり寒くなる",
+        "めっきり減る"
+      ],
+      "examples": [
+        "九月の終わりを過ぎて、朝晩は[めっきり]涼しくなった。",
+        "近くに新駅ができてから、この停留所の利用者が[めっきり]減った。"
+      ],
+      "type": "context",
+      "distractors": [
+        "こっそり",
+        "せめて",
+        "一応"
+      ]
+    },
+    {
+      "id": "nantonaku",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "d879d1dee2"
+      },
+      "gloss": "somehow; without a clear reason",
+      "note": "The feeling or impression is present, but its reason cannot be clearly named.",
+      "collocations": [
+        "なんとなく気になる",
+        "なんとなく分かる"
+      ],
+      "examples": [
+        "特に根拠はないが、[なんとなく]今日はいいことがありそうだ。",
+        "理由は説明できないのに、あの一言が[なんとなく]気になる。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "十分な証拠をもとに",
+        "決まりを守って",
+        "考えを整理して"
+      ],
+      "answer": "はっきりした理由もなく"
+    },
+    {
+      "id": "douse",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "368baf2dfb"
+      },
+      "gloss": "anyway, given an assumed outcome",
+      "note": "Often introduces resignation about an expected outcome; どうせなら proposes using the situation.",
+      "collocations": [
+        "どうせ〜ない",
+        "どうせなら"
+      ],
+      "examples": [
+        "「[どうせ]間に合わない」と決めつけず、まず電話をかけてみよう。",
+        "[どうせ]なら、帰りに資料も受け取ってこよう。"
+      ],
+      "type": "context",
+      "distractors": [
+        "めっきり",
+        "とっくに",
+        "せめて"
+      ]
+    },
+    {
+      "id": "omowazu",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "7942f6b1d6"
+      },
+      "gloss": "involuntarily; before one realizes it",
+      "note": "It describes an instinctive reaction. うっかり is an error caused by inattention.",
+      "collocations": [
+        "思わず笑う",
+        "思わず声が出る"
+      ],
+      "examples": [
+        "幼い子の思いがけない一言に、[思わず]笑ってしまった。",
+        "後ろから突然名前を呼ばれて、[思わず]振り向いた。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "意図的に",
+        "一人ずつ",
+        "時間をかけて"
+      ],
+      "answer": "とっさに、考える間もなく"
+    },
+    {
+      "id": "ittan",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "e2c0c40491"
+      },
+      "gloss": "temporarily, before a next step",
+      "note": "With a later action explicit, 一旦 marks an intermediate stop. It can also mean “once” in 一旦〜と.",
+      "collocations": [
+        "一旦止める",
+        "一旦保留にする"
+      ],
+      "examples": [
+        "修理が必要なので、[一旦]運転を止めてから点検します。",
+        "意見がまとまらないため、[一旦]結論を保留し、明日改めて話し合う。"
+      ],
+      "type": "context",
+      "distractors": [
+        "すっかり",
+        "どうせ",
+        "せめて"
+      ]
+    },
+    {
+      "id": "aratamete",
+      "topic": "adverbs",
+      "reference": {
+        "vocab_id": "ba30b2fc1e"
+      },
+      "gloss": "anew; on another occasion",
+      "note": "It marks doing something afresh or on a different occasion, often after a postponement.",
+      "collocations": [
+        "改めて確認する",
+        "改めて連絡する"
+      ],
+      "examples": [
+        "今日は時間がないので、日程を変えて[改めて]話し合いましょう。",
+        "申し込みの内容に変更が出たので、明日[改めて]連絡します。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "その場で急いで",
+        "本人に内緒で",
+        "初めて偶然に"
+      ],
+      "answer": "別の機会にもう一度"
+    },
+    {
+      "id": "kuzureru",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "2a2443272f"
+      },
+      "gloss": "collapse; lose shape or order",
+      "note": "The thing changing takes が. 崩す describes causing a change and takes を.",
+      "collocations": [
+        "斜面が崩れる",
+        "計画が崩れる"
+      ],
+      "examples": [
+        "大雨で山の斜面が[崩れた]。",
+        "箱を開けると、運んでいる間にケーキの形が[崩れた]ことが分かった。"
+      ],
+      "type": "context",
+      "distractors": [
+        "崩した",
+        "崩させた",
+        "崩しておいた"
+      ]
+    },
+    {
+      "id": "kuzusu",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "5eec3c9c1f"
+      },
+      "gloss": "disturb something; impair health",
+      "note": "体調を崩す means to become unwell. With a resulting collapse, the affected thing takes が with 崩れる.",
+      "collocations": [
+        "体調を崩す",
+        "姿勢を崩す"
+      ],
+      "examples": [
+        "徹夜が続いて[体調を崩した]。",
+        "旅先で[体調を崩して]、一日中ホテルで休んだ。"
+      ],
+      "type": "usage",
+      "distractors": [
+        "大雨で誰も手を触れていない斜面が自然に崩した。",
+        "椅子は誰も座っていないのに姿勢が崩した。",
+        "風で積み上げていた箱が自然に崩した。"
+      ]
+    },
+    {
+      "id": "ukabu",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "155ca82293"
+      },
+      "gloss": "come to mind; float to the surface",
+      "note": "The idea itself comes to mind with が浮かぶ. 浮かべる is transitive.",
+      "collocations": [
+        "考えが浮かぶ",
+        "水面に浮かぶ"
+      ],
+      "examples": [
+        "帰り道で、新しい企画の名前がふと[浮かんだ]。",
+        "問題を一晩考えたら、次の朝に解決策が[浮かんだ]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "浮かべた",
+        "沈めた",
+        "浮かべておいた"
+      ]
+    },
+    {
+      "id": "ukaberu",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "0fd77d7f82"
+      },
+      "gloss": "put afloat; show an expression",
+      "note": "浮かべる takes the thing floated or expression displayed as its を object.",
+      "collocations": [
+        "舟を浮かべる",
+        "笑みを浮かべる"
+      ],
+      "examples": [
+        "子どもは池に紙の舟を[浮かべた]。",
+        "その知らせを聞くと、祖父はうれしそうな笑みを[浮かべた]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "浮かんだ",
+        "余った",
+        "傾いた"
+      ]
+    },
+    {
+      "id": "katamuku",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "e085d2162c"
+      },
+      "gloss": "tilt; lean to one side",
+      "note": "傾く describes the object tilting. 傾ける describes someone tilting it.",
+      "collocations": [
+        "建物が傾く",
+        "右に傾く"
+      ],
+      "examples": [
+        "地震のあと、古い塀が道路側に[傾いた]。",
+        "片側に荷物を載せすぎたため、台車が右に[傾いた]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "傾けた",
+        "整えた",
+        "散らした"
+      ]
+    },
+    {
+      "id": "nigasu",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "ec48e85bee"
+      },
+      "gloss": "let escape; release; miss a chance",
+      "note": "The person lets a living thing escape or misses an opportunity. The animal itself 逃げる.",
+      "collocations": [
+        "魚を逃がす",
+        "機会を逃がす"
+      ],
+      "examples": [
+        "小さな魚だったので、川に[逃がした]。",
+        "救護を終えた野鳥を、森に[逃がした]。"
+      ],
+      "type": "usage",
+      "distractors": [
+        "魚が自分で水槽から逃がした。",
+        "小鳥が一羽で開いた窓から逃がした。",
+        "猫が誰の手も借りず庭から逃がした。"
+      ]
+    },
+    {
+      "id": "yabureru",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "f310871eaf"
+      },
+      "gloss": "tear; get torn",
+      "note": "The torn material takes が. Use 破る for someone tearing an object.",
+      "collocations": [
+        "紙が破れる",
+        "袋が破れる"
+      ],
+      "examples": [
+        "重い本を何冊も入れたので、紙の袋が[破れた]。",
+        "枝に引っかかって、上着の袖が[破れた]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "破った",
+        "破らせた",
+        "破っておいた"
+      ]
+    },
+    {
+      "id": "yaburu",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "aa391c76da"
+      },
+      "gloss": "tear something; break a rule or promise",
+      "note": "破る takes an object such as 紙, 規則 or 記録. Paper that tears on its own uses 破れる.",
+      "collocations": [
+        "約束を破る",
+        "記録を破る"
+      ],
+      "examples": [
+        "彼は[約束を破って]、その話を外でしてしまった。",
+        "選手は最後の試技で大会の[記録を破った]。"
+      ],
+      "type": "usage",
+      "distractors": [
+        "紙が誰にも触れられずに自然に破った。",
+        "風に飛ばされた袋が引っかかって破った。",
+        "袋の底が重みで自然に破った。"
+      ]
+    },
+    {
+      "id": "amaru",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "89251f222d"
+      },
+      "gloss": "be left over; be more than needed",
+      "note": "The remainder is the subject. A different reading of the result may call for 足りない or 不足する.",
+      "collocations": [
+        "時間が余る",
+        "席が余る"
+      ],
+      "examples": [
+        "二十人分を用意したが、十五人しか来なかったので、弁当が五つ[余った]。",
+        "予定より早く作業が終わり、帰るまでに時間が少し[余った]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "不足した",
+        "足りなかった",
+        "なくなった"
+      ]
+    },
+    {
+      "id": "totonou",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "49bd373b1e"
+      },
+      "gloss": "be ready; come into order",
+      "note": "The conditions or preparations are the subject. For arranging them, use 整える with を.",
+      "collocations": [
+        "準備が整う",
+        "条件が整う"
+      ],
+      "examples": [
+        "会場の[準備が整った]ので、予定どおり開会します。",
+        "必要な書類も許可もそろい、出発に向けた[準備が整った]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "準備を整った",
+        "準備が整えた",
+        "準備を整えたら"
+      ]
+    },
+    {
+      "id": "totonoeru",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "e2a1bdd30c"
+      },
+      "gloss": "arrange; make ready",
+      "note": "A person intentionally adjusts or prepares something. The thing acted on takes を.",
+      "collocations": [
+        "服装を整える",
+        "呼吸を整える"
+      ],
+      "examples": [
+        "深く息を吐いて[呼吸を整えた]あと、舞台に出た。",
+        "走り終えた選手は、まず[呼吸を整えた]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "呼吸が整えた",
+        "呼吸を整った",
+        "呼吸に整えた"
+      ]
+    },
+    {
+      "id": "sorou",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "1e7604b6ba"
+      },
+      "gloss": "all be present; form a complete set",
+      "note": "Use 揃う when the full set becomes available. 揃える expresses someone bringing it together.",
+      "collocations": [
+        "書類が揃う",
+        "全員が揃う"
+      ],
+      "examples": [
+        "必要な書類が全部[揃った]ので、窓口に提出した。",
+        "集合時間までに全員が[揃った]ため、すぐに出発できた。"
+      ],
+      "type": "context",
+      "distractors": [
+        "揃えた",
+        "散らした",
+        "抜いた"
+      ]
+    },
+    {
+      "id": "soroeru",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "b64bdd0f95"
+      },
+      "gloss": "assemble a set; make uniform",
+      "note": "A person prepares a complete set or makes things match, with the set as the object.",
+      "collocations": [
+        "道具を揃える",
+        "色を揃える"
+      ],
+      "examples": [
+        "作業を始める前に必要な道具をすべて[揃えた]。",
+        "見やすいように、見出しの色を全ページで[揃えた]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "揃った",
+        "余った",
+        "傾いた"
+      ]
+    },
+    {
+      "id": "chiru",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "1cc1f1f36a"
+      },
+      "gloss": "fall or scatter on its own",
+      "note": "散る takes the scattering thing as its subject. 散らす takes it as its object.",
+      "collocations": [
+        "花が散る",
+        "火花が散る"
+      ],
+      "examples": [
+        "一晩中雨が降って、桜の花が[散った]。",
+        "昨日は咲いていた花が、今朝の強風で[散った]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "散らした",
+        "散らしておいた",
+        "散らさなかった"
+      ]
+    },
+    {
+      "id": "chirasu",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "621e1a42be"
+      },
+      "gloss": "scatter something; spread it around",
+      "note": "The cause or actor takes が, and the scattered material takes を.",
+      "collocations": [
+        "紙を散らす",
+        "花びらを散らす"
+      ],
+      "examples": [
+        "開いた窓から入った風が、机の上の紙を[散らした]。",
+        "駆け回った犬が、集めたばかりの落ち葉を[散らした]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "散った",
+        "散っていた",
+        "散り始めた"
+      ]
+    },
+    {
+      "id": "tasukaru",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "9cae12b7c2"
+      },
+      "gloss": "be saved; be helped by something",
+      "note": "The person benefiting is the subject. 助ける describes someone doing the helping.",
+      "collocations": [
+        "命が助かる",
+        "〜てもらえると助かる"
+      ],
+      "examples": [
+        "書類を今日中に送ってもらえると、[助かります]。",
+        "早く発見されたおかげで、乗客全員が[助かった]。"
+      ],
+      "type": "usage",
+      "distractors": [
+        "私は川で溺れていた人を助かった。",
+        "救急隊がけが人を助かった。",
+        "警察官が迷子の子を助かった。"
+      ]
+    },
+    {
+      "id": "haeru",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "0d38dcb15b"
+      },
+      "gloss": "grow; sprout",
+      "note": "The growing thing takes が. 生やす presents the growth as caused or maintained by someone.",
+      "collocations": [
+        "草が生える",
+        "歯が生える"
+      ],
+      "examples": [
+        "水をやり始めたら、土から小さな芽が[生えた]。",
+        "子どもに初めて歯が一本[生えた]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "生やした",
+        "揃えた",
+        "散らした"
+      ]
+    },
+    {
+      "id": "hayasu",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "6fc9543bfe"
+      },
+      "gloss": "grow or wear a beard",
+      "note": "ひげを生やす describes growing one’s beard. For the beard growing, say ひげが生える.",
+      "collocations": [
+        "ひげを生やす",
+        "口ひげを生やす"
+      ],
+      "examples": [
+        "役作りのため、俳優は長いひげを[生やした]。",
+        "以前は毎朝そっていたが、引退を機に口ひげを[生やした]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "生えた",
+        "傾いた",
+        "助かった"
+      ]
+    },
+    {
+      "id": "kumitateru",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "0798193207"
+      },
+      "gloss": "assemble parts into a whole",
+      "note": "Use it for putting parts together according to a structure or plan.",
+      "collocations": [
+        "家具を組み立てる",
+        "部品を組み立てる"
+      ],
+      "examples": [
+        "説明書を見ながら、ばらばらの部品で棚を[組み立てた]。",
+        "購入した自転車は、店員が部品を取り付けて[組み立てた]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "取り消した",
+        "散らした",
+        "逃がした"
+      ]
+    },
+    {
+      "id": "hikiukeru",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "7c1b863243"
+      },
+      "gloss": "undertake; accept responsibility",
+      "note": "引き受ける is accepting a task or responsibility offered to you.",
+      "collocations": [
+        "仕事を引き受ける",
+        "役を引き受ける"
+      ],
+      "examples": [
+        "皆が忙しかったので、私が当日の司会を[引き受けた]。",
+        "困っている同僚に頼まれ、商品の問い合わせ対応を[引き受けた]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "引き返した",
+        "引っ込んだ",
+        "取り消した"
+      ]
+    },
+    {
+      "id": "hikkomu",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "1a15a8fe4a"
+      },
+      "gloss": "go back inside; withdraw",
+      "note": "With a place destination, it means withdrawing to the inside. It can also refer to a protrusion receding.",
+      "collocations": [
+        "部屋に引っ込む",
+        "奥に引っ込む"
+      ],
+      "examples": [
+        "玄関まで顔を出したが、寒かったので部屋に[引っ込んだ]。",
+        "猫は人の気配に気づくと、すぐ戸棚の奥に[引っ込んだ]。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "外へ飛び出した",
+        "声をかけた",
+        "その場で横になった"
+      ],
+      "answer": "奥へ戻った"
+    },
+    {
+      "id": "torikesu",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "64e102cee4"
+      },
+      "gloss": "cancel; revoke",
+      "note": "It reverses an existing booking, decision or statement.",
+      "collocations": [
+        "予約を取り消す",
+        "決定を取り消す"
+      ],
+      "examples": [
+        "旅行の日程が変わり、仮に入れていた予約を[取り消した]。",
+        "条件の確認に誤りがあったため、担当者は先ほどの決定を[取り消した]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "組み立てた",
+        "引き受けた",
+        "散らした"
+      ]
+    },
+    {
+      "id": "todoku",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "37b92c0329"
+      },
+      "gloss": "arrive; reach its destination",
+      "note": "The parcel, message or sound is the subject. 届ける describes the sender’s action.",
+      "collocations": [
+        "荷物が届く",
+        "声が届く"
+      ],
+      "examples": [
+        "昨日発送した荷物が、今朝ようやく[届いた]。",
+        "いくら叫んでも、遠くの作業員に声が[届いた]とは思えなかった。"
+      ],
+      "type": "context",
+      "distractors": [
+        "届けた",
+        "整えた",
+        "逃がした"
+      ]
+    },
+    {
+      "id": "todokeru",
+      "topic": "verbs",
+      "reference": {
+        "vocab_id": "bc1e0c2895"
+      },
+      "gloss": "deliver something to someone or somewhere",
+      "note": "The item delivered takes を and the recipient or destination commonly takes に.",
+      "collocations": [
+        "荷物を届ける",
+        "書類を届ける"
+      ],
+      "examples": [
+        "道で拾った財布を、近くの交番に[届けた]。",
+        "配達員が会議の資料を事務所に[届けた]。"
+      ],
+      "type": "context",
+      "distractors": [
+        "届いた",
+        "揃った",
+        "破れた"
+      ]
+    },
+    {
+      "id": "youshi",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "f26561e17b"
+      },
+      "gloss": "gist; main points",
+      "note": "Read 要 as よう and 旨 as し. The word summarizes central points.",
+      "collocations": [
+        "講演の要旨",
+        "報告書の要旨"
+      ],
+      "examples": [
+        "講演の[要旨]を二百字以内にまとめた。",
+        "発表者には、事前に報告の[要旨]を提出してもらいます。"
+      ],
+      "type": "reading",
+      "distractors": [
+        "ようじ",
+        "ようち",
+        "ようい"
+      ]
+    },
+    {
+      "id": "chokuzen",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "e9022c75fe"
+      },
+      "gloss": "immediately before",
+      "note": "The reading is ちょくぜん. 直後 is the matching expression for immediately afterward.",
+      "collocations": [
+        "出発の直前",
+        "締切の直前"
+      ],
+      "examples": [
+        "出発の[直前]に雨が降り出した。",
+        "締切の[直前]まで申込書を見直した。"
+      ],
+      "type": "reading",
+      "distractors": [
+        "ちょくせん",
+        "じきぜん",
+        "じかまえ"
+      ]
+    },
+    {
+      "id": "joujun",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "d52725aae3"
+      },
+      "gloss": "first ten days of a month",
+      "note": "旬 is じゅん in 上旬, 中旬 and 下旬.",
+      "collocations": [
+        "四月上旬",
+        "上旬に公開する"
+      ],
+      "examples": [
+        "展示会は五月[上旬]に始まる予定だ。",
+        "選考結果は来月[上旬]に知らせます。"
+      ],
+      "type": "reading",
+      "distractors": [
+        "じょうしゅん",
+        "うえじゅん",
+        "うえしゅん"
+      ]
+    },
+    {
+      "id": "deiriguchi",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "573b247c42"
+      },
+      "gloss": "entrance and exit",
+      "note": "Combine 出入り, でいり, with 口, ぐち. The word can also be written 出入り口.",
+      "collocations": [
+        "建物の出入口",
+        "出入口を確保する"
+      ],
+      "examples": [
+        "工事中は建物の[出入口]が一か所に限られます。",
+        "荷物を置くと通れなくなるので、[出入口]をふさがないでください。"
+      ],
+      "type": "reading",
+      "distractors": [
+        "でいりくち",
+        "しゅつにゅうぐち",
+        "いりでぐち"
+      ]
+    },
+    {
+      "id": "tegoro",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "6a5cce1ae6"
+      },
+      "gloss": "manageable; reasonably priced",
+      "note": "手 is て and 頃 is voiced to ごろ in this word.",
+      "collocations": [
+        "手頃な値段",
+        "手頃な大きさ"
+      ],
+      "examples": [
+        "持ち歩きやすい[手頃]な大きさのノートを買った。",
+        "学生にも買える[手頃]な値段に設定した。"
+      ],
+      "type": "reading",
+      "distractors": [
+        "てころ",
+        "しゅごろ",
+        "しゅけい"
+      ]
+    },
+    {
+      "id": "meyasu",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "1782d38488"
+      },
+      "gloss": "rough guide; benchmark",
+      "note": "Both parts take native readings here. A 目安 is an approximate guide.",
+      "collocations": [
+        "時間の目安",
+        "一人分の目安"
+      ],
+      "examples": [
+        "駅まで歩く時間の[目安]は十五分です。",
+        "一人分を量るときは、この線を[目安]にしてください。"
+      ],
+      "type": "reading",
+      "distractors": [
+        "もくあん",
+        "めあん",
+        "もくやす"
+      ]
+    },
+    {
+      "id": "seisho",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "dbd84cdab0"
+      },
+      "gloss": "make a clean final copy",
+      "note": "清書 is せいしょ. The task is copying a draft neatly after revision.",
+      "collocations": [
+        "下書きを清書する",
+        "清書した原稿"
+      ],
+      "examples": [
+        "先生に見てもらった下書きを[清書]した。",
+        "文章の直しが終わったら、提出用に[清書]してください。"
+      ],
+      "type": "reading",
+      "distractors": [
+        "せいじょ",
+        "しょうしょ",
+        "せいがき"
+      ]
+    },
+    {
+      "id": "katei-process",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "4e4af58c4d"
+      },
+      "gloss": "process; course of development",
+      "note": "過程 describes steps that a change passes through; 課程 is an organized program of study.",
+      "collocations": [
+        "成長の過程",
+        "検討の過程"
+      ],
+      "examples": [
+        "植物が成長する[過程]を毎日写真に撮った。",
+        "事故の原因を調べる[過程]で、別の問題も見つかった。"
+      ],
+      "type": "spelling",
+      "distractors": [
+        "課程",
+        "家庭",
+        "仮定"
+      ]
+    },
+    {
+      "id": "katei-course",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "f865797384"
+      },
+      "gloss": "curriculum; formal program",
+      "note": "Use 課程 for a defined academic program that can be completed. 過程 refers to progress over time.",
+      "collocations": [
+        "博士課程",
+        "課程を修了する"
+      ],
+      "examples": [
+        "大学院の博士[課程]に進むことにした。",
+        "規定の[課程]を修了すると、修了証が発行されます。"
+      ],
+      "type": "spelling",
+      "distractors": [
+        "過程",
+        "家庭",
+        "仮定"
+      ]
+    },
+    {
+      "id": "koushi",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "ef6d8917c7"
+      },
+      "gloss": "instructor; lecturer",
+      "note": "講師 is the person who teaches. 講義 is the lecture itself, and 教師 has a different reading.",
+      "collocations": [
+        "講師を招く",
+        "研修の講師"
+      ],
+      "examples": [
+        "研修では、外部から専門の[講師]を招いた。",
+        "新人研修の[講師]として、安全面の注意を説明した。"
+      ],
+      "type": "spelling",
+      "distractors": [
+        "講義",
+        "教師",
+        "行使"
+      ]
+    },
+    {
+      "id": "tekikaku",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "04bfe8ab7f"
+      },
+      "gloss": "accurate and appropriate",
+      "note": "的確 emphasizes hitting the actual point. 適格 means meeting qualifications and reads てきかく as well.",
+      "collocations": [
+        "的確な判断",
+        "的確な助言"
+      ],
+      "examples": [
+        "現場の状況を見て、彼女は[的確]な判断を下した。",
+        "先生の[的確]な助言のおかげで、文章の問題点が分かった。"
+      ],
+      "type": "spelling",
+      "distractors": [
+        "適格",
+        "正確",
+        "適当"
+      ]
+    },
+    {
+      "id": "shimekiri",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "8e641697a9"
+      },
+      "gloss": "deadline; closing date",
+      "note": "The written form 締切 is short for 締め切り. Use it for the point after which applications are closed.",
+      "collocations": [
+        "申込の締切",
+        "締切を延ばす"
+      ],
+      "examples": [
+        "申込の[締切]は今週の金曜日です。",
+        "提出の[締切]が延びたので、もう一度内容を確認できる。"
+      ],
+      "type": "spelling",
+      "distractors": [
+        "仕切",
+        "閉切",
+        "締付"
+      ]
+    },
+    {
+      "id": "taisaku",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "8ed647d742"
+      },
+      "gloss": "countermeasure; response plan",
+      "note": "策 is a plan or measure; 対策 addresses a specific problem. 大作, on a different reading, is a large or major work.",
+      "collocations": [
+        "対策を立てる",
+        "暑さ対策"
+      ],
+      "examples": [
+        "市は暑さ[対策]として、休憩所を増やした。",
+        "同じ事故を防ぐため、具体的な[対策]を立てる。"
+      ],
+      "type": "spelling",
+      "distractors": [
+        "大作",
+        "対作",
+        "対冊"
+      ]
+    },
+    {
+      "id": "juyou",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "fdef6c9ac9"
+      },
+      "gloss": "demand for something",
+      "note": "需要 is demand; 供給 is supply. 重要 means important and reads じゅうよう.",
+      "collocations": [
+        "需要が増える",
+        "需要と供給"
+      ],
+      "examples": [
+        "暑い日が続き、冷房機器の[需要]が増えた。",
+        "観光客が減る冬は、宿泊の[需要]も下がる。"
+      ],
+      "type": "spelling",
+      "distractors": [
+        "重要",
+        "受容",
+        "供給"
+      ]
+    },
+    {
+      "id": "kaisei",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "e8edb84ce0"
+      },
+      "gloss": "revise a law or regulation",
+      "note": "改正 is used for changing rules or laws. 改善 concerns an improvement in conditions or practice.",
+      "collocations": [
+        "法律を改正する",
+        "規則の改正"
+      ],
+      "examples": [
+        "来年から新しい条文を適用するため、法律を改[正]した。",
+        "委員会は利用規則の改[正]案を公開した。"
+      ],
+      "type": "formation",
+      "distractors": [
+        "入",
+        "転",
+        "席"
+      ]
+    },
+    {
+      "id": "miman",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "6b94607e2f"
+      },
+      "gloss": "below a threshold; less than",
+      "note": "未満 excludes the boundary itself. 以下 includes it.",
+      "collocations": [
+        "十八歳未満",
+        "三千円未満"
+      ],
+      "examples": [
+        "十八歳[未]満の方は、保護者の同意が必要です。",
+        "購入額が三千円[未]満の場合は送料がかかる。"
+      ],
+      "type": "formation",
+      "distractors": [
+        "不",
+        "無",
+        "非"
+      ]
+    },
+    {
+      "id": "uketori",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "503bf9a13e"
+      },
+      "gloss": "receipt; taking delivery",
+      "note": "The noun comes from 受け取る. It names the action or a destination for collecting something.",
+      "collocations": [
+        "荷物の受取",
+        "受取窓口"
+      ],
+      "examples": [
+        "荷物の受[取]場所を駅前の店舗に変更した。",
+        "証明書の受[取]には本人確認書類が必要だ。"
+      ],
+      "type": "formation",
+      "distractors": [
+        "消",
+        "越",
+        "流"
+      ]
+    },
+    {
+      "id": "urikire",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "f892df3605"
+      },
+      "gloss": "sold out",
+      "note": "The second verb 切れる adds completion: the stock is entirely sold.",
+      "collocations": [
+        "売り切れになる",
+        "売り切れ次第終了"
+      ],
+      "examples": [
+        "昼前に焼きたてのパンが全部なくなり、売り[切れ]になった。",
+        "券は残りがなくなった時点、つまり売り[切れ]次第、販売を終了します。"
+      ],
+      "type": "formation",
+      "distractors": [
+        "方",
+        "場",
+        "手"
+      ]
+    },
+    {
+      "id": "maeuri",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "7b855940b0"
+      },
+      "gloss": "advance sale",
+      "note": "前 marks purchase before the event. Compare 当日券, a ticket bought for use on the day.",
+      "collocations": [
+        "前売り券",
+        "前売りで買う"
+      ],
+      "examples": [
+        "当日券より安いので、開催の一週間前に[前]売り券を買った。",
+        "公演当日は混むため、事前に[前]売り券をお求めください。"
+      ],
+      "type": "formation",
+      "distractors": [
+        "後",
+        "再",
+        "別"
+      ]
+    },
+    {
+      "id": "fuzai",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "20c6eaa724"
+      },
+      "gloss": "away; absent",
+      "note": "不在 means the person is absent from a place. 在 is the element for being present.",
+      "collocations": [
+        "不在通知",
+        "不在時"
+      ],
+      "examples": [
+        "担当者が不[在]のため、戻り次第折り返します。",
+        "留守中に荷物が来て、郵便受けに不[在]通知が入っていた。"
+      ],
+      "type": "formation",
+      "distractors": [
+        "明",
+        "利",
+        "用"
+      ]
+    },
+    {
+      "id": "muryou",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "bd59d43a89"
+      },
+      "gloss": "free of charge",
+      "note": "無 means without; 無料 means no fee is charged, unlike 有料.",
+      "collocations": [
+        "入場無料",
+        "無料で利用する"
+      ],
+      "examples": [
+        "入場は[無]料ですので、受付でお金を払う必要はありません。",
+        "宿泊者は追加料金なしで、駐車場を[無]料で利用できます。"
+      ],
+      "type": "formation",
+      "distractors": [
+        "有",
+        "未",
+        "非"
+      ]
+    },
+    {
+      "id": "hijou",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "b0073ea226"
+      },
+      "gloss": "emergency, in compounds",
+      "note": "非常 in 非常口 and 非常時 refers to an emergency. 非常に is a separate adverbial use meaning very.",
+      "collocations": [
+        "非常口",
+        "非常時"
+      ],
+      "examples": [
+        "火事のときに避難できるよう、[非]常口の位置を確認してください。",
+        "災害などの[非]常時に使う水を備えている。"
+      ],
+      "type": "formation",
+      "distractors": [
+        "日",
+        "正",
+        "平"
+      ]
+    },
+    {
+      "id": "saisei",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "6d41c419f1"
+      },
+      "gloss": "play back a recording",
+      "note": "生 completes 再生 in the playback sense. 録音 captures sound; 再生 plays it.",
+      "collocations": [
+        "動画を再生する",
+        "録音を再生する"
+      ],
+      "examples": [
+        "撮った動画をすぐ再[生]して、音が入っているか確かめた。",
+        "聞き取れなかったところまで戻ってから、録音を再[生]した。"
+      ],
+      "type": "formation",
+      "distractors": [
+        "開",
+        "出",
+        "席"
+      ]
+    },
+    {
+      "id": "kaizen",
+      "topic": "formation",
+      "reference": {
+        "vocab_id": "cd41ab95cf"
+      },
+      "gloss": "improve conditions or a process",
+      "note": "Use 改善 for making a condition or process better; 改正 revises a rule or law.",
+      "collocations": [
+        "作業手順を改善する",
+        "状況の改善"
+      ],
+      "examples": [
+        "無駄な作業を減らすため、手順を改[善]した。",
+        "待ち時間の長さが問題なので、この状況を改[善]したい。"
+      ],
+      "type": "formation",
+      "distractors": [
+        "席",
+        "入",
+        "転"
+      ]
+    },
+    {
+      "id": "konsento",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "dc94ba57ca"
+      },
+      "gloss": "electrical outlet",
+      "note": "コンセント is a wall outlet, not consent. 差し込む can take a plug as its object.",
+      "collocations": [
+        "コンセントに差し込む",
+        "コンセントから電源を取る"
+      ],
+      "examples": [
+        "充電器のプラグを壁の[コンセント]に差し込んだ。",
+        "机の下にある[コンセント]から電源を取ってください。"
+      ],
+      "type": "context",
+      "distractors": [
+        "アンテナ",
+        "ステージ",
+        "サークル"
+      ]
+    },
+    {
+      "id": "keesu",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "970f95c9c4"
+      },
+      "gloss": "case; particular situation",
+      "note": "Here ケース means 事例 or 場合. In a physical context it can refer to a container.",
+      "collocations": [
+        "よくあるケース",
+        "ケースによって異なる"
+      ],
+      "examples": [
+        "手続きが不要になる[ケース]もあるので、窓口で確認してください。",
+        "こうした故障の[ケース]では、まず電源を確認する。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "容器",
+        "予算",
+        "道具"
+      ],
+      "answer": "場合"
+    },
+    {
+      "id": "mainasu",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "286b27e0f2"
+      },
+      "gloss": "minus; negative amount",
+      "note": "With a number on a scale, マイナス indicates a negative value. With 影響 it can mean adverse.",
+      "collocations": [
+        "マイナス三度",
+        "前年比マイナス"
+      ],
+      "examples": [
+        "寒波の影響で、今朝の気温は[マイナス]五度まで下がった。",
+        "昨年より売上が落ち、前年比の増減率は[マイナス]八パーセントだった。"
+      ],
+      "type": "context",
+      "distractors": [
+        "バランス",
+        "リズム",
+        "カーブ"
+      ]
+    },
+    {
+      "id": "konkuuru",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "632ef3b0ff"
+      },
+      "gloss": "contest, especially in the arts",
+      "note": "It commonly names a judged arts contest. コース means a course or route.",
+      "collocations": [
+        "絵画コンクール",
+        "コンクールに出場する"
+      ],
+      "examples": [
+        "全国の高校生が参加する合唱[コンクール]で金賞を取った。",
+        "地元の絵画[コンクール]に応募するため、作品を送った。"
+      ],
+      "type": "context",
+      "distractors": [
+        "コース",
+        "プラン",
+        "アンテナ"
+      ]
+    },
+    {
+      "id": "rejaa",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "7eff9ec664"
+      },
+      "gloss": "recreation; leisure activity",
+      "note": "レジャー refers to enjoyable ways of spending free time, rather than rest alone.",
+      "collocations": [
+        "レジャー施設",
+        "レジャーを楽しむ"
+      ],
+      "examples": [
+        "この地域では、釣りやキャンプなどの[レジャー]が盛んだ。",
+        "連休中は海での[レジャー]を楽しむ人が増える。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "勤務の義務",
+        "学費の援助",
+        "交通の規則"
+      ],
+      "answer": "余暇の楽しみ"
+    },
+    {
+      "id": "baransu",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "18a13a1812"
+      },
+      "gloss": "balance; proportion",
+      "note": "It can be physical stability or good proportions among parts.",
+      "collocations": [
+        "バランスを取る",
+        "バランスを崩す"
+      ],
+      "examples": [
+        "自転車に乗り始めたばかりで、まだ[バランス]がうまく取れない。",
+        "栄養の[バランス]を考えて、肉だけでなく野菜も加えた。"
+      ],
+      "type": "context",
+      "distractors": [
+        "コンセント",
+        "コンクール",
+        "プラン"
+      ]
+    },
+    {
+      "id": "beteran",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "55a812679e"
+      },
+      "gloss": "experienced veteran",
+      "note": "ベテラン emphasizes substantial experience. It need not mean professional or formally qualified.",
+      "collocations": [
+        "ベテランの職人",
+        "ベテラン選手"
+      ],
+      "examples": [
+        "二十年この仕事をしてきた[ベテラン]が、新人を指導する。",
+        "難しい修理なので、店は一番の[ベテラン]に任せた。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "最近入った人",
+        "遠くから来た人",
+        "初めて担当する人"
+      ],
+      "answer": "経験豊富な人"
+    },
+    {
+      "id": "supiikaa",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "9ece254a41"
+      },
+      "gloss": "speaker; loudspeaker",
+      "note": "Here the word names the device producing sound. A マイク takes sound in.",
+      "collocations": [
+        "スピーカーから流れる",
+        "スピーカーにつなぐ"
+      ],
+      "examples": [
+        "天井の[スピーカー]から、閉館を知らせる音楽が流れた。",
+        "音が小さいので、パソコンを外付けの[スピーカー]につないだ。"
+      ],
+      "type": "context",
+      "distractors": [
+        "アンテナ",
+        "サークル",
+        "プラン"
+      ]
+    },
+    {
+      "id": "puran",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "e351a6f3de"
+      },
+      "gloss": "plan; package of services",
+      "note": "プラン often refers to a proposal, itinerary or defined service package.",
+      "collocations": [
+        "旅行プラン",
+        "料金プラン"
+      ],
+      "examples": [
+        "宿泊と朝食がセットになった旅行[プラン]を予約した。",
+        "利用時間に合わせて、月ごとの料金[プラン]を選べます。"
+      ],
+      "type": "context",
+      "distractors": [
+        "コンクール",
+        "リズム",
+        "アンテナ"
+      ]
+    },
+    {
+      "id": "toreeningu",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "1be45c0ac4"
+      },
+      "gloss": "training; exercise",
+      "note": "It commonly refers to repeated physical or skill training. A コンクール judges performance.",
+      "collocations": [
+        "基礎トレーニング",
+        "トレーニングを積む"
+      ],
+      "examples": [
+        "大会で最後まで走れるように、毎朝体力[トレーニング]をしている。",
+        "けがのあと、筋力を戻すための[トレーニング]を続けた。"
+      ],
+      "type": "context",
+      "distractors": [
+        "レジャー",
+        "コンセント",
+        "コンクール"
+      ]
+    },
+    {
+      "id": "rizumu",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "3c6f24a260"
+      },
+      "gloss": "rhythm; regular pattern",
+      "note": "Use リズム for a repeating pulse or routine. バランス refers to stability or proportion.",
+      "collocations": [
+        "リズムを取る",
+        "生活のリズム"
+      ],
+      "examples": [
+        "音楽の[リズム]に合わせて手をたたいた。",
+        "毎朝同じ時刻に起きて、生活の[リズム]を整えた。"
+      ],
+      "type": "context",
+      "distractors": [
+        "コンクール",
+        "アンテナ",
+        "ステージ"
+      ]
+    },
+    {
+      "id": "suteeji",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "4f7250c237"
+      },
+      "gloss": "stage for a performance",
+      "note": "The physical stage is where performers stand. ステージ can also mean a phase or level.",
+      "collocations": [
+        "ステージに立つ",
+        "ステージに上がる"
+      ],
+      "examples": [
+        "幕が開くと、歌手が照明の当たる[ステージ]に立っていた。",
+        "司会者に名前を呼ばれ、賞を受け取るために[ステージ]に上がった。"
+      ],
+      "type": "context",
+      "distractors": [
+        "アンテナ",
+        "リズム",
+        "コード"
+      ]
+    },
+    {
+      "id": "antena",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "02304543b5"
+      },
+      "gloss": "antenna; aerial",
+      "note": "An aerial receives or sends signals. スピーカー produces audible sound.",
+      "collocations": [
+        "アンテナを立てる",
+        "アンテナの向き"
+      ],
+      "examples": [
+        "テレビの映りが悪いので、屋根の[アンテナ]の向きを変えた。",
+        "電波の弱い山間部では、受信機に専用の[アンテナ]を取り付けた。"
+      ],
+      "type": "context",
+      "distractors": [
+        "リズム",
+        "サークル",
+        "ステージ"
+      ]
+    },
+    {
+      "id": "saakuru",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "584dcec54f"
+      },
+      "gloss": "club; informal activity group",
+      "note": "In a campus setting サークル is an activity group, often organized by members.",
+      "collocations": [
+        "写真サークル",
+        "サークルに入る"
+      ],
+      "examples": [
+        "大学では仲間と毎週写真を撮りに行く[サークル]に入った。",
+        "登山[サークル]では、新入会員の歓迎会を開いた。"
+      ],
+      "type": "context",
+      "distractors": [
+        "コンセント",
+        "カーブ",
+        "リズム"
+      ]
+    },
+    {
+      "id": "daiya",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "771ae04338"
+      },
+      "gloss": "transport timetable or operating schedule",
+      "note": "Train operations use ダイヤ for service scheduling. It can also mean diamond in another context.",
+      "collocations": [
+        "ダイヤを改正する",
+        "ダイヤが乱れる"
+      ],
+      "examples": [
+        "私鉄は来月、朝の通勤時間帯の[ダイヤ]を改正する。",
+        "雪で列車の[ダイヤ]が乱れ、到着が一時間遅れた。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "切符の代金",
+        "線路の材質",
+        "乗客の名前"
+      ],
+      "answer": "列車の運行時刻"
+    },
+    {
+      "id": "koodo",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "9c3ddb98b7"
+      },
+      "gloss": "electrical cord or cable",
+      "note": "Choose the cable sense when power and a plug are involved. コード can also mean a code in other contexts.",
+      "collocations": [
+        "電源コード",
+        "コードをつなぐ"
+      ],
+      "examples": [
+        "掃除機の電源[コード]が短くて、廊下の端まで届かない。",
+        "電気ケトルの[コード]を束ねたまま使わないでください。"
+      ],
+      "type": "context",
+      "distractors": [
+        "リズム",
+        "アンテナ",
+        "プラン"
+      ]
+    },
+    {
+      "id": "sukejuuru",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "07f5677ad2"
+      },
+      "gloss": "schedule; calendar of planned activities",
+      "note": "A スケジュール arranges activities over time. A プラン can be a wider proposal.",
+      "collocations": [
+        "スケジュールを調整する",
+        "作業スケジュール"
+      ],
+      "examples": [
+        "参加者全員が出席できる時間に合わせ、会議の[スケジュール]を組み直した。",
+        "納品日が早まったので、作業の[スケジュール]を日ごとに調整した。"
+      ],
+      "type": "context",
+      "distractors": [
+        "コンセント",
+        "スピーカー",
+        "リズム"
+      ]
+    },
+    {
+      "id": "kaabu",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "c73ccb263c"
+      },
+      "gloss": "curve; bend in a road",
+      "note": "カーブ refers to a curved segment. Use it with 曲がる to describe taking a bend.",
+      "collocations": [
+        "急なカーブ",
+        "カーブを曲がる"
+      ],
+      "examples": [
+        "見通しの悪い急な[カーブ]なので、手前で速度を落とした。",
+        "山道の[カーブ]を曲がると、ようやく村が見えた。"
+      ],
+      "type": "context",
+      "distractors": [
+        "サークル",
+        "リズム",
+        "アンテナ"
+      ]
+    },
+    {
+      "id": "koosu",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "fad45b8c0a"
+      },
+      "gloss": "route; marked course",
+      "note": "It can mean a planned or marked route, as well as a course of study or a meal course.",
+      "collocations": [
+        "散歩コース",
+        "コースを外れる"
+      ],
+      "examples": [
+        "地図に示された散歩[コース]を一周して公園に戻った。",
+        "走者が指定された[コース]を外れないよう、道に矢印を付けた。"
+      ],
+      "type": "context",
+      "distractors": [
+        "ステージ",
+        "サークル",
+        "バランス"
+      ]
+    },
+    {
+      "id": "teema",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "5a83b6e9ae"
+      },
+      "gloss": "theme; subject to explore",
+      "note": "テーマ names the subject a presenter, researcher or writer deals with.",
+      "collocations": [
+        "研究のテーマ",
+        "テーマを決める"
+      ],
+      "examples": [
+        "今年の発表の[テーマ]は、地域で食品ロスを減らす方法だ。",
+        "子どもの遊び場をどう作るかを[テーマ]に、論文を書いた。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "使う会場",
+        "必要な予算",
+        "提出する順番"
+      ],
+      "answer": "取り上げる題目"
+    },
+    {
+      "id": "intabyuu",
+      "topic": "loanwords",
+      "reference": {
+        "vocab_id": "b1eb46ec35"
+      },
+      "gloss": "interview, especially for reporting",
+      "note": "Here a reporter asks questions for publication or broadcast. A staged performance is not an interview.",
+      "collocations": [
+        "選手へのインタビュー",
+        "インタビュー記事"
+      ],
+      "examples": [
+        "記者は優勝した選手に[インタビュー]し、感想を聞いた。",
+        "雑誌に載せるため、作家への[インタビュー]を録音した。"
+      ],
+      "type": "context",
+      "distractors": [
+        "コンクール",
+        "トレーニング",
+        "レジャー"
+      ]
+    },
+    {
+      "id": "kureemu",
+      "topic": "loanwords",
+      "reference": {
+        "jmdict_id": 1045270,
+        "word": "クレーム",
+        "reading": "クレーム"
+      },
+      "gloss": "customer complaint; claim",
+      "note": "In customer service it often means a complaint about goods or service. 対応する fits the recipient’s response.",
+      "collocations": [
+        "クレームを入れる",
+        "クレームに対応する"
+      ],
+      "examples": [
+        "注文と違う品物が届いたため、客が店に[クレーム]を入れた。",
+        "担当者は利用者からの[クレーム]を受け、商品の不具合を調べた。"
+      ],
+      "type": "context",
+      "distractors": [
+        "リズム",
+        "コース",
+        "レジャー"
+      ]
+    },
+    {
+      "id": "risuku",
+      "topic": "loanwords",
+      "reference": {
+        "jmdict_id": 1141440,
+        "word": "リスク",
+        "reading": "リスク"
+      },
+      "gloss": "risk; possibility of harm or loss",
+      "note": "リスク concerns possible harm or loss. Reducing it does not imply it has already happened.",
+      "collocations": [
+        "リスクを減らす",
+        "リスクが高まる"
+      ],
+      "examples": [
+        "停電でデータを失う[リスク]を減らすため、別の場所にも保存する。",
+        "十分に休まずに運転すると、事故の[リスク]が高まる。"
+      ],
+      "type": "context",
+      "distractors": [
+        "ステージ",
+        "コンセント",
+        "コンクール"
+      ]
+    },
+    {
+      "id": "manyuaru",
+      "topic": "loanwords",
+      "reference": {
+        "jmdict_id": 1128870,
+        "word": "マニュアル",
+        "reading": "マニュアル"
+      },
+      "gloss": "instruction manual; procedure guide",
+      "note": "The manual gives steps or instructions. スケジュール arranges times.",
+      "collocations": [
+        "操作マニュアル",
+        "マニュアルに従う"
+      ],
+      "examples": [
+        "初めて使う機械なので、操作[マニュアル]を読んでから電源を入れた。",
+        "緊急時には、対応[マニュアル]に従って責任者に連絡する。"
+      ],
+      "type": "context",
+      "distractors": [
+        "スケジュール",
+        "リズム",
+        "レジャー"
+      ]
+    },
+    {
+      "id": "kao-wo-dasu",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 2101420,
+        "word": "顔を出す",
+        "reading": "かおをだす"
+      },
+      "gloss": "drop in; show up briefly",
+      "note": "In these contexts it means visiting or attending, often briefly.",
+      "collocations": [
+        "会合に顔を出す",
+        "帰りに店へ顔を出す"
+      ],
+      "examples": [
+        "長くはいられないが、帰りに歓迎会へ少し[顔を出す]つもりだ。",
+        "仕事が早く終わったので、近くに住む叔母の家に[顔を出した]。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "長時間待機する",
+        "遠くから見守る",
+        "急いで引き返す"
+      ],
+      "answer": "短時間立ち寄る"
+    },
+    {
+      "id": "te-wo-nuku",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1327310,
+        "word": "手を抜く",
+        "reading": "てをぬく"
+      },
+      "gloss": "cut corners; put in too little effort",
+      "note": "It means reducing the care or effort a task needs. It usually has a critical tone.",
+      "collocations": [
+        "作業で手を抜く",
+        "最後まで手を抜かない"
+      ],
+      "examples": [
+        "急いでいるからといって、検品で[手を抜いて]はいけない。",
+        "慣れた仕事でも[手を抜かず]、最後に必ず見直す。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "安全を最優先にする",
+        "同じ作業を繰り返す",
+        "作業を人に教える"
+      ],
+      "answer": "必要な作業をおろそかにする"
+    },
+    {
+      "id": "ki-ga-tsuku",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1591050,
+        "word": "気がつく",
+        "reading": "きがつく"
+      },
+      "gloss": "notice; realize",
+      "note": "〜に気がつく marks the moment you become aware. 気をつける means to be careful.",
+      "collocations": [
+        "間違いに気がつく",
+        "あとで気がつく"
+      ],
+      "examples": [
+        "送信する直前に、あて先が違っていることに[気がついた]。",
+        "足の下で音がして、床に紙が落ちているのに[気がついた]。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "前もって用心した",
+        "わざと見なかった",
+        "時間をかけて直した"
+      ],
+      "answer": "それまで知らなかったことを認識した"
+    },
+    {
+      "id": "ki-ni-suru",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1221680,
+        "word": "気にする",
+        "reading": "きにする"
+      },
+      "gloss": "worry about; mind something",
+      "note": "Use を for the thing a person concerns themself with. 気になる presents it as remaining on the mind.",
+      "collocations": [
+        "評判を気にする",
+        "失敗を気にする"
+      ],
+      "examples": [
+        "小さな失敗を[気にして]、彼は発表のあとも落ち込んでいた。",
+        "周りの反応を[気にする]あまり、自分の意見を言えなかった。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "励ます",
+        "諦める",
+        "手伝う"
+      ],
+      "answer": "心配する"
+    },
+    {
+      "id": "ki-ni-naru",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1221690,
+        "word": "気になる",
+        "reading": "きになる"
+      },
+      "gloss": "stay on one’s mind; attract one’s attention",
+      "note": "Use が for the thing that draws attention or causes concern. 気にする takes を.",
+      "collocations": [
+        "結果が気になる",
+        "物音が気になる"
+      ],
+      "examples": [
+        "面接の結果が[気になって]、何度もメールを確認した。",
+        "廊下から聞こえる物音が[気になり]、勉強に集中できなかった。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "すぐに忘れてしまう",
+        "自分で引き受ける",
+        "誰かに言いふらす"
+      ],
+      "answer": "心から離れない"
+    },
+    {
+      "id": "me-ni-tsuku",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1605000,
+        "word": "目につく",
+        "reading": "めにつく"
+      },
+      "gloss": "catch the eye; be noticeable",
+      "note": "This refers to something visible standing out to a person.",
+      "collocations": [
+        "汚れが目につく",
+        "入口で目につく"
+      ],
+      "examples": [
+        "白い壁の小さな汚れが、入口からでも[目についた]。",
+        "売り場に行くと、高い棚に置いた赤い箱が[目についた]。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "言われても分からなかった",
+        "物音で気がついた",
+        "手で触れて確かめた"
+      ],
+      "answer": "目立った"
+    },
+    {
+      "id": "mimi-ni-suru",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 2059550,
+        "word": "耳にする",
+        "reading": "みみにする"
+      },
+      "gloss": "hear; come to hear",
+      "note": "It often describes hearing information incidentally, without explicitly seeking it.",
+      "collocations": [
+        "うわさを耳にする",
+        "知らせを耳にする"
+      ],
+      "examples": [
+        "休憩室で、近くの店が閉まるといううわさを[耳にした]。",
+        "帰りの電車で、新駅ができるらしいという話を[耳にした]。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "読んだ",
+        "書いた",
+        "伝えた"
+      ],
+      "answer": "聞いた"
+    },
+    {
+      "id": "kuchi-ni-suru",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1275750,
+        "word": "口にする",
+        "reading": "くちにする"
+      },
+      "gloss": "say aloud; mention",
+      "note": "Here 口にする means to say. With food as its object it can mean to eat or taste.",
+      "collocations": [
+        "不満を口にする",
+        "名前を口にする"
+      ],
+      "examples": [
+        "会議の終わりになって、彼はようやく日頃の不満を[口にした]。",
+        "その話題になると、祖母は昔住んでいた村の名前をよく[口にした]。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "紙に書き写す",
+        "目を閉じる",
+        "物を飲み込む"
+      ],
+      "answer": "言葉で表す"
+    },
+    {
+      "id": "te-ni-ireru",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1327230,
+        "word": "手に入れる",
+        "reading": "てにいれる"
+      },
+      "gloss": "obtain; get hold of",
+      "note": "The person actively obtains it. 手に入る can describe it becoming available to them.",
+      "collocations": [
+        "切符を手に入れる",
+        "必要な資料を手に入れる"
+      ],
+      "examples": [
+        "発売日に並んで、ようやく希望の席の切符を[手に入れた]。",
+        "何軒も古本屋を回って、探していた本を[手に入れた]。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "持ち帰らずに返した",
+        "そのまま置いてきた",
+        "誰かに譲った"
+      ],
+      "answer": "手元に得た"
+    },
+    {
+      "id": "atama-ga-sagaru",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 2237310,
+        "word": "頭が下がる",
+        "reading": "あたまがさがる"
+      },
+      "gloss": "feel sincere respect or admiration",
+      "note": "It describes genuinely respecting someone’s efforts. It contrasts with making a literal bow to apologize.",
+      "collocations": [
+        "努力に頭が下がる",
+        "姿勢に頭が下がる"
+      ],
+      "examples": [
+        "長年休まず地域を支えてきた皆さんの努力には[頭が下がる]。",
+        "見えないところでも手を抜かない彼女の姿勢には、本当に[頭が下がる]。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "深く謝罪する",
+        "責任を追及する",
+        "詳しく質問する"
+      ],
+      "answer": "心から感心する"
+    },
+    {
+      "id": "kata-wo-motsu",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1258980,
+        "word": "肩を持つ",
+        "reading": "かたをもつ"
+      },
+      "gloss": "side with someone; take their part",
+      "note": "It means supporting one side of a dispute, sometimes with a suggestion of bias.",
+      "collocations": [
+        "一方の肩を持つ",
+        "友人の肩を持つ"
+      ],
+      "examples": [
+        "事情をよく知らないのに、友人の[肩を持つ]のは公平ではない。",
+        "双方から話を聞き、どちらの[肩も持たず]に判断した。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "身の回りの世話をする",
+        "判断を他人に任せる",
+        "じっくり原因を調べる"
+      ],
+      "answer": "その立場を支持する"
+    },
+    {
+      "id": "ashi-wo-hakobu",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 2102020,
+        "word": "足を運ぶ",
+        "reading": "あしをはこぶ"
+      },
+      "gloss": "make the trip; go somewhere in person",
+      "note": "It emphasizes physically going to the location, often with a suggestion of effort.",
+      "collocations": [
+        "会場に足を運ぶ",
+        "店に足を運ぶ"
+      ],
+      "examples": [
+        "実物の色を確かめたくて、展示会場まで[足を運んだ]。",
+        "遠いところ、当店まで[足を運んで]くださりありがとうございます。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "その場所へ品物を送る",
+        "その場所への道を教える",
+        "その場所へ電話する"
+      ],
+      "answer": "実際にその場所に行く"
+    },
+    {
+      "id": "shita-wo-maku",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 2274510,
+        "word": "舌を巻く",
+        "reading": "したをまく"
+      },
+      "gloss": "be amazed at someone’s skill or achievement",
+      "note": "It expresses being taken aback by excellent work or skill. 感心する is a less vivid paraphrase.",
+      "collocations": [
+        "腕前に舌を巻く",
+        "技術の高さに舌を巻く"
+      ],
+      "examples": [
+        "初めて作った料理とは思えない出来に、皆が[舌を巻いた]。",
+        "小学生が作ったとは思えない精巧な模型を見て、専門家も[舌を巻いた]。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "何度も文句を言った",
+        "ひどく失望した",
+        "落ち着いて謝った"
+      ],
+      "answer": "非常に感心した"
+    },
+    {
+      "id": "mune-ga-itamu",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 2786110,
+        "word": "胸が痛む",
+        "reading": "むねがいたむ"
+      },
+      "gloss": "feel distress or sorrow for someone",
+      "note": "In these figurative contexts the pain is emotional. A medical context may use the phrase literally.",
+      "collocations": [
+        "被害の知らせに胸が痛む",
+        "思い出すと胸が痛む"
+      ],
+      "examples": [
+        "災害で家を失った人たちの話を聞いて[胸が痛んだ]。",
+        "助けを求める友人に何もできなかったことを思うと、今も[胸が痛む]。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "誇らしく思う",
+        "大いに笑う",
+        "元気を取り戻す"
+      ],
+      "answer": "つらく感じる"
+    },
+    {
+      "id": "kao-ga-hiroi",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 2139970,
+        "word": "顔が広い",
+        "reading": "かおがひろい"
+      },
+      "gloss": "be well connected; know many people",
+      "note": "The width is figurative: it refers to a wide network of acquaintances.",
+      "collocations": [
+        "業界で顔が広い",
+        "地元で顔が広い"
+      ],
+      "examples": [
+        "田中さんは地元で[顔が広く]、会場の手配先をすぐ紹介してくれた。",
+        "彼女は音楽業界で[顔が広い]ので、何人もの演奏家に直接連絡できる。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "有名な品物を持っている",
+        "方向に詳しい",
+        "一人で旅行することが多い"
+      ],
+      "answer": "知り合いが多い"
+    },
+    {
+      "id": "kubi-ga-mawaranai",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 2839755,
+        "word": "首が回らない",
+        "reading": "くびがまわらない"
+      },
+      "gloss": "be unable to manage because of debt",
+      "note": "With debt or repayment as a cue, this means finances are so strained they cannot be managed.",
+      "collocations": [
+        "借金で首が回らない",
+        "返済で首が回らない"
+      ],
+      "examples": [
+        "売上が落ち、借金の返済で[首が回らなくなった]。",
+        "毎月の返済が収入を上回り、今は[首が回らない]状態だ。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "仕事をせずに暮らせる",
+        "会計の書類が見つからない",
+        "寝違えて首を動かせない"
+      ],
+      "answer": "借金でやりくりができない"
+    },
+    {
+      "id": "te-ga-tarinai",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1895430,
+        "word": "手が足りない",
+        "reading": "てがたりない"
+      },
+      "gloss": "be short-handed",
+      "note": "Here 手 stands for people available to help. The missing resource is labor.",
+      "collocations": [
+        "現場で手が足りない",
+        "手が足りないので応援を頼む"
+      ],
+      "examples": [
+        "注文が急に増えて、今の人数では[手が足りない]。",
+        "週末の受付は[手が足りなくて]、別の部署に応援を頼んだ。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "道具の数が不足している",
+        "材料が売り切れている",
+        "机の高さが合わない"
+      ],
+      "answer": "働く人が不足している"
+    },
+    {
+      "id": "iki-ga-au",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 2405970,
+        "word": "息が合う",
+        "reading": "いきがあう"
+      },
+      "gloss": "be in sync; coordinate smoothly",
+      "note": "This focuses on timing or coordination in a shared activity. 気が合う focuses on getting along personally.",
+      "collocations": [
+        "二人の息が合う",
+        "息の合った演奏"
+      ],
+      "examples": [
+        "二人の[息が合い]、ダンスの動きがぴたりとそろった。",
+        "何度も練習したおかげで、演奏では全員の[息が合った]。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "同時に深呼吸をする",
+        "考えがまったく変わる",
+        "好きな食べ物が同じになる"
+      ],
+      "answer": "動くタイミングがうまくそろう"
+    },
+    {
+      "id": "ki-ga-au",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1221570,
+        "word": "気が合う",
+        "reading": "きがあう"
+      },
+      "gloss": "get along; be compatible",
+      "note": "Shared interests or temperament are cues. 息が合う focuses on coordination in an activity.",
+      "collocations": [
+        "彼と気が合う",
+        "気の合う友達"
+      ],
+      "examples": [
+        "趣味が似ていて[気が合う]ので、彼女とはすぐに友達になった。",
+        "話をしてみると価値観が近く、意外に[気が合った]。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "同じ時刻に動ける",
+        "勘違いを謝る",
+        "練習を繰り返す"
+      ],
+      "answer": "性格や好みが合う"
+    },
+    {
+      "id": "ki-ga-chiru",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 2056660,
+        "word": "気が散る",
+        "reading": "きがちる"
+      },
+      "gloss": "get distracted; lose concentration",
+      "note": "An outside sound, sight or thought pulls attention away from the current task.",
+      "collocations": [
+        "物音で気が散る",
+        "気が散って集中できない"
+      ],
+      "examples": [
+        "近くで話し声がすると[気が散って]、本に集中できない。",
+        "勉強中に通知が来るたびに[気が散る]ので、携帯の電源を切った。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "気持ちが穏やかになる",
+        "人の意見が聞こえなくなる",
+        "作業が予定より早く終わる"
+      ],
+      "answer": "集中できなくなる"
+    },
+    {
+      "id": "ki-ga-nagai",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 2056570,
+        "word": "気が長い",
+        "reading": "きがながい"
+      },
+      "gloss": "patient; able to wait calmly",
+      "note": "It describes a patient temperament. 気が短い describes someone who gets irritated quickly.",
+      "collocations": [
+        "気が長い人",
+        "気の長い先生"
+      ],
+      "examples": [
+        "彼は[気が長い]ので、結果が出るまで何週間でも落ち着いて待てる。",
+        "初心者が同じ失敗を繰り返しても静かに待てる、[気の長い]先生だ。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "怒りっぽい",
+        "力が強い",
+        "声が大きい"
+      ],
+      "answer": "辛抱強い"
+    },
+    {
+      "id": "ki-ga-mijikai",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1221620,
+        "word": "気が短い",
+        "reading": "きがみじかい"
+      },
+      "gloss": "short-tempered; quick to get irritated",
+      "note": "The shortness is of temper or patience, not length of time for a particular action.",
+      "collocations": [
+        "気が短い人",
+        "気が短くて待てない"
+      ],
+      "examples": [
+        "父は[気が短く]、五分待っただけでいらいらし始めた。",
+        "自分は[気が短い]と分かっているので、返事の前に一呼吸置く。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "いつまでも辛抱できる",
+        "いつも早起きする",
+        "間違いによく気づく"
+      ],
+      "answer": "すぐにいらいらする"
+    },
+    {
+      "id": "ki-ga-kiku",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1221640,
+        "word": "気が利く",
+        "reading": "きがきく"
+      },
+      "gloss": "be attentive; anticipate others’ needs",
+      "note": "The person notices what will help before being asked. 気を使う stresses taking care about others.",
+      "collocations": [
+        "気が利く人",
+        "気の利いた対応"
+      ],
+      "examples": [
+        "誰も頼んでいないのに、雨の日の来客にタオルを用意するとは[気が利く]ね。",
+        "寒そうな人のために言われる前から席を移した、[気の利いた]対応だった。"
+      ],
+      "type": "synonym",
+      "distractors": [
+        "読んだ内容をすぐに忘れる",
+        "注意されるまで何もしない",
+        "知らないことを大声で話す"
+      ],
+      "answer": "必要なことを先回りして行う"
+    },
+    {
+      "id": "ki-wo-tsukau",
+      "topic": "expressions",
+      "reference": {
+        "jmdict_id": 1591980,
+        "word": "気を使う",
+        "reading": "きをつかう"
+      },
+      "gloss": "be considerate; take care around people",
+      "note": "The usual construction is 気を使う or 気を遣う. 気がつく means noticing something.",
+      "collocations": [
+        "相手に気を使う",
+        "細かいところまで気を使う"
+      ],
+      "examples": [
+        "初対面の人ばかりで、言葉遣いに[気を使った]。",
+        "小さな子が眠っていたので、物音を立てないように[気を使った]。"
+      ],
+      "type": "usage",
+      "distractors": [
+        "料金の計算が合わないことに気が使った。",
+        "会場で足りない資料があると気が使った。",
+        "財布を落としたことに駅で気が使った。"
+      ]
+    }
+  ]
+}

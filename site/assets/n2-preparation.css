@@ -1,0 +1,43 @@
+.n2-card-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+}
+
+.n2-prep .learn-item {
+  gap: 12px;
+  white-space: normal;
+  justify-content: space-between;
+}
+
+.n2-prep .learn-item small {
+  text-align: right;
+}
+
+.n2-modes { flex-wrap: wrap; }
+.n2-modes button { white-space: normal; }
+.n2-practice { max-width: 780px; margin-top: 16px; }
+.n2-practice h2 { margin-top: 0; }
+.n2-practice .learn-question-word { font-size: clamp(20px, 3vw, 30px); }
+.n2-practice mark { background: var(--accent-soft); color: var(--text); padding-inline: 0.15em; }
+.n2-practice .learn-quiz-options button { min-height: 44px; }
+.n2-practice .learn-quiz-options button[data-result] { opacity: 1; }
+
+.n2-history-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 8px 24px;
+  list-style: none;
+  padding: 0;
+  margin-block: 12px 18px;
+}
+
+.n2-history-list li { display: flex; justify-content: space-between; gap: 8px; }
+.n2-history-list li > :last-child { color: var(--muted); }
+.n2-feedback { border-inline-start: 3px solid var(--border); padding-inline-start: 12px; }
+.n2-feedback p { margin-block: 6px; }
+
+@media (max-width: 420px) {
+  .n2-history-list { grid-template-columns: minmax(0, 1fr); }
+}

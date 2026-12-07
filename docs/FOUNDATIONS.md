@@ -69,3 +69,30 @@ quiz options and import behavior. `tests/test_learning.py` checks actual browser
 interactions, the three themes, Chinese/English controls, storage fallback and the
 cross-origin bridge in isolated browser contexts. Run the existing flashcard and
 Silver Era checks when changing shared layout or progress presentation.
+
+## N2 vocabulary preparation
+
+`/n2/preparation/` is linked from the N2 hub and vocabulary list. The first
+edition has 120 units across five topics and 240 original questions across the six
+JLPT N2 vocabulary formats. Each unit has two contexts. Mixed rounds sample
+available formats, and mistake rounds use the alternate context for each item.
+
+The Japanese and English teaching material lives in
+`sources/learning/n2-preparation.json`. Its Chinese material and per-unit review
+metadata live in `sources/zh-CN/n2-preparation.json`. A unit references a stable
+Kotowa vocabulary ID or a JMdict entry for a supplemental expression. The study
+guide informed the topic and target selection. Definitions, sentences and
+questions were written independently. The static builder validates stable
+references, review fingerprints, distinct options and topic/type coverage.
+Re-review the affected unit when its content or referenced dictionary meaning
+changes.
+
+The course stores studied IDs, question-type totals, mistakes and the active
+round in `kotowa:n2-preparation:v1`, scoped to the current browser and origin.
+The explicit star button uses the existing focused-review collection. Answering
+questions or marking a course item studied leaves daily flashcard scoring
+independent.
+
+Run `npm test` for source and round validation. Build the static site and use
+`tests/test_n2_preparation.py` to check navigation, language switching, focus
+collection integration, browser reload and alternate-context retry.

@@ -1,0 +1,1685 @@
+{
+  "version": 1,
+  "entries": {
+    "sukkiri": {
+      "gloss": "清爽、利落；心情舒畅",
+      "note": "描述清爽、明快的状态。すっかり 表示「完全」。",
+      "examples": [
+        "收拾完房间，感觉心情舒畅了。",
+        "把长久以来的烦恼说出来之后，头脑清爽了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "ad746a6287767003565059d7f549dd9d73ca0864f65bab84def7150960d6e153",
+      "review_hash": "dc4697969a234e3c4f41193d2650d7f062abdc833e18a58ca8151ecea2aacb42"
+    },
+    "sukkari": {
+      "gloss": "完全；彻底",
+      "note": "强调变化或结果的彻底程度。すっきり 则描述清爽的状态。",
+      "examples": [
+        "我把约定忘得一干二净，还在家里看电影。",
+        "再开发使城镇的风景彻底变了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "a824fe56213d305e1e4c746f3c54e946822d44db77d73523822428d367eea392",
+      "review_hash": "c39b2cc0cc57977970c5d54a62f6c3d2ff42ffd48c04d1b503a8460c553e0dbb"
+    },
+    "sappari": {
+      "gloss": "全然不；一点也不",
+      "note": "与否定谓语搭配时表示「完全不」。肯定语境中也可以形容清爽。",
+      "examples": [
+        "听了说明，我还是完全不知道怎么操作。",
+        "或许是因为喝醉了，回家路上的事我一点也不记得。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "6875157780b0a30e8e515c8d7cd620d2dd0c8fb61b9b92841a282bdb81ea1a55",
+      "review_hash": "a5b37b6e97f8b76c7916702cd16331948adf6e96a516db56e22cde0dd168fc55"
+    },
+    "kossori": {
+      "gloss": "悄悄地；瞒着别人",
+      "note": "强调瞒着别人做事。声音小只是其中一种手段。",
+      "examples": [
+        "为了给朋友一个惊喜，我瞒着本人准备了蛋糕。",
+        "我没告诉任何人，偷偷改了发表前的稿子。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "8d605ab45a03aefc12eeffd4ef71f6641384145ccb0da432c7261b1a993c5d6b",
+      "review_hash": "30f6c00ae6b95644c631f98f22211c76578fe47cf171594dfb76a349afba9b6c"
+    },
+    "battari": {
+      "gloss": "偶然碰见",
+      "note": "与 会う 搭配时强调偶遇，也可描述突然倒下或中断。",
+      "examples": [
+        "没有事先约好，却在车站碰见了恩师。",
+        "在旅行地的一家小店里碰巧遇见了从前的同事。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "3ca22372a466998ba04a2e400342689649e4954720be311503ff4848de36f180",
+      "review_hash": "3e458dbc00cc50ab0e7223f239d0b524e49006a8db3edc714c2cbbc6e9e8d85a"
+    },
+    "bonyari": {
+      "gloss": "模糊地；发呆",
+      "note": "描述感知模糊时与 はっきり 相对，也可指人心不在焉。",
+      "examples": [
+        "雾的另一边隐约能看见桥的轮廓。",
+        "远处招牌太暗，只能隐约看到上面的字。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "c5e8046613677e16d6b3953d066a36b84ef13a8e2891dc6355044e462edece58",
+      "review_hash": "4f9bb7731e7def995cf6c6fb4175995c52cf6f671b3f20c31a633fd7a9581b31"
+    },
+    "sotto": {
+      "gloss": "轻轻地；不去惊动",
+      "note": "强调动作轻柔、安静。こっそり 更强调瞒着人做。",
+      "examples": [
+        "为了不吵醒宝宝，我轻轻关上了门。",
+        "模型易碎，请双手拿稳，轻轻放在台上。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "0b7c518f30976125eef3718d96807e76f20371226434369686e585544d044919",
+      "review_hash": "81bb32b2cc430c227e1d657632411c57135d74a44d13b1fd91e5ce147c66b0c5"
+    },
+    "iyoiyo": {
+      "gloss": "终于到了；即将正式开始",
+      "note": "用于期待已久的时点临近或到来。とっくに 表示早就完成的事。",
+      "examples": [
+        "筹备了一年的大会明天终于要开幕了。",
+        "到了考场，才真切感到考试终于要开始了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "52ee7462b22ccdd87cfdec91c699921d823d12def4b35d64e334ff67b5454024",
+      "review_hash": "375934e62fd015847147fb59487ac057ebaeee4906ce6ee9008e5d8d31cce87d"
+    },
+    "tokkuni": {
+      "gloss": "早就；老早就",
+      "note": "说话人认为相关时间早已过去，常用来纠正对方的误会。",
+      "examples": [
+        "你还以为在开会吗？会议早就结束了。",
+        "听说对方还在等回复，可我上周早就发出了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "d8f14b2332832cc39ff1603a0ad8f01d8afc9f1e68e478963159e1d30c1e8ad4",
+      "review_hash": "cd06edf17151e90e5eee1f664cf3545a47cc9daf15b88513940b792f5a4f2fe9"
+    },
+    "akumade": {
+      "gloss": "坚持到底；只限于某个定位",
+      "note": "限定定位，或强调坚持某个立场。一応 通常表示暂且或先做一步。",
+      "examples": [
+        "这个数字仅供参考，实际费用当天确定。",
+        "这里写的只是我个人的意见，与公司方针无关。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "83b5bbe71089b01cd3d4db1241c9a162e551910a7513945774edf5e76a916c6a",
+      "review_hash": "6958f804d3337d308147b1cf3cf9f93dd79b128221b1eca5f6e870f2ba0a4fa7"
+    },
+    "wazato": {
+      "gloss": "故意地",
+      "note": "わざと 强调有意为之，うっかり 指疏忽，思わず 指下意识反应。",
+      "examples": [
+        "我知道答案，但为了试探对方而故意答错。",
+        "哥哥想让弟弟高兴，最后一局故意输了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "a70ca146f22a00ea45ff794321627573dcd67f1073314fd067f418a155316958",
+      "review_hash": "608ebcc8a6b0171ce6f3ce4b014a263507543f345281f22983f1f825f6c083f1"
+    },
+    "masaka": {
+      "gloss": "不会吧；万万没想到",
+      "note": "常与 とは、なんて 配合表示吃惊。どうせ 是带有认定或无奈的预判。",
+      "examples": [
+        "万万没想到会在这么小的城镇遇见高中同学。",
+        "明明是晴天，没想到下午竟然下雪。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "63fb1aa639a19e1a537f6c955b194057cd02cd22c47633f16f5adec0969d784e",
+      "review_hash": "e88d377b4f4537a55be26474c5d87a5c77ca5219b744ba88e8e3c1dbf4b735f0"
+    },
+    "yokei": {
+      "gloss": "反而更；更加",
+      "note": "余計に 可强调程度加深，余計な 则表示多余、不必要。",
+      "examples": [
+        "原本想让大家安心，听了说明的人反而更不安了。",
+        "越是着急想睡，反而越清醒了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "b6da45963cf9dd3ee885567b299385479bc49f027ddf87e3fb9d5a63b3106b67",
+      "review_hash": "ee708aeef3c82f84c2f27fb488717185922c52ba65a5b1a21c7a2a5013d8200e"
+    },
+    "ichiou": {
+      "gloss": "暂且；以防万一先做",
+      "note": "用于先完成初步步骤或以防万一，通常仍留有余地。",
+      "examples": [
+        "天气预报说不会下雨，但为了稳妥起见我还是带上伞。",
+        "提交之前，先检查一下计算是否正确吧。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "e0df8cebb9144fb367fd1409a19602c66f4e8ce0b2d2184bf1f9a1b9b4360ba7",
+      "review_hash": "19023812bf764ce9347130d31210436a9173ce6f4ad25842e19fd7ccf1550c1d"
+    },
+    "semete": {
+      "gloss": "至少；哪怕也好",
+      "note": "期待更多难以实现时，用 せめて 提出自己最低限度的愿望。",
+      "examples": [
+        "如果不方便留我过夜，至少请让我在这儿等到雨停。",
+        "既然凑不齐所有人，至少让代表们商量一下吧。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "1e0d1ba1fe12018cd6927c42abd86af64e1e45792306c56ea03e690f4b1f41bb",
+      "review_hash": "adfa4a9403cd0fb5509e16abda7621effe2a54e00216c07656738523744074fb"
+    },
+    "ikinari": {
+      "gloss": "突然；冷不防",
+      "note": "いきなり 强调动作突然发生。たちまち 强调结果在短时间内出现。",
+      "examples": [
+        "原本安静的教室里，他突然大声唱了起来。",
+        "没有任何征兆，机器突然停了下来。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "0e0a02ca8c9a74dbc2d56232e8fbcae9fd51ffc4b6a387a0720394af5fcd9060",
+      "review_hash": "bd3122ca1e99a5df11d6383c97cfc11720194237421e41028643ace95ec16a95"
+    },
+    "tachimachi": {
+      "gloss": "立刻就；转眼间",
+      "note": "重点是结果迅速出现，常可根据传播或售罄速度来判断。",
+      "examples": [
+        "发售时订单蜂拥而至，新产品转眼便售罄了。",
+        "听到消息的人接二连三地传话，传闻很快传遍了全镇。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "44e5acbb9ef977a91d53766e5d18177f927129fa4517e28502c417a56a590899",
+      "review_hash": "a65aedd09e02d7e03f85e318af5da8e0a921664cc6edc55a6fff8242931601bb"
+    },
+    "ukkari": {
+      "gloss": "不留神；一时疏忽",
+      "note": "根据语境判断是否因疏忽而出错。故意做用 わざと。",
+      "examples": [
+        "走得太急，我一不留神把钱包落在家里了。",
+        "我没仔细确认，一不小心按到了删除键。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "94bb4bc076347b80aa63ab82a95a7e4ebfa6cdfc2186911e4b33c9c25f478512",
+      "review_hash": "9e68ad05aa4ba6c7fa1d41a01ac98ad978fc080ae80ae983bdad3d515bc4952f"
+    },
+    "mekkiri": {
+      "gloss": "显著地；明显地",
+      "note": "常修饰随时间变得显著的变化，尤其是季节或频率。",
+      "examples": [
+        "过了九月底，早晚明显凉快了。",
+        "附近开通新车站后，这个站的乘客明显减少了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "35b45ccfbef3755488b5c55c44f656085a38a7bf6b144fef44a49b6a4e5d820c",
+      "review_hash": "7d8cb1003bb6af01d35c6e7c37c59f5c3a7fdf1567395a528a791dac277c5b25"
+    },
+    "nantonaku": {
+      "gloss": "不知为何；说不出原因",
+      "note": "有某种感觉或印象，却说不清具体原因。",
+      "examples": [
+        "没什么特别依据，却总觉得今天可能会有好事。",
+        "说不出为什么，却总有点在意那一句话。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "94979b6f365436aa18c3a65f79e4ee8691bdac774b820a6daf1fa21634e43790",
+      "review_hash": "f370f4f5a0906f6709864e3f7a90f9eceb8dcd6dac3c4b4dc30106bcedf8deae"
+    },
+    "douse": {
+      "gloss": "反正；横竖",
+      "note": "常带有「反正如此」的预判或无奈。どうせなら 表示既然如此就干脆如何。",
+      "examples": [
+        "别先认定「反正赶不上了」，试着打个电话吧。",
+        "既然如此，回程时干脆把资料也拿了吧。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "1818f2f8c09fd9523fc730ea1e8204ff4d39ff824e501bafc0393ac2ecfee90b",
+      "review_hash": "e7c52cf4e28fc1f6789b4ba576ca7c1278f9bc6e9ca54bcd460102650ccefdb2"
+    },
+    "omowazu": {
+      "gloss": "不由得；下意识地",
+      "note": "形容情绪或身体引起的自然反应。うっかり 指因疏忽而犯错。",
+      "examples": [
+        "听到小孩出人意料的一句话，我不由得笑了。",
+        "突然有人在背后叫我名字，我下意识地转过身。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "920259a397788543bb56c90ee54915bba1729c0514fd6c4e713c2606fb31273a",
+      "review_hash": "615eed3860a2b13a296c37a2b136c541d950ae3845c8655d9f019515e7cf363b"
+    },
+    "ittan": {
+      "gloss": "先暂时；一度",
+      "note": "后续动作明确时，一旦 表示暂时停在中间步骤。一旦〜と 也可以表示「一旦」。",
+      "examples": [
+        "因为需要维修，先暂停运转再检查。",
+        "意见无法统一，暂且搁置结论，明天再谈。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "3bdfa18d9c4831a07575ee03c7cf37b63e151fa8f2481a2a11aa52325492e8c8",
+      "review_hash": "94af72af1a7e11a4016d35d16ff1ded2e8c2bfcf1ff493c3f9ae3107e5a00bfa"
+    },
+    "aratamete": {
+      "gloss": "重新；另行",
+      "note": "表示重新做一次，也可指改在另一个时间处理，常用于延期后的安排。",
+      "examples": [
+        "今天没有时间，我们换个日期再谈吧。",
+        "申请内容有变，明天再另行联系。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "9d5766e4c5e049fb2f220690c62109812f6c771381cd7e4efaf9bfd511795494",
+      "review_hash": "97553b54480d74b93ab6b26494606ec73c03c03726db80e778b30764a264038a"
+    },
+    "kuzureru": {
+      "gloss": "崩塌；失去原状",
+      "note": "发生变化的对象用 が。崩す 表示使某物改变，带 を。",
+      "examples": [
+        "大雨导致山坡崩塌了。",
+        "打开盒子才发现，蛋糕在运输途中变形了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "09dbbe18bf29b03a0e7eef3fb5ce967a1a4314ee16981fb95c1bd29c9762c15c",
+      "review_hash": "855f79397b75864ffdfce8a35a27857c25d08975fdc7ec24d4b491246cb97cb7"
+    },
+    "kuzusu": {
+      "gloss": "打乱；损害健康",
+      "note": "体調を崩す 表示身体不适。描述东西自行坍塌时，用 が崩れる。",
+      "examples": [
+        "连续熬夜后，我身体不适。",
+        "旅行时我身体不适，在酒店休息了一整天。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "d8c8a8ccfdad6274a57f81ec45542c44cf7a18a77dde181f083f74da9875f6bd",
+      "review_hash": "50dbe1e243d8c9094d9690e2d30619eb7e407ecbf39d152a18ec644f9dc31266"
+    },
+    "ukabu": {
+      "gloss": "浮现；漂浮",
+      "note": "念头自己浮现用 が浮かぶ。浮かべる 是他动词。",
+      "examples": [
+        "回家途中，我忽然想到了新企划的名字。",
+        "想了一晚上，第二天早晨想到了解决办法。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "a7ba14c9439bc46891a79af4465bc189179b48ce7f2910891c53cd249e98a521",
+      "review_hash": "6541aee2b8a5656e23455a28854fe571ee900554950a620ce5c3729378001611"
+    },
+    "ukaberu": {
+      "gloss": "使漂浮；露出表情",
+      "note": "漂浮的东西或显露的表情作 を 的宾语。",
+      "examples": [
+        "孩子把纸船放在池子里漂浮。",
+        "听到这个消息，祖父露出了欣慰的笑容。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "475fd951c4c70cb092efaea1d8994e9d1eb4a09ef7262280d5dd40c4fe394f9c",
+      "review_hash": "c2ebe4d68b9f78fb0e3ba30110d060dba465205d127c59304effb82eced8ba42"
+    },
+    "katamuku": {
+      "gloss": "倾斜；偏向",
+      "note": "傾く 描述物体本身倾斜。傾ける 表示有人使它倾斜。",
+      "examples": [
+        "地震后，旧墙朝道路一侧倾斜了。",
+        "因为货物过多地集中在一侧，小推车向右倾斜了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "f8326058bc81b94178d8eed29c1269561a4169a576fcd0b81d15ce9859894794",
+      "review_hash": "eb6b1945db0fbb15a0d1738dc9c608cd9717b75f7180e01048ab38e481025d76"
+    },
+    "nigasu": {
+      "gloss": "放走；错过机会",
+      "note": "人放走某个生物或错过机会时用 逃がす。动物自己逃离用 逃げる。",
+      "examples": [
+        "因为是条小鱼，就把它放回河里了。",
+        "把已完成救护的野鸟放归了森林。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "fe0fdf68f032ff8e55b3a662064167cd9862acc04b53b3994353dac78fdaf85e",
+      "review_hash": "9825ead092e685ed4c33fc1b1ae8e8e65d88a958207c0e8f3df9d369525fcb4b"
+    },
+    "yabureru": {
+      "gloss": "撕裂；破掉",
+      "note": "破掉的东西用 が。人为撕破某物用 破る。",
+      "examples": [
+        "装进去好几本重书，所以纸袋破了。",
+        "衣服被树枝挂住，袖子破了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "7f815e2468062d5674a1b8a920645c2f6e13e6694e227d4307e924307a68f60a",
+      "review_hash": "6785dfe0699bacfbc125d58f662923248dfdf3edc3ae809ba6f14b41fcb9fcd8"
+    },
+    "yaburu": {
+      "gloss": "撕破；违背规则或约定",
+      "note": "破る 的宾语可为纸、规则或纪录等。纸自行撕裂时用 破れる。",
+      "examples": [
+        "他违背了约定，把事情说了出去。",
+        "运动员在最后一次试跳中打破了大会纪录。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "dd469a8557ddc5b6f391bff2480b2151b6a37489b4915cf30c65bd1868e2d9d5",
+      "review_hash": "0f3489fb79e8406c139f89634d59a859b800edf7d72b9b1af3248f84ab82c545"
+    },
+    "amaru": {
+      "gloss": "剩下；有余",
+      "note": "剩下的东西作主语。供应不够时则用 足りない 或 不足する。",
+      "examples": [
+        "准备了二十份，结果只来了十五人，便当剩了五份。",
+        "工作比预定早结束，回家前还剩一点时间。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "a220cf4b14f3bf09b1102fe77027be99ba75ab84f594e1f5ad5014cfc5f9f4ec",
+      "review_hash": "3d3963aaef72ff3d36b6fe3cc0d234fa46163acac801befdf3e1c5c6367dd53b"
+    },
+    "totonou": {
+      "gloss": "就绪；变得有条理",
+      "note": "条件或准备工作作主语。人为做好准备时用 を整える。",
+      "examples": [
+        "会场准备已就绪，将按计划开幕。",
+        "所需文件和许可都已齐备，出发准备就绪。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "140e550ec7603389d02cdf11f3dbffe4b15f19f9300e491d2a7b7ab891da14d7",
+      "review_hash": "d2e265ffc648af1f64fd39d1206540bee5a82adb2fda2856dd2b72cd5c9a7e09"
+    },
+    "totonoeru": {
+      "gloss": "整理；使就绪",
+      "note": "表示人有意调整或准备，调整的对象用 を。",
+      "examples": [
+        "深呼气调整好呼吸后，我走上舞台。",
+        "选手跑完后，首先调整了呼吸。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "7da69bcdf9acdd36cea5aac1d2c1631fb69891c9e8b0b9c0cb8149b4c4549c3a",
+      "review_hash": "3cc5421a87ff61010c16b6e7791ce3d335ed4d823f76a18fc9b5bdc9dc8cd05b"
+    },
+    "sorou": {
+      "gloss": "到齐；齐备",
+      "note": "东西或人员到齐用 揃う。人为凑齐用 揃える。",
+      "examples": [
+        "需要的文件都齐了，就交到了窗口。",
+        "大家在集合时间前就到齐了，因此可以马上出发。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "8eb630f9fd9a5fd6b4744393a8a9adf42d96da16ba207dac4c04e2827f984c46",
+      "review_hash": "df6e30ff9255493212f0d12271a98e41a02e9244f88aaab1402aaeae8561caa0"
+    },
+    "soroeru": {
+      "gloss": "备齐；使一致",
+      "note": "表示人为备齐一套东西或使其一致，要整理的东西作宾语。",
+      "examples": [
+        "开工前，我们备齐了所有工具。",
+        "为了便于阅读，我们统一了所有页面的标题颜色。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "33f81e9857232f6998dd8c7047505d9e8058610e87b3055f92682426867fb832",
+      "review_hash": "831791f2e6f8bcc64176d2aed31b67341626e016046ac3ca0adafb1f1f23e487"
+    },
+    "chiru": {
+      "gloss": "飘落；散开",
+      "note": "散る 的主语是散落物。散らす 则把散落物当宾语。",
+      "examples": [
+        "下了一夜的雨，樱花飘落了。",
+        "昨天还开着的花，被今早的大风吹落了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "83d63cb27eb48061ea0458a7a64511f8dd79cf913583ed3d268b25fbfd16ad53",
+      "review_hash": "d004ca88b1ee2a3ad52a1abc5e5199cbdc628ad47f6fb9ddf49d72053fcf3a59"
+    },
+    "chirasu": {
+      "gloss": "使散开；弄得到处都是",
+      "note": "原因或动作发出者用 が，被弄散的东西用 を。",
+      "examples": [
+        "从窗户吹进来的风把桌上的纸吹散了。",
+        "跑来跑去的狗把刚收集好的落叶弄散了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "c94d4aa0f8d8743d6afb9c3f3569ecd72ab13b93a5611e17f79705f0de79c578",
+      "review_hash": "fcbf72c3a81c3b02c550abba55a6affd43b927b04c4fb8dff585f913ed8d339c"
+    },
+    "tasukaru": {
+      "gloss": "得救；得到帮助",
+      "note": "获救或受助的人作主语。实施帮助用 助ける。",
+      "examples": [
+        "如果能今天之内把文件发来，就帮大忙了。",
+        "多亏及时被发现，全体乘客都得救了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "0fb58a10cf5d812da2955733b5c7cbbb7ae063198dd7b2e09c77d3fcea50c1c1",
+      "review_hash": "c65b3706bffeee2e029e628de12fb7683df2f23fd9fbce9c806839513f486149"
+    },
+    "haeru": {
+      "gloss": "长出；发芽",
+      "note": "长出来的东西用 が。生やす 表示让它长出或有意留着。",
+      "examples": [
+        "开始浇水后，土里长出了小芽。",
+        "孩子长出了第一颗牙。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "e24257bd404c0f52a5ce7198a08fc0c227438c25d7c0a04f4b10ff61ef896aa0",
+      "review_hash": "7fb5010f2b5fb8b1454a9cc74cab038f7f32bc2255b6b462f891682c5c27280b"
+    },
+    "hayasu": {
+      "gloss": "留胡子；使长出",
+      "note": "留胡子用 ひげを生やす。胡子自行长出来则用 ひげが生える。",
+      "examples": [
+        "为了塑造角色，演员留起了长胡子。",
+        "以前每天早晨都刮胡子，退休后就留了小胡子。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "61fae1bbc28c50c8821b4ae79d1e02d6b281ef19dbdb41186bf0e3e4a043c0a4",
+      "review_hash": "1f24c14d463b0c90871faf978e3a67fa5d9d6e3988eaf69257d71859f745ba50"
+    },
+    "kumitateru": {
+      "gloss": "组装；组织成整体",
+      "note": "指按一定结构或计划把部件组合起来。",
+      "examples": [
+        "我一边看说明书，一边把零散零件组装成架子。",
+        "我买的自行车是店员装上各个部件组装起来的。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "758167b63c157aadff923104e8d1ab5066d6aa116e2be9c409cb64d5470ef349",
+      "review_hash": "c08519fcb061bcf1695379961d297343cfd037b160dc249c2a621d192131c3d6"
+    },
+    "hikiukeru": {
+      "gloss": "接受委托；承担责任",
+      "note": "表示接受别人交给自己的任务、角色或责任。",
+      "examples": [
+        "大家都很忙，我便承担了当天的主持工作。",
+        "同事有困难来拜托我，我接下了回答商品咨询的工作。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "511f745100b38cc5aa850cc49f7ee981143edb3df2c653b0bb790e931ec0cae2",
+      "review_hash": "688c84d8e130e189e1bc9bb7cee27221767ebe7a57502931924d9934e99b51b7"
+    },
+    "hikkomu": {
+      "gloss": "退回里面；缩回去",
+      "note": "地点作目的地时表示退回里面，也可指突出的部位缩回。",
+      "examples": [
+        "虽然走到了玄关，觉得冷就缩回了房间。",
+        "猫察觉到有人，马上缩回了柜子深处。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "0da753ed7ed4a51071ca8eccfad4bd6ea370b0826364e638170e398400519691",
+      "review_hash": "997a353187bbd761a71998b7da93fec2a6272928c9721bc97665ab8ee3bca9f0"
+    },
+    "torikesu": {
+      "gloss": "取消；撤销",
+      "note": "撤销已经做出的预约、决定或说法。",
+      "examples": [
+        "行程变动后，我取消了之前暂订的预约。",
+        "由于核对条件时出了错，负责人撤销了刚才的决定。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "bbb4eb751d042861544776c54df175c89be3ce0f028684c0808d3c33d36d12dc",
+      "review_hash": "31210db8873c52e16add1799453c086ea436ca2e5ea35aad9315e0a29affa1ca"
+    },
+    "todoku": {
+      "gloss": "送到；传到",
+      "note": "包裹、消息或声音作主语。届ける 描述送达方的动作。",
+      "examples": [
+        "昨天寄出的包裹今天早上终于送到了。",
+        "无论怎么喊，我都不觉得声音传到了远处的工人那里。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "7b09a328561fdc8fbf7fd93d321f040f03ad07d538894d612d44a8312bd0c533",
+      "review_hash": "d3e6fd52e4fa3ce81db66d30ae1fcdee20db10475e72feb350ae80f615cb41a9"
+    },
+    "todokeru": {
+      "gloss": "送交；递送",
+      "note": "递送物用 を，接收者或目的地常用 に。",
+      "examples": [
+        "我把在路上捡到的钱包送到了附近的派出所。",
+        "送件员把会议资料送到了办公室。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "103c598ad5ba7b111348ee6772c7c96e694814b6642935ba839c18747a63b5d4",
+      "review_hash": "86fe3a1c17f84fd88daf3692820f45e20f4e814c3359e810c9f250253c499a45"
+    },
+    "youshi": {
+      "gloss": "要旨；主要内容",
+      "note": "要 读 よう，旨 读 し，指一段内容的主要意思。",
+      "examples": [
+        "我把讲演的主要内容总结在两百字以内。",
+        "请发表者事先提交报告摘要。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "43a9798a0c6092671bb62af4a88b1e7f5b308412de2a6623bfa7a6253548d05d",
+      "review_hash": "67558354b74f7de2153860fb7c6a28f19cc3b2c783c48b6f34e0eee0a36967a0"
+    },
+    "chokuzen": {
+      "gloss": "紧接之前；临近",
+      "note": "读 ちょくぜん。表示紧接之后的对应词是 直後。",
+      "examples": [
+        "就在出发前一刻，下起了雨。",
+        "直到截止前一刻，我还在检查申请表。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "cad6c59088e5bed3374356a22f6e359274535b8b93d69a0358cbee0b873a095d",
+      "review_hash": "cb9cd870ab6e0a9016bce31caa062d519accd95799052ce2c619b2eb7d78a0f9"
+    },
+    "joujun": {
+      "gloss": "上旬",
+      "note": "在 上旬、中旬、下旬 中，旬 都读 じゅん。",
+      "examples": [
+        "展览会计划在五月上旬开始。",
+        "将在下月上旬通知选拔结果。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "3cbbdc662247f4650c53f98e3f39a6d85e2cbea59064682ce26543091b48afea",
+      "review_hash": "7b1589e5d4b153082391bcb54a2d7935af9fc66fa1813884ecb2e0772883382a"
+    },
+    "deiriguchi": {
+      "gloss": "出入口",
+      "note": "由 出入り（でいり）加 口（ぐち）构成，也写作 出入り口。",
+      "examples": [
+        "施工期间，建筑物只开放一个出入口。",
+        "放上行李就无法通行了，请勿堵住出入口。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "7fefce96119ccf6081898b09d644c8ff3785942314e513e219d3e761df522298",
+      "review_hash": "768da39a31206b8b59723a73529ad8bfbe021b050b4633e08ef186f012ae2cb6"
+    },
+    "tegoro": {
+      "gloss": "大小合适；价位合适",
+      "note": "手 读 て，頃 在这个词中浊化为 ごろ。",
+      "examples": [
+        "我买了一本大小合适、便于携带的笔记本。",
+        "定了学生也买得起的合适价格。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "63fbeaca22bea42d381ddb5e41f899062e1476726575a4e82580355d17d762fd",
+      "review_hash": "9dde06158b0400e98e72f7c7b44bbff324fe36b1263f111f18de75dcccf75842"
+    },
+    "meyasu": {
+      "gloss": "大致标准；参考",
+      "note": "两部分均用训读。目安 表示可据以判断的大致参考。",
+      "examples": [
+        "走到车站的参考时间是十五分钟。",
+        "量取一人份时，请以这条线为参考。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "10c121c399b8c921c03bceb3f22f01577f0bcb7db3cb51b06afc75f15c52ebec",
+      "review_hash": "5ac8014f4d04ec3b4914a84577c8dd7159a059dfe38ebe03d63da95b6635ddf4"
+    },
+    "seisho": {
+      "gloss": "誊清；工整写成定稿",
+      "note": "读 せいしょ，指修改草稿后再工整誊写。",
+      "examples": [
+        "老师看过草稿后，我将它工整地誊写了一遍。",
+        "文章修改完后，请工整地写出提交用的版本。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "f62bef1f39937df952b01fe4d509e4810537776466b7409576d7a69306c72306",
+      "review_hash": "a684336f5f3a39e724dc74fd2ecffd421383a817abf186d3a9b4d007fb053f85"
+    },
+    "katei-process": {
+      "gloss": "过程；发展经过",
+      "note": "過程 指变化经历的过程。課程 指有组织的学习课程。",
+      "examples": [
+        "我每天给植物拍照，记录它的生长过程。",
+        "在调查事故原因的过程中，还发现了另一个问题。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "ba31c3b82a0ba920c667011c934982503e028e2daa3f335f59e1ea5e809234e7",
+      "review_hash": "0f53676c77a7c86e1ad8329fda2c6711c9a8f9ef477389297fdf03cc4c02030d"
+    },
+    "katei-course": {
+      "gloss": "课程；培养阶段",
+      "note": "有明确修业要求的课程或阶段写 課程。变化经历的过程写 過程。",
+      "examples": [
+        "我决定进入研究生院攻读博士课程。",
+        "修完规定课程后，会发放结业证书。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "2c70383a3a2d4b77992041ef5eaafc5a3048514040164330c80b1905c652e8e4",
+      "review_hash": "d0c73c30571ca84f3e002c377c8cef3b50f1182db81a9af0dc1c1b00f95f9bf1"
+    },
+    "koushi": {
+      "gloss": "讲师；授课教师",
+      "note": "講師 是授课者。講義 是授课活动，教師 的读音不同。",
+      "examples": [
+        "培训时，我们从外部邀请了专业讲师。",
+        "我担任新员工培训的讲师，讲解了安全注意事项。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "b467987bb749f92d9b95abbb9a3ecbdaf0cedcc27a333d325815f09a1a4dc4e7",
+      "review_hash": "e43e9d90ae612fc70e3042c42a97fdb3aeed9aa79f537792e923ca98897e9f2f"
+    },
+    "tekikaku": {
+      "gloss": "准确恰当；切中要点",
+      "note": "的確 强调切中要点。適格 也读 てきかく，指符合资格。",
+      "examples": [
+        "观察现场情况后，她做出了准确的判断。",
+        "多亏老师切中要点的建议，我找到了文章的问题。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "9e0b35ebd367c302d464cc1fc119f14160e28d45caee2418846e9bcc023c7023",
+      "review_hash": "9d73c100323d7a00ddeb67fe5c71d20bfaa83d96e6af65f73322798ef28b450a"
+    },
+    "shimekiri": {
+      "gloss": "截止日期；最后期限",
+      "note": "締切 是 締め切り 的简写，指停止受理申请的时间界限。",
+      "examples": [
+        "报名截止日期是本周五。",
+        "提交期限延长了，可以再检查一遍内容。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "f2dabbd688e2f33445c5b04f9ace98ccc493ba66feaabacbeab6cd1ab2cb88a4",
+      "review_hash": "179ab7df7cff90614ccdafc492195d902417ceaf5b88ac9e1a9405a79035df41"
+    },
+    "taisaku": {
+      "gloss": "对策；应对措施",
+      "note": "策 表示办法。対策 是针对具体问题的措施。大作 指大部头作品，读音也不同。",
+      "examples": [
+        "市里增加了休息处作为防暑对策。",
+        "为了防止同类事故，要制定具体对策。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "ba22477d69a93fb8fb9e4b1cddada20013e6d017f96e0f5fc0f817695568edd9",
+      "review_hash": "609969df9fd77e5eff78e8d70e7b93c377bbac3cfa3d6582e32c8b63219a08ac"
+    },
+    "juyou": {
+      "gloss": "需求；需要量",
+      "note": "需要 指需求，与 供給 相对。重要 表示重要，读 じゅうよう。",
+      "examples": [
+        "炎热天气持续，制冷设备的需求增加了。",
+        "冬季游客减少，住宿需求也会下降。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "6b990642a56e2027dc78fc20f7040561340bef94c2744d018ab1afebcd4f2de2",
+      "review_hash": "24da94d8bfb0c79a9471984de38681a15cb0ab40a9994d828c8e01040ad236bd"
+    },
+    "kaisei": {
+      "gloss": "修订法规；修正制度",
+      "note": "改正 用于修订法律或规则。改善 指改进现状或做法。",
+      "examples": [
+        "为了从明年开始适用新条文，修订了法律。",
+        "委员会公布了使用规则的修订案。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "5272bd3ee4442f5a73b24dbd7f6c2448558f70a64109a960d0c00eeaf786754c",
+      "review_hash": "24bb3c2e9e89b6dfec7a982467c3ac74c0c0340d7e5def72568d312bb45539ed"
+    },
+    "miman": {
+      "gloss": "未满；低于",
+      "note": "未満 不包含界限值，以下 包含界限值。",
+      "examples": [
+        "未满十八岁者需要监护人同意。",
+        "购买金额不足三千日元时，需支付运费。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "5e306b93d268d18041307786b84017aa21571a95a2a811725c2e1bf9e6f24ed2",
+      "review_hash": "2a5e2069aae24e931d668488da84690c9a43a8f6eeef24c1c37b45cc0cd854da"
+    },
+    "uketori": {
+      "gloss": "接收；领取",
+      "note": "这个名词来自 受け取る，表示接收、领取或办理领取的地方。",
+      "examples": [
+        "把包裹的领取地点改成了车站前的门店。",
+        "领取证明书时需要出示身份证明。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "bc97fdf1d8a14e5f87dffade342fd292ad42f2b6cb5f8b6e7e900af37e74f081",
+      "review_hash": "2df6c727c96683a1bb282fad00054fb97f7c62d22ca33f4a5c731b5f7d97f2fb"
+    },
+    "urikire": {
+      "gloss": "售罄；卖完",
+      "note": "后项 切れる 表示到尽头，这里表示存货已经全部卖完。",
+      "examples": [
+        "不到中午，刚烤好的面包就全部卖完了。",
+        "票卖完时就停止销售。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "0363c4cd794f666a8a9fb39e174a3f9aa21d1deadb4c7fba95ac398104e71f95",
+      "review_hash": "cf33570614131a423554e3271346a4d7097edb5f27ad396c9050f8b9c796479f"
+    },
+    "maeuri": {
+      "gloss": "预售",
+      "note": "前 表示活动前销售。可与活动当天使用的 当日券 对比。",
+      "examples": [
+        "因为比当天票便宜，我提前一周买了预售票。",
+        "演出当天人多，请提前购买预售票。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "92ee1d25faedfd91ce68bb7fa17e5b482832a83be951be600533874f0c7522ea",
+      "review_hash": "4aa0d178a6dcc5da6be46f6e09b31e13265f16965a99ac727db65fe695e2e663"
+    },
+    "fuzai": {
+      "gloss": "不在；外出",
+      "note": "不在 表示人不在某处。构词中 在 表示存在或在场。",
+      "examples": [
+        "负责人不在，回来后会马上回电。",
+        "外出时包裹送来，信箱里留了一张未妥投通知。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "0f11b557265e146e19fed4954b3bf993c9ea8badbeb4775f790aa52f4855e997",
+      "review_hash": "c6b75428a332a0308165552e8a190fe12332dc37106522c4230642efe15be892"
+    },
+    "muryou": {
+      "gloss": "免费",
+      "note": "無 表示「没有」。無料 表示无需费用，与 有料 相对。",
+      "examples": [
+        "入场免费，无需在接待处付钱。",
+        "住宿客人可以免费使用停车场，无需额外付费。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "df5a6daad4f8bf6f9c76701e3fadde50de8ef6caa63b12a4fb4a963a84441748",
+      "review_hash": "8b0c25a30bb51c291ddfe9e14397f5c93421ef13b8c659f13bf79eba2aedb171"
+    },
+    "hijou": {
+      "gloss": "紧急；应急",
+      "note": "非常口、非常時 中的 非常 指紧急状态。非常に 则是副词性用法，表示「非常」。",
+      "examples": [
+        "请确认紧急出口的位置，以便火灾时撤离。",
+        "我们储备了灾害等紧急情况下用的水。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "26a748f4f64b0607c740b63c4834a1c582ed3c66490dc3239a999ef49db666b1",
+      "review_hash": "b0f4d2797d5323e75d97083748c22c2bd04a5d56a2f598baa087bcdef04ff401"
+    },
+    "saisei": {
+      "gloss": "播放；重放",
+      "note": "生 与 再 组成 再生，可指播放录音录像。録音 是录下来，再生 是播放。",
+      "examples": [
+        "我立刻播放刚拍的视频，确认是否录进了声音。",
+        "倒回没听清的地方后，播放了录音。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "8812ca26831ea5cdba4e7a11fe5c5a3e34711c4c1c30e0f8aa81f3042e8a9a28",
+      "review_hash": "73a38c19aebad764fe6716c27cd357d9505fef72a2e8091b8599efa8c226e14c"
+    },
+    "kaizen": {
+      "gloss": "改善现状；改进做法",
+      "note": "改善 指让现状或流程变得更好。改正 指修订规则或法律。",
+      "examples": [
+        "为了减少无效工作，改进了操作流程。",
+        "等候时间过长是个问题，我想改善这个状况。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "53490974e5a5068ebba1a23559385b113188dd28b41364608ce0c83b13e94ff7",
+      "review_hash": "08468950e84c59bcd3e8614a99ae9521a556519e7dc55a803c9e190ff7cdd806"
+    },
+    "konsento": {
+      "gloss": "电源插座",
+      "note": "コンセント 指电源插座。插头可用 プラグ，差し込む 表示插进去。",
+      "examples": [
+        "我把充电器的插头插进了墙上的插座。",
+        "请从桌子下面的电源插座取电。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "185d4b97e9f6e5aff86666f078ef9b6f0f4f90f842de91057951c3ea48763886",
+      "review_hash": "0eb159ee5fab6e92e79190c9ddd096621249d09c7975f7052aae46e4d5bfac28"
+    },
+    "keesu": {
+      "gloss": "情况；案例",
+      "note": "这里的 ケース 表示案例或情况。在实体语境中也可指盒子、套子。",
+      "examples": [
+        "也存在无需办理手续的情况，请到窗口确认。",
+        "遇到这类故障时，先检查电源。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "57d4105d633440f7e4486626b36566ab716e86295ab3ceb1d8f814ebad5b9f26",
+      "review_hash": "c51e96198f0887a92b2bddbda54f7e0fa48cd689b096ec16a49e9ed45c20cd34"
+    },
+    "mainasu": {
+      "gloss": "负数；零下",
+      "note": "与标度数值连用表示负值。修饰影响时可指不利。",
+      "examples": [
+        "受寒潮影响，今天早晨的气温降到了零下五度。",
+        "销售额比去年下降，同比变动率为负百分之八。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "231224b0749b13b32439d522c4ac09d8372179f1932b4438e48face42b1203ff",
+      "review_hash": "a135cb7c9d7f673a19f918a956aaab4ccd33b3453c0d320e1503a474270d8f6b"
+    },
+    "konkuuru": {
+      "gloss": "竞赛；艺术比赛",
+      "note": "常指设有评审的艺术比赛。コース 表示路线或课程。",
+      "examples": [
+        "我们在全国高中生参加的合唱比赛中获得了金奖。",
+        "为了报名当地的绘画比赛，我寄出了作品。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "c776802f18eb9d1d28416f9460f6cbe8d6aa8b45c8ab4af0381cbfb4673fc654",
+      "review_hash": "ed9896ed10712dc8cff6358739c905e071773652aa42d2cbc9dedddb86d7e0e2"
+    },
+    "rejaa": {
+      "gloss": "休闲；娱乐活动",
+      "note": "レジャー 指用空闲时间进行游玩等休闲活动，含有活动的意味。",
+      "examples": [
+        "这个地区盛行钓鱼、露营等休闲活动。",
+        "连休期间，在海边享受休闲活动的人会增多。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "39020e111e04b70cf968ac41a7a632ad6cee44c76d7f1c08defb7daaab7424d5",
+      "review_hash": "a7a46e37d3d0c619da5f377727feaf3766fa85c8e3463c28b3c66bb13aa2b6c5"
+    },
+    "baransu": {
+      "gloss": "平衡；均衡",
+      "note": "既可指身体或物体的稳定，也可指各部分比例均衡。",
+      "examples": [
+        "刚开始骑自行车，还不太会保持平衡。",
+        "考虑到营养均衡，除了肉还加了蔬菜。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "0c6f8dc782098ded1dcb86e2defb2297467dfc67e15913ccaebdcaac80aa193a",
+      "review_hash": "84069d3b33bc6d9939a8cf3f117f46c53ba916df96f58eb6636d8a351ffd32cc"
+    },
+    "beteran": {
+      "gloss": "老手；资深人士",
+      "note": "ベテラン 强调经验丰富，可用于职业人士，也可用于经验丰富的业余者。",
+      "examples": [
+        "一位干了二十年这项工作的资深员工负责指导新人。",
+        "因为很难修，店里把活交给了经验最丰富的老手。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "7e9fd80c4f32be20248d78a60404729ec9e75c522d22d1a71bffd346a4d5ef8e",
+      "review_hash": "e1be7a0439b25aa0d9f91c4838ff2a3c25bac86fe4d76dca470bd6267b8350ba"
+    },
+    "supiikaa": {
+      "gloss": "扬声器；音箱",
+      "note": "这里指输出声音的设备。マイク 用于收音。",
+      "examples": [
+        "天花板的扬声器开始播放闭馆提示音乐。",
+        "因为声音小，我把电脑连接到了外接音箱。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "47b95a0680da05dd83923ade6f9db8fd2e41a9476f1903700e20035eead6e899",
+      "review_hash": "cf4b360c581f600be34fc3156c6a2f87d61af0e6826ca491196d23c064bc4643"
+    },
+    "puran": {
+      "gloss": "计划；套餐",
+      "note": "プラン 可指方案、行程或已设计好的服务套餐。",
+      "examples": [
+        "我预订了包含住宿和早餐的旅行套餐。",
+        "可以根据使用时间选择月度资费套餐。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "bf073cbdc397a26ca64bacf13056e8a9a15996f681fda4553cf66c2043338b26",
+      "review_hash": "8beac4b93f0504e934cbbf40abc8b04fa824458f7586479969aebd0088471199"
+    },
+    "toreeningu": {
+      "gloss": "训练；锻炼",
+      "note": "常指反复进行的体能或技能训练。コンクール 则是评审成绩的比赛。",
+      "examples": [
+        "为了能在比赛中跑完全程，我每天早上进行体能训练。",
+        "受伤后，我持续做恢复肌力的训练。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "25996c34d58f5602c0d91f25105fb0bcf66197da6795119cb986997f071a5e10",
+      "review_hash": "81eb9eefe339cae0b097a015ce84b7e3b1cd8d69e7bf10b56cce1cfe9820c6f3"
+    },
+    "rizumu": {
+      "gloss": "节奏；规律",
+      "note": "反复出现的拍子或作息规律用 リズム。バランス 指稳定或均衡。",
+      "examples": [
+        "我随着音乐节奏拍手。",
+        "每天早晨在同一时刻起床，调整作息规律。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "6f67d9d0558a25388c563a25a0d8569d6b85fbd949e14f020d35605c028da0f1",
+      "review_hash": "e95887da9a38d716a44e36e1cbedbccbac69b42342e67cbeda9b7703e1e82647"
+    },
+    "suteeji": {
+      "gloss": "舞台",
+      "note": "这里指表演者站立的舞台。ステージ 也可指阶段或关卡。",
+      "examples": [
+        "幕布拉开时，歌手站在有灯光照着的舞台上。",
+        "主持人叫到我的名字后，我走上舞台领奖。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "54821d1735f171d64a534dd3e6ae89c8c86ba93923e5d8981db3690a2fc02af6",
+      "review_hash": "1b446dcfda5a1f8e0d3e9eedd0704ce0cea4f8875dca6aa3615cf7659727e344"
+    },
+    "antena": {
+      "gloss": "天线",
+      "note": "天线接收或发送信号。スピーカー 发出可听到的声音。",
+      "examples": [
+        "电视画面不清楚，于是调整了屋顶天线的方向。",
+        "在信号弱的山区，我们给接收机装了专用天线。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "4c96705b13895db5c07d38b4dc505274e5f3dc7c14b6f4ee497b46c97368cf6b",
+      "review_hash": "a87e50d20fa32cf0bdd17ae4df515a370cb4c3e47798c2cc175e613de6152027"
+    },
+    "saakuru": {
+      "gloss": "社团；兴趣小组",
+      "note": "在校园语境中，サークル 指兴趣社团，常由成员自行组织。",
+      "examples": [
+        "上大学时，我加入了一个每周和同伴出去拍照的社团。",
+        "登山社团开了新会员欢迎会。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "9864ad105843d1cef62ef8a715d735eaaf6339ec2c5a27778a27598134a81415",
+      "review_hash": "0a88a2c45dafa5f06392c09a9c9cf0e52ac8af799d38452cf3ac4da7623e9b3f"
+    },
+    "daiya": {
+      "gloss": "班次运行时刻表",
+      "note": "在交通语境中，ダイヤ 指列车等的运行时刻表。在其他语境中也可指钻石。",
+      "examples": [
+        "该私营铁路将在下月调整早高峰运行时刻表。",
+        "因下雪列车运行时刻打乱，抵达晚了一小时。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "2143eb33c530de17922abe7a8d2e7356529fd5baa20aa7157e2e0a201b4c5985",
+      "review_hash": "41760a677cdcccb5393c3712715786d7dff5dd4162a82c1bc4ab32753bf4928e"
+    },
+    "koodo": {
+      "gloss": "电线；电缆",
+      "note": "涉及供电或插头时取电线义。其他语境中也可指编码。",
+      "examples": [
+        "吸尘器电源线短，够不到走廊尽头。",
+        "请勿在电热水壶的电线捆在一起时使用它。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "ed0aaf3a1763b556d3452c17907b884613716183ea28ecf42f0cb57b32e0e4e7",
+      "review_hash": "5f259ff3e93b25fbfb3d9067191e5060abfcdb072c15168a725249806ef06463"
+    },
+    "sukejuuru": {
+      "gloss": "日程；时间安排",
+      "note": "スケジュール 把活动按时间排好。プラン 也可指范围更广的方案。",
+      "examples": [
+        "为了让全体参加者都能出席，我们重新安排了会议日程。",
+        "因为交货日提前了，逐日调整了工作日程。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "ee3c396c3e98d2966c134b6fa2df86dc99b8b40740a50e49a3f58324b1a1daf4",
+      "review_hash": "c6d73a8c087cf23a2db736abb0c72db42b1f23a0db00e65876530c5779a80bf0"
+    },
+    "kaabu": {
+      "gloss": "曲线；道路转弯处",
+      "note": "カーブ 指曲线或弯道。可与 曲がる 搭配指驶过弯道。",
+      "examples": [
+        "这是个视线不好的急弯，所以我提前减了速。",
+        "拐过山路的弯道，终于看到了村子。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "b2a079dde8b4b373da878ff50ec3a41c0f665eb19e555259e25ef16e7f74947a",
+      "review_hash": "2f81d7c18840b7c60ccb0d9bf807464e3c0a9c969f879d694658d3989b477221"
+    },
+    "koosu": {
+      "gloss": "路线；赛道",
+      "note": "可指规划或标出的路线，也可指课程或套餐。",
+      "examples": [
+        "我沿地图标出的散步路线绕了一圈，返回了公园。",
+        "为了让跑者不偏离指定赛道，我们在路上做了箭头标记。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "8655bd2b40776e023f479f880a7dd0414b406a10240ef397a0986b85cfe34977",
+      "review_hash": "b91ddfc32a914bec46c730a004a37d050ad0e364f9018b6d9041b63bae8f89b3"
+    },
+    "teema": {
+      "gloss": "主题；探讨的题目",
+      "note": "テーマ 指演讲者、研究者或作者要探讨的主题。",
+      "examples": [
+        "今年发表的主题是在当地减少食物浪费的方法。",
+        "我以如何建设儿童游乐空间为主题写了论文。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "239a96c0b2dee974bd5830eb6d3ccb6f94d04aca12da7816d27d6822b09a87f2",
+      "review_hash": "e0f050147271370a51b55dfc8929fddbe10d0d000e1d2574d6834f19cd06bf6f"
+    },
+    "intabyuu": {
+      "gloss": "采访；访谈",
+      "note": "这里指记者为报道或播出而向受访人提问。常用 〜にインタビューする。",
+      "examples": [
+        "记者采访了夺冠选手，询问了感想。",
+        "为了刊登在杂志上，我们录下了对作家的采访。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "f193517f256943355a972b0e99fae9c1dd197125de8af202c83a32833c1ef8d1",
+      "review_hash": "bb6e33c9462f2f7b8093db3fb265a366d9bcfb45b1c0ada26d079df726410779"
+    },
+    "kureemu": {
+      "gloss": "投诉；客户异议",
+      "note": "在客服语境中，常指对商品或服务的投诉。受理方可用 クレームに対応する。",
+      "examples": [
+        "收到的商品与订单不符，顾客向店里提出了投诉。",
+        "负责人收到用户投诉后，调查了商品故障。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "fe2171434e7e8500dd4148bed970d2ec9c0da351a2a64ec1845190a7a9db5dd4",
+      "review_hash": "7cd3ceeafe669cb33a5af3ad41309467880ca7c49e349fce5f2dee1eaa7e07e0"
+    },
+    "risuku": {
+      "gloss": "风险；潜在损失",
+      "note": "リスク 指可能发生的损害或损失。降低风险意味着预防潜在问题。",
+      "examples": [
+        "为降低断电导致数据丢失的风险，也在其他地方保存副本。",
+        "没有充分休息就开车，会增加事故风险。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "037fe20f6c0e11f8ffd3e6371c9281092b353149b31303d3d21c2eada770066c",
+      "review_hash": "bc37a8c6bc445d8b5fafe184ea77072e067663affcb2c1ca991f29e40c2ef07a"
+    },
+    "manyuaru": {
+      "gloss": "操作手册；流程指南",
+      "note": "マニュアル 说明操作步骤，スケジュール 则安排时间。",
+      "examples": [
+        "第一次使用这台机器，我先读了操作手册再通电。",
+        "紧急情况下，应按应对手册联系负责人。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "c56ce054e70cbecc39063a18d86d87926b360fdce679a4e308ff6aafbee7382d",
+      "review_hash": "770a0654a01cdf80d0f107682a1f3aeba3938dc3f2c1487f6ad715a2d7a1e171"
+    },
+    "kao-wo-dasu": {
+      "gloss": "露面；顺道去一下",
+      "note": "这里表示到场或去看望，通常停留不久。",
+      "examples": [
+        "虽然待不了多久，我打算回去时顺道在欢迎会上露个面。",
+        "工作提前结束，我就顺路去附近的姨妈家看了一下。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "1f3a4c4856e89c1a93f88a48b9fb53c4a295435af64e6c58344bce1bceba343e",
+      "review_hash": "6e59e49b075ec949a9ad9e4f99ca91003902b21de6830d9983e90c4ea340fdab"
+    },
+    "te-wo-nuku": {
+      "gloss": "偷工减料；敷衍了事",
+      "note": "没有投入任务需要的认真程度或努力，通常带有批评语气。",
+      "examples": [
+        "即使很赶，也不能在验货时敷衍了事。",
+        "即使是熟悉的工作也不马虎，最后一定复查。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "7b5f5eb0984ff75ab320efc48350b2ec96c707145e9907332ae25c03f22c6e02",
+      "review_hash": "ec99f102127fe1049357d8a4ef1a80363a42b0dc6dc1f0d1224ef7173c0b67ae"
+    },
+    "ki-ga-tsuku": {
+      "gloss": "注意到；察觉到",
+      "note": "〜に気がつく 指察觉到的那一刻。気をつける 指留神、小心。",
+      "examples": [
+        "就在发送前，我发现收件人不对。",
+        "脚下响了一声，我才发现地上有张纸。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "195082e37a9ba0f0b9e0cce6d9401dc4cc346da71aa6331a68f384acbabcbf7c",
+      "review_hash": "13bb8d783de1a86354726b844d11a892192f62fc34ac126c0fba1ff4954aa189"
+    },
+    "ki-ni-suru": {
+      "gloss": "在意；介意",
+      "note": "把在意的对象用 を 标出。気になる 则强调某件事放不下。",
+      "examples": [
+        "他很在意一个小失误，发表结束后仍然很沮丧。",
+        "太在意周围人的反应，没能说出自己的意见。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "ac53ae56e9ef40d2670a17bbae19d7e48c2965eaa7a34c0c6eccf6dd6b3bb4d8",
+      "review_hash": "0bed813c8ede381c4fb9da9beaece0fae6aff20313c3683ef3c5def1b75840e0"
+    },
+    "ki-ni-naru": {
+      "gloss": "挂念；忍不住在意",
+      "note": "使人不由得在意的对象用 が。気にする 则带 を。",
+      "examples": [
+        "心里挂念面试结果，我确认了好几次邮件。",
+        "我一直在意走廊传来的声音，没法专心学习。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "f0c919111a907dea04c785d3c34d0048c60505d2f2bd4b96f0701897dec9c9d3",
+      "review_hash": "91da3cba26c205f532c62fd8a94beb67fbd48ca8c179e8e96f659f0505582790"
+    },
+    "me-ni-tsuku": {
+      "gloss": "显眼；引人注意",
+      "note": "指某个看得见的事物格外显眼，吸引注意。",
+      "examples": [
+        "白墙上的小污迹，从入口处就能注意到。",
+        "走到卖场，放在高架上的红盒子很显眼。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "edb90849c80196895efe15dabe14b3251cf0d35ba1a56159b43f86de47382863",
+      "review_hash": "b4d4f303312c005f8b24ed9e8d027d027f3c571a4a6f3b7028cff539f4892707"
+    },
+    "mimi-ni-suru": {
+      "gloss": "听见；听说",
+      "note": "常指偶然听到消息，可以没有主动打听的意思。",
+      "examples": [
+        "我在休息室听说附近有家店要关门。",
+        "我在回家的电车上听说好像要建新车站。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "3ae91c80e90fa980a24ba8cd8dcf4f20a16f1068e2bd160b78949a8900d37069",
+      "review_hash": "a0ccf0a27d6d81584644c61fb336c33dad8027fa66b7b6337fb4ffa5f9014e55"
+    },
+    "kuchi-ni-suru": {
+      "gloss": "说出口；提及",
+      "note": "这里指说出口。宾语为食物时，也可表示吃或尝。",
+      "examples": [
+        "会议快结束时，他终于把平时的不满说了出来。",
+        "一谈到这个话题，祖母就常提起过去住的村子。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "410c3cb28a390a793ca71c21a164cf3f72efdef53a949d9ea630fcb78d965a63",
+      "review_hash": "ee1fda36adf02c27bf4c8246b3537d461a34a25f40fd8768934042e3d6bf1588"
+    },
+    "te-ni-ireru": {
+      "gloss": "得到；弄到手",
+      "note": "手に入れる 强调主动取得。手に入る 可指东西到了手里或能获得。",
+      "examples": [
+        "发售日排了队，终于买到了想要的座位票。",
+        "转了好几家旧书店，终于找到了想要的书。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "4ec5938235c73270fee218d157ae315e95895d02913efe2bf965851592413f4c",
+      "review_hash": "d5aa0c4057fbb1fb13cbbe724696c44746d016ab4d15d7864180402f3ff9af6a"
+    },
+    "atama-ga-sagaru": {
+      "gloss": "钦佩；由衷敬佩",
+      "note": "表达发自内心敬佩别人的努力。表示鞠躬道歉时常用 頭を下げる。",
+      "examples": [
+        "大家多年来一直支持本地区，这份努力令人钦佩。",
+        "她在别人看不到的地方也不马虎，这种态度实在让人敬佩。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "5eb480075b2ae68a7f5c3fe80f3727e9fc03f2938d3f6b3939251767f4dc900b",
+      "review_hash": "e81ded4b40d22222455791ba6ffa26e82b8c661b055fec1b22d67adc3e52016c"
+    },
+    "kata-wo-motsu": {
+      "gloss": "站在某人一边；袒护",
+      "note": "指在争执中支持一方，有时带有偏袒的意味。",
+      "examples": [
+        "事情还不了解就袒护朋友，这样不公平。",
+        "我听了双方的说法，判断时没有偏向任何一边。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "e482df2bba228110d2e39d3dbf009a3492771500c7ef63d81c35c899cb153087",
+      "review_hash": "8475fb7ae1b50d781dab969c3742a44db956c134da06e8776412de75f36f9009"
+    },
+    "ashi-wo-hakobu": {
+      "gloss": "特意前往；亲自到场",
+      "note": "强调本人前往该地点，常有特意跑一趟的意味。",
+      "examples": [
+        "为了确认实物的颜色，我专程去了展厅。",
+        "感谢您从远处特意来到本店。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "2cc14ac0c4b7d4dc547ac5f7de3262ff16bc62c2f4cc90a15b509c91dfc88fbb",
+      "review_hash": "8240b96f5a0ee4a77da53a332138424413ef2eb26eeb542db9ea98f4bbd6cd35"
+    },
+    "shita-wo-maku": {
+      "gloss": "惊叹；叹服",
+      "note": "对出色的能力或成果感到惊叹。感心する 是语气较平实的近义表达。",
+      "examples": [
+        "做得好到让人难以相信是第一次，大家都惊叹不已。",
+        "看到精巧得不像小学生做的模型，专家也叹服不已。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "ddb7873764fbbe70aba686779b6488f8bd08ca3055d13bf835af56e3db0bb006",
+      "review_hash": "6387446c83ddff76e394727f5d1c5908212a87630c054e50de17928970723aaf"
+    },
+    "mune-ga-itamu": {
+      "gloss": "内心难过；感到心痛",
+      "note": "在这里表示情感上的痛苦。医疗语境也可能是字面上的胸痛。",
+      "examples": [
+        "听了在灾害中失去家园的人们的故事，我心里很难过。",
+        "想到当时没能帮到求助的朋友，我至今仍感到心痛。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "db43ee847ceb24c07bd2736cb1c975e7c635a063ebaa473721b4d1f04c32eabd",
+      "review_hash": "238ef60663497f2d2d0c28c320613606df9fec2297edbe1468c9eae121e2b177"
+    },
+    "kao-ga-hiroi": {
+      "gloss": "交际广；认识的人多",
+      "note": "「宽」是比喻，指认识的人多，交际范围广。",
+      "examples": [
+        "田中在当地认识很多人，马上介绍了会场联系方。",
+        "她在音乐界交际广，能直接联系好几位演奏家。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "3e2905c8ed40f19ea44ff7f5dfb732b32f9246d159db6d9840d4092f4ee82a55",
+      "review_hash": "702e65c22505b567c6fafb111bad94e450dc5e06fec1d50eb95001d41eb97648"
+    },
+    "kubi-ga-mawaranai": {
+      "gloss": "债务缠身；资金难以周转",
+      "note": "借款或还款是线索，表示债务压力大到难以周转。",
+      "examples": [
+        "销售额下降，偿还借款让资金周转不开了。",
+        "每月还款超过了收入，现在资金难以周转。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "6a81b15f5f3f20f1d6c43f2beee7f14f4a4f074a6174cd9a7c555e6da9479e48",
+      "review_hash": "071cc59c3e33041a0a3cde213031e1db785f6db92eb23ebf8d80d3881c47865d"
+    },
+    "te-ga-tarinai": {
+      "gloss": "人手不足",
+      "note": "这里的 手 指能帮忙的人，缺的是人手。",
+      "examples": [
+        "订单突然增加，目前这点人数不够用。",
+        "周末接待处人手不够，就向其他部门请求支援。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "5ee3e1c202bb097917dfe5813f9a98d530d2755f2071faeacf40b6ef45d52d90",
+      "review_hash": "c960099c4755ae1556fb2f5394dcc7a6ba8b008c6205aa1641b02460f99365df"
+    },
+    "iki-ga-au": {
+      "gloss": "配合默契；合拍",
+      "note": "强调共同活动中的节奏或配合。気が合う 强调性格或兴趣合得来。",
+      "examples": [
+        "两人配合默契，舞蹈动作完全一致。",
+        "多亏多次练习，演奏时大家配合得很默契。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "4e1be53d51f3bf34fefdd3ce44134667d7fcdb8858211393f6b7fe7ac6e73124",
+      "review_hash": "52577e8691c6f9db3ad735837741f2bdff11f808d733ff88fabdf854bbcb592b"
+    },
+    "ki-ga-au": {
+      "gloss": "合得来；投缘",
+      "note": "共同爱好或性格相投是线索。息が合う 强调做同一件事时配合得好。",
+      "examples": [
+        "因为兴趣相近、很投缘，我和她马上成了朋友。",
+        "聊了才发现价值观相近，意外地很合得来。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "fb9894d1cb81b634454b04637a4889eba1b89103053ac3bacb17fc6e3445a059",
+      "review_hash": "f2455ca101e36086e14abe4a748c1ba4c48d33dd79aafc1e4dc65b3e8f4291ce"
+    },
+    "ki-ga-chiru": {
+      "gloss": "分心；走神",
+      "note": "外界声响、所见事物或其他念头把注意力从当前任务引开。",
+      "examples": [
+        "附近有人说话我就会分心，没法专心看书。",
+        "学习时每来一条通知就会分心，所以我把手机关了。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "62cc8f81930e353211187070c0dee50ad17b0ed0e914e0a93a293dfa4ed2366f",
+      "review_hash": "b6a6c28e61c35745012839054a7aad895fdf5dc34330c368414a353c637bc730"
+    },
+    "ki-ga-nagai": {
+      "gloss": "有耐心；能沉住气",
+      "note": "形容性子耐得住。気が短い 则形容容易急躁。",
+      "examples": [
+        "他很耐心，等结果几个星期也能沉住气。",
+        "这位老师很有耐心，即使初学者反复犯同样的错也能静静等待。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "eb60ffbd5314e0ad54563dcff8f9c70bc6540fe4a5c7d8b8496dc9c9f907b5bc",
+      "review_hash": "99fcabfe4808d22967fe8938b82dff5e875dd03af46871e07d23f18682e7f371"
+    },
+    "ki-ga-mijikai": {
+      "gloss": "性急；容易着急生气",
+      "note": "「短」形容脾气急、耐性低，指一个人的性格。",
+      "examples": [
+        "父亲性子急，只等了五分钟就开始烦躁。",
+        "我知道自己性子急，所以开口回复前先缓一口气。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "907235c0ff8b5cd88776e11fa6c569d65a216f6f8ad9b0cd48fe60850a7467e2",
+      "review_hash": "784b96c614f3e87bcd587681579b3b8bfa6ba1df53ad83e1d81290bcf78561eb"
+    },
+    "ki-ga-kiku": {
+      "gloss": "周到；善于体察别人需要",
+      "note": "无需别人开口就察觉对方的需要。気を使う 更强调为别人费心留意。",
+      "examples": [
+        "谁也没拜托他，却在雨天给客人备好毛巾，真周到。",
+        "还没等开口就为怕冷的人调了座位，这番处理很周到。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "c64f42b0b073f6ec9fcd69b3ddd68a9ae53d97d8c8f658e3cc058a3a52a3ddb3",
+      "review_hash": "8b400f30ccb02543678ac91e934b1e46cfea22aa6a0a6dc153da536ddf49c4b4"
+    },
+    "ki-wo-tsukau": {
+      "gloss": "顾及别人；费心留意",
+      "note": "常见写法是 気を使う 或 気を遣う。気がつく 是察觉某件事。",
+      "examples": [
+        "都是初次见面的人，我格外注意了措辞。",
+        "小孩睡着了，所以我特别留意不弄出声响。"
+      ],
+      "status": "reviewed",
+      "reviewer": "Codex",
+      "review_method": "ai",
+      "reviewed_at": "2026-12-07",
+      "source_hash": "b0fa80d20304e42a2e4c0f61c120c6a82b49dc670e01ff40f2c16afd9989d818",
+      "review_hash": "c9a94d0f636001d7b3756803b4c2628d44867b4fa2c04f8089a7e8ac1a98433c"
+    }
+  }
+}

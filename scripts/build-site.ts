@@ -20,6 +20,8 @@ import { POS_SHORT } from './lib/pos.ts';
 import { messages, ui, uiAttr } from './lib/site-i18n.ts';
 import { buildLearningData } from './lib/learning.ts';
 import { learningPages, legacyMigrationPage, MODULE_TITLES } from './lib/learning-pages.ts';
+import { buildPreparationData, TOPICS, QUESTION_TYPES } from './lib/n2-preparation.ts';
+import { preparationPage, PREPARATION_PATH, PREPARATION_TITLE } from './lib/n2-preparation-page.ts';
 
 // ---------------------------------------------------------------------------
 // Data
@@ -96,7 +98,9 @@ const vocabPaths = new Map<Vocab, string>();
 const vocabPath = (v: Vocab) => vocabPaths.get(v)!;
 const kanjiPath = (ch: string) => `kanji/${ch}.html`;
 const grammarPath = (g: Grammar) => `grammar/${g.id}.html`;
-const learningData = buildLearningData(allVocab, allGrammar, new Map(allVocab.map(v => [v.id, vocabPath(v)])));
+const vocabularyPaths = new Map(allVocab.map(v => [v.id, vocabPath(v)]));
+const learningData = buildLearningData(allVocab, allGrammar, vocabularyPaths);
+const preparationData = buildPreparationData(allVocab, vocabularyPaths);
 const lessonsByEntry = new Map<string, { module: keyof typeof MODULE_TITLES; id: string }[]>();
 for (const [module, rows] of Object.entries(learningData)) for (const row of rows) {
   const keys = [...(row.vocab ? [`vocab:${row.vocab.id}`] : []), ...row.grammar.map(g => `grammar:${g.id}`)];
@@ -204,7 +208,7 @@ const scriptVersions = new Map<string, string>();
 /** Shared receiver faceplate; readings come from the dataset or the active flashcard deck. */
 function silverReceiver(root: string, path: string): string {
   const flashcards = path === 'flashcards.html';
-  const lesson = /^learn\/(kana|verbs|word-classes)\//.test(path);
+  const lesson = /^learn\/(kana|verbs|word-classes)\//.test(path) || path === PREPARATION_PATH;
   const dynamic = flashcards || lesson;
   const meter = (id: string, label: string, subtitle: string, value: number, maximum: number) => {
     const point = (angle: number, radius: number) => {
@@ -577,7 +581,7 @@ function levelPages(): void {
 <a class="card level-card" href="kanji.html"><div class="big">${k.length.toLocaleString('en-US')}</div><div>${ui("kanji →")}</div><ul><li lang="ja" style="font-size:22px">${k.slice(0, 10).map((x) => esc(x.character)).join(' ')}</li></ul></a>
 <a class="card level-card" href="grammar.html"><div class="big">${g.length}</div><div>${ui("grammar points →")}</div><ul><li lang="ja">${g.slice(0, 5).map((x) => esc(x.pattern)).join('、')}…</li></ul></a>
 </div>
-<div class="btn-row"><a class="btn primary" href="${root}flashcards.html#${level}">${ui("Study {level} with flashcards", { level })}</a><a class="btn" href="${root}data.html">${ui("Download {level} as JSON / CSV / Anki", { level })}</a></div>`,
+<div class="btn-row">${level === 'N2' ? `<a class="btn primary" href="preparation/">${ui(PREPARATION_TITLE)}</a>` : ''}<a class="btn${level === 'N2' ? '' : ' primary'}" href="${root}flashcards.html#${level}">${ui("Study {level} with flashcards", { level })}</a><a class="btn" href="${root}data.html">${ui("Download {level} as JSON / CSV / Anki", { level })}</a></div>`,
     });
 
     writePage({
@@ -587,6 +591,7 @@ function levelPages(): void {
       description: `The complete JLPT ${level} vocabulary list: ${plural(v.length, 'word')} with kana readings, romaji, English meanings and example sentences. Free to download as JSON, CSV or SQLite.`,
       body: `${crumbs(root, [[`JLPT ${level}`, `${lc}/index.html`], ['Vocabulary']])}
 <h1>JLPT ${level} ${ui("Vocabulary")} <span class="muted" style="font-size:0.6em">${ui("{count} words", { count: v.length.toLocaleString('en-US') })}</span></h1>
+${level === 'N2' ? `<div class="btn-row"><a class="btn" href="preparation/">${ui(PREPARATION_TITLE)}</a></div>` : ''}
 ${listTools(lc, 'vocab', '#vlist', true)}
 <table class="list" id="vlist"><thead><tr><th>${ui("Word")}</th><th class="r">${ui("Reading")}</th><th>${ui("Meaning")}</th></tr></thead><tbody>
 ${v.map((x) => `<tr data-s="${esc(`${x.word} ${x.reading} ${x.romaji} ${x.meanings.join(' ')} ${usableChinese(x)?.meanings.join(' ') ?? ''}`.toLowerCase())}"><td class="w"><a href="${root}${vocabPath(x)}" lang="ja">${esc(x.word)}</a>${x.word === x.reading ? '' : `<span class="r-m" lang="ja">${esc(x.reading)}</span>`}</td><td class="r" lang="ja"><span>${esc(x.reading)}</span></td><td class="m"><span>${esc(truncate(bilingual(x, x.meanings.join('; ')), 130))}</span></td></tr>`).join('\n')}
@@ -913,11 +918,14 @@ const legacyOrigins = (process.env.LEARNING_LEGACY_ORIGINS ?? '').split(',').fil
   return url.origin;
 });
 for (const page of learningPages([...new Set(legacyOrigins)])) writePage(page);
+writePage(preparationPage());
 mkdirSync(join(OUT, 'legacy-migration'), { recursive: true });
 writeFileSync(join(OUT, 'legacy-migration/index.html'), legacyMigrationPage(SITE_URL));
 writeData();
 for (const [module, entries] of Object.entries(learningData)) {
   writeFileSync(join(OUT, 'data', `learn-${module}.json`), JSON.stringify(entries));
 }
+writeFileSync(join(OUT, 'data', 'n2-preparation.json'),
+  JSON.stringify({ topics: TOPICS, types: QUESTION_TYPES, units: preparationData }));
 writeSeo();
 console.log(`Site: ${pages.length} pages -> ${OUT}`);
