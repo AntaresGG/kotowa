@@ -4,7 +4,7 @@ import { ui, uiAttr } from './site-i18n.ts';
 
 export const GUIDE_PATH = 'n2/preparation/index.html';
 
-export function guidePage() {
+export function guidePage(hasMaterials = false) {
   const topics = Object.entries(GUIDE_TOPICS).map(([key, label]) =>
     `<option value="${key}" data-i18n="${label}">${label}</option>`).join('');
   return {
@@ -20,6 +20,7 @@ export function guidePage() {
 <p class="lead" id="guide-inventory">${ui('Loading…')}</p>
 <p id="guide-message" role="status" hidden></p>
 <div class="btn-row">
+  ${hasMaterials ? `<a class="btn" href="../materials/">${ui('N2 Source Materials')}</a>` : ''}
   <a class="btn" href="practice/">${ui('Exam practice')}</a>
   <a class="btn" href="../vocab.html">${ui('Browse the full N2 vocabulary list')}</a>
 </div>

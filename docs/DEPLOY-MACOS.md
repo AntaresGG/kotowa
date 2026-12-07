@@ -21,6 +21,24 @@ Releases live under `~/Services/openjlpt/releases`; `current` selects the live r
 
 Verify from a second LAN device: homepage, Chinese search, grammar pages, flashcards, dataset and Anki download links. An absent file must return 404. Inspect service state with `launchctl print gui/$(id -u)/io.openjlpt.lan` and logs under `~/Services/openjlpt/logs`.
 
+## Include the N2 source library on a private build
+
+Generate a bundle from the directory containing the six source PDFs. Use a
+new output directory and set the environment variable before building the
+static site. Retain the same LAN `SITE_URL` and continue with the normal
+export, revision manifest and archive steps.
+
+```powershell
+$bundle = Join-Path ([System.IO.Path]::GetTempPath()) ('kotowa-materials-' + [guid]::NewGuid().ToString('N'))
+$sourceDirectory = 'D:\path\to\N2-materials'
+uv run --no-project --with pymupdf python scripts/prepare_n2_materials.py $sourceDirectory $bundle
+if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+$env:KOTOWA_N2_MATERIALS_DIR = $bundle
+```
+
+The original PDFs and their transcriptions belong in this private deployment
+bundle. Public build jobs run with the variable unset.
+
 To stop: `launchctl bootout gui/$(id -u)/io.openjlpt.lan`. To start again: `launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/io.openjlpt.lan.plist`.
 
 To roll back content on the same URL, atomically replace `current` with a symlink to the checked `previous` target using Python's `os.replace`; Caddy serves the selected directory on subsequent requests. Keep the corresponding previous Git revision for subsequent maintenance. Changes to the listening address/configuration require redeployment, not just a content rollback.

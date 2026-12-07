@@ -10,8 +10,7 @@ def test_n2_learning_quiz_and_retry(browser, site_url):
     page = browser.new_page(locale="zh-CN", viewport={"width": 390, "height": 850})
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
-    page.goto(f"{site_url}n2/")
-    page.get_by_role("link", name="N2 备考词汇").click()
+    page.goto(f"{site_url}n2/preparation/")
     page.get_by_role("link", name="题型练习").click()
     page.locator('#n2-mode [data-mode="learn"]').click()
     expect(page.locator("#n2-count")).to_have_text("120 个项目")

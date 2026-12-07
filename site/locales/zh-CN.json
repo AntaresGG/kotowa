@@ -419,5 +419,14 @@
   "Remembered": "记住了",
   "Practice this word again": "还需重练",
   "Back to the word list": "返回词汇表",
-  "Self-test complete.": "本轮自测完成。"
+  "Self-test complete.": "本轮自测完成。",
+  "N2 Source Materials": "N2 资料学习",
+  "{count} source pages": "原文 {count} 页",
+  "Continue reading": "继续学习",
+  "Vocabulary self-test": "词汇自测",
+  "View original page": "查看原页",
+  "Enable JavaScript to track study progress.": "启用 JavaScript 后即可记录学习进度。",
+  "Source section": "原文章节",
+  "Current source page": "当前资料页",
+  "Page {page} of {total}": "原文第 {page} / {total} 页"
 }

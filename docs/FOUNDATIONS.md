@@ -111,3 +111,24 @@ Run `npm test` for source and round validation. Build the static site and use
 `tests/test_n2_guide.py` and `tests/test_n2_preparation.py` to check inventory
 coverage, navigation, language switching, focus collection integration,
 browser reload and retry.
+
+## N2 source materials
+
+The private site can provide a single `/n2/materials/` entry for all six
+original PDFs, including the core 800 vocabulary list. The reader preserves
+the original numbering, prose and printed table cells. Every page links to
+the corresponding page in the original PDF. The core 800 card also links to
+its established vocabulary self-test.
+
+Prepare the local PDFs with `scripts/prepare_n2_materials.py`, then pass the
+generated directory through `KOTOWA_N2_MATERIALS_DIR` when building the private
+site. The converter accounts for each extracted source line, the existing
+numbered entries and all 103 pages. The static build validates and copies
+the generated content and the original PDFs on private builds. Keep the
+original PDFs and the generated bundle outside Git.
+
+Each document records explicitly studied items and its last page or marked
+item under `kotowa:n2-materials:v1:<document-id>`. The materials index combines
+these records in the current browser and site origin. Use
+`tests/test_n2_materials.py` against a build containing the private bundle to
+verify source coverage, resume behavior and the self-test link.

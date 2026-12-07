@@ -1,0 +1,42 @@
+.materials-grid { gap: 16px; }
+.materials-card { min-width: 0; overflow-wrap: anywhere; }
+.materials-card h2 { margin: 0; font-size: 1.1rem; }
+.materials-card p { margin-block: 8px; }
+.materials-card .btn-row { margin-top: 12px; }
+
+.materials-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin-block: 12px;
+}
+
+.materials-toolbar label { display: grid; min-width: 0; gap: 4px; font-size: 0.9rem; }
+.materials-toolbar label[hidden] { display: none; }
+.materials-toolbar select {
+  max-width: min(360px, 78vw);
+  padding: 8px 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.materials-toolbar .btn-row { margin: 0; }
+
+.materials-item { margin-block: 10px; overflow-wrap: anywhere; }
+.materials-item p { margin: 0 0 10px; white-space: pre-line; }
+.materials-heading { font-size: 1.05rem; margin-block: 16px 6px; }
+.materials-table { overflow-x: auto; margin-block: 12px; }
+.materials-table table { width: 100%; border-collapse: collapse; min-width: 540px; }
+.materials-table :is(th, td) {
+  border: 1px solid var(--border);
+  padding: 8px;
+  text-align: start;
+  vertical-align: top;
+  white-space: pre-line;
+  overflow-wrap: anywhere;
+}
+.materials-table th { background: var(--surface-2); }
+.materials-mark[aria-pressed='true'] { background: var(--accent-soft); border-color: var(--accent); }

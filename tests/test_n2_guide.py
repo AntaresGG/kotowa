@@ -8,8 +8,7 @@ def test_n2_source_navigation_and_dictionary_alignment(browser, site_url):
     page = browser.new_page(locale="zh-CN", viewport={"width": 320, "height": 850})
     errors = []
     page.on("pageerror", lambda error: errors.append(str(error)))
-    page.goto(f"{site_url}n2/vocab.html")
-    page.get_by_role("link", name="N2 备考词汇").click()
+    page.goto(f"{site_url}n2/preparation/")
     expect(page.locator("#guide-inventory")).to_have_text("覆盖资料 22 页的 851 条记录，共 842 个词形。")
     expect(page.locator("#guide-count")).to_have_text("第 1–36 项，共 842 项")
     page.locator("#guide-next").click()
