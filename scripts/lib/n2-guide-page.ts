@@ -1,4 +1,5 @@
 import { GUIDE_TOPICS } from './n2-guide.ts';
+import { MATERIALS_TITLE } from './n2-materials.ts';
 import { PREPARATION_TITLE } from './n2-preparation-page.ts';
 import { ui, uiAttr } from './site-i18n.ts';
 
@@ -20,7 +21,7 @@ export function guidePage(hasMaterials = false) {
 <p class="lead" id="guide-inventory">${ui('Loading…')}</p>
 <p id="guide-message" role="status" hidden></p>
 <div class="btn-row">
-  ${hasMaterials ? `<a class="btn" href="../materials/">${ui('N2 Source Materials')}</a>` : ''}
+  ${hasMaterials ? `<a class="btn" href="../materials/">${ui(MATERIALS_TITLE)}</a>` : ''}
   <a class="btn" href="practice/">${ui('Exam practice')}</a>
   <a class="btn" href="../vocab.html">${ui('Browse the full N2 vocabulary list')}</a>
 </div>

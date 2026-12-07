@@ -80,7 +80,7 @@
         I.text(button, studied ? '✓ Studied' : 'Mark as studied');
       }
       document.dispatchEvent(new CustomEvent('kotowa:lesson', {
-        detail: { title: 'N2 Source Materials', studied: done, total: doc.items, correct: 0, answered: 0 },
+        detail: { title: 'N2 Intensive Study', studied: done, total: doc.items, correct: 0, answered: 0 },
       }));
     }
 

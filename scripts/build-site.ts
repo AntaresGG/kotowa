@@ -48,7 +48,6 @@ interface Grammar {
 
 const OUT = process.argv[2] ?? join(ROOT, '_site');
 const materials = readMaterials(process.env.KOTOWA_N2_MATERIALS_DIR, OUT);
-const n2Study = materials ? { href: 'materials/', title: MATERIALS_TITLE } : { href: 'preparation/', title: PREPARATION_TITLE };
 const SITE_URL = (process.env.SITE_URL ?? 'https://AntaresGG.github.io/kotowa/').replace(/\/?$/, '/');
 const REPO = process.env.REPO_URL ?? 'https://github.com/AntaresGG/kotowa';
 const THEME_VERSION = createHash('sha256').update(readFileSync(join(ROOT, 'site/assets/theme.js'))).digest('hex').slice(0, 12);
@@ -191,7 +190,9 @@ export function furigana(word: string, reading: string): string {
 // Layout
 
 const NAV: [string, string][] = [
-  ['n5/index.html', 'N5'], ['n4/index.html', 'N4'], ['n3/index.html', 'N3'], ['n2/index.html', 'N2'], ['n1/index.html', 'N1'],
+  ['n5/index.html', 'N5'], ['n4/index.html', 'N4'], ['n3/index.html', 'N3'], ['n2/index.html', 'N2'],
+  ...(materials ? [[MATERIALS_PATH, MATERIALS_TITLE] as [string, string]] : []),
+  ['n1/index.html', 'N1'],
   ['learn/index.html', 'Foundations'], ['flashcards.html', 'Flashcards'], ['analyzer.html', 'Analyzer'], ['data.html', 'Data'],
 ];
 
@@ -261,7 +262,11 @@ function writePage(p: Page): void {
   // The 404 page is served at arbitrary missing paths, so it needs absolute links.
   const root = p.path === '404.html' ? new URL(SITE_URL).pathname : '../'.repeat(depth);
   const url = absolute(p.path);
-  const nav = NAV.map(([href, label]) => `<a href="${root}${href}"${p.active === href ? ' aria-current="page"' : ''}>${Object.hasOwn(messages, label) ? ui(label) : esc(label)}</a>`).join('');
+  const nav = NAV.map(([href, label]) => {
+    const highlight = href === MATERIALS_PATH ? ' class="nav-n2-materials"' : '';
+    const current = p.active === href ? ' aria-current="page"' : '';
+    return `<a href="${root}${href}"${highlight}${current}>${Object.hasOwn(messages, label) ? ui(label) : esc(label)}</a>`;
+  }).join('');
   const scripts = ['assets/app.js', 'assets/silver-era.js', ...(p.scripts ?? [])].map((s) => {
     const version = scriptVersions.get(s) ?? createHash('sha256').update(readFileSync(join(ROOT, 'site', s))).digest('hex').slice(0, 12);
     scriptVersions.set(s, version);
@@ -574,6 +579,7 @@ function levelPages(): void {
     const v = vocab.get(level)!;
     const k = kanji.get(level)!;
     const g = grammar.get(level)!;
+    const showPreparation = level === 'N2' && !materials;
 
     writePage({
       path: `${lc}/index.html`,
@@ -588,7 +594,7 @@ function levelPages(): void {
 <a class="card level-card" href="kanji.html"><div class="big">${k.length.toLocaleString('en-US')}</div><div>${ui("kanji →")}</div><ul><li lang="ja" style="font-size:22px">${k.slice(0, 10).map((x) => esc(x.character)).join(' ')}</li></ul></a>
 <a class="card level-card" href="grammar.html"><div class="big">${g.length}</div><div>${ui("grammar points →")}</div><ul><li lang="ja">${g.slice(0, 5).map((x) => esc(x.pattern)).join('、')}…</li></ul></a>
 </div>
-<div class="btn-row">${level === 'N2' ? `<a class="btn primary" href="${n2Study.href}">${ui(n2Study.title)}</a>` : ''}<a class="btn${level === 'N2' ? '' : ' primary'}" href="${root}flashcards.html#${level}">${ui("Study {level} with flashcards", { level })}</a><a class="btn" href="${root}data.html">${ui("Download {level} as JSON / CSV / Anki", { level })}</a></div>`,
+<div class="btn-row">${showPreparation ? `<a class="btn primary" href="preparation/">${ui(PREPARATION_TITLE)}</a>` : ''}<a class="btn${showPreparation ? '' : ' primary'}" href="${root}flashcards.html#${level}">${ui("Study {level} with flashcards", { level })}</a><a class="btn" href="${root}data.html">${ui("Download {level} as JSON / CSV / Anki", { level })}</a></div>`,
     });
 
     writePage({
@@ -598,7 +604,7 @@ function levelPages(): void {
       description: `The complete JLPT ${level} vocabulary list: ${plural(v.length, 'word')} with kana readings, romaji, English meanings and example sentences. Free to download as JSON, CSV or SQLite.`,
       body: `${crumbs(root, [[`JLPT ${level}`, `${lc}/index.html`], ['Vocabulary']])}
 <h1>JLPT ${level} ${ui("Vocabulary")} <span class="muted" style="font-size:0.6em">${ui("{count} words", { count: v.length.toLocaleString('en-US') })}</span></h1>
-${level === 'N2' ? `<div class="btn-row"><a class="btn" href="${n2Study.href}">${ui(n2Study.title)}</a></div>` : ''}
+${showPreparation ? `<div class="btn-row"><a class="btn" href="preparation/">${ui(PREPARATION_TITLE)}</a></div>` : ''}
 ${listTools(lc, 'vocab', '#vlist', true)}
 <table class="list" id="vlist"><thead><tr><th>${ui("Word")}</th><th class="r">${ui("Reading")}</th><th>${ui("Meaning")}</th></tr></thead><tbody>
 ${v.map((x) => `<tr data-s="${esc(`${x.word} ${x.reading} ${x.romaji} ${x.meanings.join(' ')} ${usableChinese(x)?.meanings.join(' ') ?? ''}`.toLowerCase())}"><td class="w"><a href="${root}${vocabPath(x)}" lang="ja">${esc(x.word)}</a>${x.word === x.reading ? '' : `<span class="r-m" lang="ja">${esc(x.reading)}</span>`}</td><td class="r" lang="ja"><span>${esc(x.reading)}</span></td><td class="m"><span>${esc(truncate(bilingual(x, x.meanings.join('; ')), 130))}</span></td></tr>`).join('\n')}

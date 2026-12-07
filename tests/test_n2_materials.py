@@ -18,6 +18,35 @@ def source_documents(browser, site_url):
     page.close()
 
 
+def test_intensive_study_in_main_navigation(source_documents, site_url):
+    from playwright.sync_api import expect
+
+    page, _ = source_documents
+    page.goto(site_url)
+    navigation = page.locator(".site-header .nav")
+    link = navigation.get_by_role("link", name="N2强化", exact=True)
+    expect(link).to_have_count(1)
+    assert navigation.locator("a").all_inner_texts()[3:6] == ["N2", "N2强化", "N1"]
+
+    for theme in ("theme1", "theme2", "silver-era"):
+        page.evaluate("theme => localStorage.setItem('kotowa:appearance', theme)", theme)
+        page.reload()
+        expect(page.locator("html")).to_have_attribute("data-appearance", theme)
+        for width in (320, 1440):
+            page.set_viewport_size({"width": width, "height": 850})
+            page.evaluate("window.scrollTo(0, 0)")
+            expect(link).to_be_in_viewport(ratio=1)
+            expect(link).to_have_css("background-color", "rgb(180, 35, 49)")
+            expect(link).to_have_css("color", "rgb(255, 255, 255)")
+
+    link.click()
+    expect(link).to_have_attribute("aria-current", "page")
+    expect(link).to_have_css("background-color", "rgb(146, 27, 40)")
+    expect(page.get_by_role("heading", name="N2强化", exact=True)).to_be_visible()
+    page.locator("#language-select").select_option("en")
+    expect(navigation.get_by_role("link", name="N2 Intensive Study")).to_have_attribute("aria-current", "page")
+
+
 def test_full_source_inventory_and_original_pdfs(source_documents, site_url):
     from playwright.sync_api import expect
 
@@ -35,7 +64,7 @@ def test_full_source_inventory_and_original_pdfs(source_documents, site_url):
         assert pages == set(range(1, doc["pages"] + 1))
 
     page.goto(f"{site_url}n2/")
-    page.get_by_role("link", name="N2 资料学习").click()
+    page.locator(".site-header .nav").get_by_role("link", name="N2强化").click()
     expect(page.locator(".materials-card")).to_have_count(6)
     expect(page.locator("#materials-total")).to_have_text("已学 0 / 2002 项")
     page.get_by_role("link", name="JLPT N2 敬语").click()
@@ -67,13 +96,13 @@ def test_material_progress_and_core_800_self_test(source_documents, site_url):
     page.reload()
     expect(page.locator("#materials-page")).to_have_value("22")
     expect(page.get_by_role("button", name="✓ 已学")).to_have_count(1)
-    page.get_by_role("link", name="N2 资料学习").click()
+    page.get_by_role("navigation", name="当前位置").get_by_role("link", name="N2强化").click()
     expect(page.locator("#materials-total")).to_have_text("已学 1 / 2002 项")
     expect(page.locator("[data-material-progress=core-800]")).to_have_text("已学 1 / 851 项")
     expect(page.locator("[data-material-progress=grammar-190]")).to_have_text("已学 0 / 190 项")
     page.get_by_role("link", name="词汇自测").click()
     expect(page.locator("#guide-inventory")).to_contain_text("842")
-    page.get_by_role("link", name="N2 资料学习").click()
+    page.locator(".site-header .nav").get_by_role("link", name="N2强化").click()
     expect(page.locator("#materials-total")).to_have_text("已学 1 / 2002 项")
 
 

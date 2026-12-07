@@ -4,7 +4,7 @@ import { isAbsolute, join, relative, resolve } from 'node:path';
 import { ui, uiAttr } from './site-i18n.ts';
 
 export const MATERIALS_PATH = 'n2/materials/index.html';
-export const MATERIALS_TITLE = 'N2 Source Materials';
+export const MATERIALS_TITLE = 'N2 Intensive Study';
 
 type DocumentInfo = { id: string; title: string; pages: number; sha256: string; items: number; table_rows: number };
 type Entry = {
@@ -87,11 +87,11 @@ export function copyMaterials(bundle: Bundle, output: string): void {
 }
 
 export function materialsPages(bundle: Bundle) {
-  const shared = { active: 'n2/index.html', noindex: true, scripts: ['assets/n2-materials.js'],
+  const shared = { active: MATERIALS_PATH, noindex: true, scripts: ['assets/n2-materials.js'],
     styles: ['assets/learning.css', 'assets/n2-materials.css'] };
   return [
     {
-      ...shared, path: MATERIALS_PATH, title: 'N2 Source Materials | Kotowa · 词和',
+      ...shared, path: MATERIALS_PATH, title: `${MATERIALS_TITLE} | Kotowa · 词和`,
       description: 'Read the six N2 source documents and continue your study progress.',
       body: `<section class="learn" id="materials-library">
 <nav class="crumbs" ${uiAttr('aria-label', 'Breadcrumb')}><a href="../../">${ui('Home')}</a> › <a href="../">JLPT N2</a> › ${ui(MATERIALS_TITLE)}</nav>
